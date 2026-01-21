@@ -1,0 +1,145 @@
+[0.051s] Invoking command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/px4_msgs -- -j4 -l4
+[1.269s] [  0%] Built target ament_cmake_python_symlink_px4_msgs
+[1.269s] [  0%] Built target px4_msgs__cpp
+[1.592s] running egg_info
+[1.593s] writing px4_msgs.egg-info/PKG-INFO
+[1.594s] writing dependency_links to px4_msgs.egg-info/dependency_links.txt
+[1.596s] writing top-level names to px4_msgs.egg-info/top_level.txt
+[1.615s] reading manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[1.620s] writing manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[1.643s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_generator_c
+[1.666s] [  0%] Built target ament_cmake_python_build_px4_msgs_egg
+[1.711s] [ 12%] Built target px4_msgs__rosidl_generator_c
+[1.924s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_typesupport_cpp
+[2.007s] [ 24%] Built target px4_msgs__rosidl_typesupport_cpp
+[2.136s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_typesupport_fastrtps_cpp
+[2.245s] [ 36%] Built target px4_msgs__rosidl_typesupport_fastrtps_cpp
+[2.353s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_typesupport_fastrtps_c
+[2.420s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_typesupport_introspection_cpp
+[2.490s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_typesupport_introspection_c
+[2.491s] [ 49%] Built target px4_msgs__rosidl_typesupport_fastrtps_c
+[2.519s] [ 62%] Built target px4_msgs__rosidl_typesupport_introspection_cpp
+[2.543s] [ 75%] Built target px4_msgs__rosidl_typesupport_introspection_c
+[2.578s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_typesupport_c
+[2.621s] [ 88%] Built target px4_msgs__rosidl_typesupport_c
+[2.641s] [ 88%] Built target px4_msgs
+[2.700s] [ 88%] Built target px4_msgs__py
+[3.409s] Consolidate compiler generated dependencies of target px4_msgs__rosidl_generator_py
+[3.501s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_actuator_armed_s.c.o
+[3.502s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_actuator_controls_status_s.c.o
+[3.512s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_action_request_s.c.o
+[3.518s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_actuator_motors_s.c.o
+[4.404s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_actuator_servos_s.c.o
+[4.405s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_actuator_outputs_s.c.o
+[4.409s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_actuator_servos_trim_s.c.o
+[4.409s] [ 88%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_actuator_test_s.c.o
+[4.615s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_adc_report_s.c.o
+[4.669s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_airspeed_validated_s.c.o
+[4.671s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_airspeed_s.c.o
+[4.697s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_airspeed_wind_s.c.o
+[4.859s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_arming_check_reply_s.c.o
+[4.935s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_arming_check_request_s.c.o
+[4.936s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_autotune_attitude_control_status_s.c.o
+[4.950s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_battery_info_s.c.o
+[5.082s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_battery_status_s.c.o
+[5.085s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_button_event_s.c.o
+[5.146s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_camera_capture_s.c.o
+[5.163s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_camera_status_s.c.o
+[5.275s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_can_interface_status_s.c.o
+[5.286s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_camera_trigger_s.c.o
+[5.315s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_cellular_status_s.c.o
+[5.368s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_collision_constraints_s.c.o
+[5.436s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_config_overrides_s.c.o
+[5.448s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_control_allocator_status_s.c.o
+[5.498s] [ 89%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_cpuload_s.c.o
+[5.514s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_dataman_request_s.c.o
+[5.616s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_dataman_response_s.c.o
+[5.648s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_debug_key_value_s.c.o
+[5.650s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_debug_array_s.c.o
+[5.703s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_debug_value_s.c.o
+[5.805s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_debug_vect_s.c.o
+[5.815s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_differential_pressure_s.c.o
+[5.816s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_device_information_s.c.o
+[5.862s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_distance_sensor_s.c.o
+[5.976s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_distance_sensor_mode_change_request_s.c.o
+[5.992s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_dronecan_node_status_s.c.o
+[6.025s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_ekf2_timestamps_s.c.o
+[6.049s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_esc_report_s.c.o
+[6.141s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_esc_status_s.c.o
+[6.154s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_aid_source1d_s.c.o
+[6.185s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_aid_source2d_s.c.o
+[6.232s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_aid_source3d_s.c.o
+[6.312s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_bias_s.c.o
+[6.332s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_bias3d_s.c.o
+[6.403s] [ 90%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_event_flags_s.c.o
+[6.434s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_gps_status_s.c.o
+[6.475s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_innovations_s.c.o
+[6.529s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_selector_status_s.c.o
+[6.597s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_sensor_bias_s.c.o
+[6.599s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_states_s.c.o
+[6.699s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_status_s.c.o
+[6.745s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_estimator_status_flags_s.c.o
+[6.767s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_event_s.c.o
+[6.790s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_failsafe_flags_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_failure_detector_status_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_figure_eight_status_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_fixed_wing_lateral_guidance_status_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_fixed_wing_lateral_setpoint_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_fixed_wing_lateral_status_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_fixed_wing_longitudinal_setpoint_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_fixed_wing_runway_control_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_flight_phase_estimation_s.c.o
+[7.399s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_follow_target_s.c.o
+[7.400s] [ 91%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_follow_target_estimator_s.c.o
+[7.400s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_follow_target_status_s.c.o
+[7.400s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_fuel_tank_status_s.c.o
+[7.445s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gain_compression_s.c.o
+[7.514s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_generator_status_s.c.o
+[7.530s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_geofence_result_s.c.o
+[7.575s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_geofence_status_s.c.o
+[7.628s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_controls_s.c.o
+[7.685s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_device_attitude_status_s.c.o
+[7.713s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_device_information_s.c.o
+[7.726s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_device_set_attitude_s.c.o
+[7.769s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_manager_information_s.c.o
+[7.852s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_manager_set_attitude_s.c.o
+[7.894s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_manager_set_manual_control_s.c.o
+[7.910s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gimbal_manager_status_s.c.o
+[7.912s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_goto_setpoint_s.c.o
+[8.018s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gpio_config_s.c.o
+[8.071s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gpio_request_s.c.o
+[8.072s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gpio_in_s.c.o
+[8.075s] [ 92%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gpio_out_s.c.o
+[8.187s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gps_dump_s.c.o
+[8.209s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gps_inject_data_s.c.o
+[8.240s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_gripper_s.c.o
+[8.273s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_health_report_s.c.o
+[8.367s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_heater_status_s.c.o
+[8.376s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_home_position_s.c.o
+[8.398s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_hover_thrust_estimate_s.c.o
+[8.416s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_input_rc_s.c.o
+[8.520s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_internal_combustion_engine_control_s.c.o
+[8.527s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_internal_combustion_engine_status_s.c.o
+[8.618s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_iridiumsbd_status_s.c.o
+[8.644s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_irlock_report_s.c.o
+[8.704s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_landing_gear_s.c.o
+[8.739s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_landing_gear_wheel_s.c.o
+[8.837s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_landing_target_innovations_s.c.o
+[8.875s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_landing_target_pose_s.c.o
+[8.917s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_lateral_control_configuration_s.c.o
+[8.926s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_launch_detection_status_s.c.o
+[9.028s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_led_control_s.c.o
+[9.060s] [ 93%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_log_message_s.c.o
+[9.060s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_logger_status_s.c.o
+[9.087s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_longitudinal_control_configuration_s.c.o
+[9.171s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_mag_worker_data_s.c.o
+[9.190s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_magnetometer_bias_estimate_s.c.o
+[9.207s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_manual_control_setpoint_s.c.o
+[9.251s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_manual_control_switches_s.c.o
+[9.322s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_mavlink_log_s.c.o
+[9.341s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_mavlink_tunnel_s.c.o
+[9.362s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_message_format_request_s.c.o
+[9.426s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_message_format_response_s.c.o
+[9.471s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_mission_s.c.o
+[9.481s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_mission_result_s.c.o
+[9.501s] [ 94%] Building C object CMakeFiles/px4_msgs__rosidl_generator_py.dir/rosidl_generator_py/px4_msgs/msg/_mode_completed_s.c.o

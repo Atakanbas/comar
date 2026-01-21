@@ -1,0 +1,25 @@
+[1.221s] Invoking command in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_bringup build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log --single-version-externally-managed install_data
+[1.558s] running egg_info
+[1.559s] writing ../../build/enelsis_bringup/enelsis_bringup.egg-info/PKG-INFO
+[1.559s] writing dependency_links to ../../build/enelsis_bringup/enelsis_bringup.egg-info/dependency_links.txt
+[1.560s] writing entry points to ../../build/enelsis_bringup/enelsis_bringup.egg-info/entry_points.txt
+[1.560s] writing requirements to ../../build/enelsis_bringup/enelsis_bringup.egg-info/requires.txt
+[1.560s] writing top-level names to ../../build/enelsis_bringup/enelsis_bringup.egg-info/top_level.txt
+[1.563s] reading manifest file '../../build/enelsis_bringup/enelsis_bringup.egg-info/SOURCES.txt'
+[1.564s] writing manifest file '../../build/enelsis_bringup/enelsis_bringup.egg-info/SOURCES.txt'
+[1.565s] running build
+[1.565s] running build_py
+[1.565s] copying scripts/cov_fixer.py -> /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build/lib/scripts
+[1.567s] running install
+[1.567s] running install_lib
+[1.567s] copying /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build/lib/scripts/cov_fixer.py -> /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages/scripts
+[1.570s] byte-compiling /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages/scripts/cov_fixer.py to cov_fixer.cpython-310.pyc
+[1.571s] running install_data
+[1.571s] copying scripts/cov_fixer.py -> /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/scripts
+[1.571s] running install_egg_info
+[1.572s] removing '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages/enelsis_bringup-0.0.0-py3.10.egg-info' (and everything under it)
+[1.573s] Copying ../../build/enelsis_bringup/enelsis_bringup.egg-info to /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages/enelsis_bringup-0.0.0-py3.10.egg-info
+[1.573s] running install_scripts
+[1.605s] Installing cov_fixer script to /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin
+[1.605s] writing list of installed files to '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log'
+[1.662s] Invoked command in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup' returned '0': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_bringup build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log --single-version-externally-managed install_data

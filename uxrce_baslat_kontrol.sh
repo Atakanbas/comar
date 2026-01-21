@@ -1,0 +1,127 @@
+#!/bin/bash
+# PX4 uxrce_dds_client Başlatma ve Kontrol Scripti
+# QGC üzerinden çalıştırılacak komutları gösterir
+
+echo "=========================================="
+echo "PX4 uxrce_dds_client Başlatma Kontrolü"
+echo "=========================================="
+echo ""
+
+# TELEM Port bilgisi
+echo "=== TELEM PORT BİLGİSİ ==="
+if [ -e "/dev/px4_telem2" ]; then
+    REAL_PORT=$(readlink -f /dev/px4_telem2)
+    echo "✓ Symlink: /dev/px4_telem2"
+    echo "✓ Gerçek Port: $REAL_PORT"
+    echo "✓ Vendor: 067b (Prolific Technology Inc.)"
+    echo "✓ Model: 2303 (PL2303 USB-Serial Controller)"
+    echo "✓ Baudrate: 921600"
+else
+    echo "✗ /dev/px4_telem2 bulunamadı!"
+    echo "   TTL adaptörü bağlı mı kontrol edin"
+    exit 1
+fi
+echo ""
+
+# PX4 Parametreleri
+echo "=== PX4 PARAMETRELERİ (QGC'de kontrol edin) ==="
+echo ""
+echo "QGroundControl → Parameters → Search:"
+echo ""
+echo "1. UXRCE_DDS_CFG = 102"
+echo "   → TELEM2 portunu belirtir (102 = TELEM2)"
+echo ""
+echo "2. SER_TEL2_BAUD = 921600"
+echo "   → TELEM2 baudrate (MicroXRCEAgent ile aynı olmalı)"
+echo ""
+echo "3. MAV_1_CONFIG = 0"
+echo "   → TELEM2'de MAVLink kapalı (uXRCE-DDS ile çakışmayı önler)"
+echo ""
+echo "4. UXRCE_DDS_DOM_ID = 0"
+echo "   → DDS Domain ID (varsayılan 0)"
+echo ""
+
+# QGC Komutları
+echo "=== QGC'DE ÇALIŞTIRILACAK KOMUTLAR ==="
+echo ""
+echo "QGroundControl → MAVLink Console → nsh"
+echo ""
+echo "1. Parametreleri kontrol et:"
+echo "   param show UXRCE_DDS_CFG"
+echo "   param show SER_TEL2_BAUD"
+echo "   param show MAV_1_CONFIG"
+echo "   param show UXRCE_DDS_DOM_ID"
+echo ""
+echo "2. Eğer yanlışsa, düzelt:"
+echo "   param set UXRCE_DDS_CFG 102"
+echo "   param set SER_TEL2_BAUD 921600"
+echo "   param set MAV_1_CONFIG 0"
+echo "   param set UXRCE_DDS_DOM_ID 0"
+echo ""
+echo "3. Pixhawk'ı REBOOT et:"
+echo "   reboot"
+echo ""
+echo "4. Reboot sonrası (30-60 saniye bekleyin):"
+echo "   uxrce_dds_client status"
+echo ""
+echo "   Beklenen çıktı:"
+echo "   INFO  [uxrce_dds_client] Running, connected"
+echo "   INFO  [uxrce_dds_client] Using transport:     serial"
+echo "   INFO  [uxrce_dds_client] timesync converged: true"
+echo ""
+echo "5. VEYA Manuel başlatma (reboot yerine):"
+echo "   uxrce_dds_client stop"
+echo "   uxrce_dds_client start -t serial -d /dev/ttyS2 -b 921600"
+echo "   uxrce_dds_client status"
+echo ""
+
+# MicroXRCEAgent Komutu
+echo "=== PC TARAFINDA (MicroXRCEAgent) ==="
+echo ""
+echo "Port: /dev/px4_telem2 (→ $REAL_PORT)"
+echo "Baudrate: 921600"
+echo ""
+echo "Komut:"
+echo "  sudo MicroXRCEAgent serial --dev /dev/px4_telem2 -b 921600 -v 6"
+echo ""
+echo "NOT: --discovery flag'i SERIAL transport'ta desteklenmiyor, kullanılmıyor"
+echo ""
+
+# Başlatma Sırası
+echo "=== DOĞRU BAŞLATMA SIRASI ==="
+echo ""
+echo "1. QGC'de parametreleri kontrol et ve düzelt (yukarıdaki gibi)"
+echo "2. Pixhawk'ı REBOOT et (QGC'den: nsh → reboot)"
+echo "3. 30-60 saniye bekle (reboot tamamlanana kadar)"
+echo "4. QGC'de kontrol et: uxrce_dds_client status"
+echo "   → 'Using transport: serial' görünmeli"
+echo "5. PC'de MicroXRCEAgent'ı başlat:"
+echo "   cd ~/px4_lidar_slam_ws"
+echo "   bash baslat_sistem.sh"
+echo "6. 10-15 saniye bekle (bağlantı kurulması için)"
+echo "7. QGC'de tekrar kontrol et: uxrce_dds_client status"
+echo "   → 'Running, connected' görünmeli"
+echo ""
+
+# Sorun Giderme
+echo "=== SORUN GİDERME ==="
+echo ""
+echo "Eğer 'disconnected' görüyorsanız:"
+echo "1. Parametreleri tekrar kontrol edin"
+echo "2. Pixhawk'ı tekrar REBOOT edin"
+echo "3. MicroXRCEAgent'ın çalıştığından emin olun:"
+echo "   ps aux | grep MicroXRCEAgent"
+echo "4. Port'un doğru olduğundan emin olun:"
+echo "   ls -la /dev/px4_telem2"
+echo "   readlink -f /dev/px4_telem2"
+echo ""
+echo "Eğer 'Using transport: udp' görüyorsanız:"
+echo "→ uxrce_dds_client start komutu kullanmayın!"
+echo "→ Pixhawk'ı REBOOT edin, otomatik SERIAL modunda başlamalı"
+echo ""
+
+echo "=========================================="
+echo "Hazır!"
+echo "=========================================="
+
+

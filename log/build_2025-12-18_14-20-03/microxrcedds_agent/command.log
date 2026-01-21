@@ -1,0 +1,4 @@
+Invoking command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent -- -j4 -l4
+Invoked command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent -- -j4 -l4
+Invoking command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent
+Invoked command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent

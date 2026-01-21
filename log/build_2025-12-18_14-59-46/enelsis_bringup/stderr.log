@@ -1,0 +1,1 @@
+error: [Errno 17] File exists: '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/scripts/cov_fixer.py' -> '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/scripts/cov_fixer.py'

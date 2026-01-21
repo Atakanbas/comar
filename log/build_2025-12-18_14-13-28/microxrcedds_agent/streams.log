@@ -1,0 +1,221 @@
+[0.013s] Invoking command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent': /usr/bin/cmake /home/ati/px4_lidar_slam_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent
+[0.134s] -- The C compiler identification is GNU 11.4.0
+[0.156s] -- Detecting C compiler ABI info
+[0.280s] -- Detecting C compiler ABI info - done
+[0.302s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.305s] -- Detecting C compile features
+[0.306s] -- Detecting C compile features - done
+[0.386s] -- The CXX compiler identification is GNU 11.4.0
+[0.396s] -- Detecting CXX compiler ABI info
+[0.490s] -- Detecting CXX compiler ABI info - done
+[0.500s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.501s] -- Detecting CXX compile features
+[0.502s] -- Detecting CXX compile features - done
+[0.517s] -- Looking for pthread.h
+[0.664s] -- Looking for pthread.h - found
+[0.668s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.809s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.810s] -- Found Threads: TRUE  
+[0.823s] -- Configuring done
+[0.826s] -- Generating done
+[0.828s] -- Build files have been written to: /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent
+[0.841s] Invoked command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake /home/ati/px4_lidar_slam_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent
+[0.842s] Invoking command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent -- -j4 -l4
+[0.919s] [ 12%] Creating directories for 'uagent'
+[1.027s] [ 25%] No download step for 'uagent'
+[1.060s] [ 37%] No update step for 'uagent'
+[1.089s] [ 50%] No patch step for 'uagent'
+[1.120s] [ 62%] Performing configure step for 'uagent'
+[1.129s] loading initial cache file /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent/uagent-prefix/tmp/uagent-cache-.cmake
+[1.134s] -- Setting build type to 'Release' as none was specified.
+[1.163s] -- Configuring done
+[1.177s] -- Generating done
+[1.180s] -- Build files have been written to: /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent
+[1.200s] [ 75%] Performing build step for 'uagent'
+[1.258s] [  2%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o
+[7.299s] [  4%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o
+[25.411s] [  6%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o
+[35.412s] [  8%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o
+[37.124s] [ 10%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o
+[38.780s] [ 12%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o
+[40.370s] [ 14%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o
+[41.905s] [ 17%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o
+[46.690s] [ 19%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o
+[51.448s] [ 21%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o
+[56.379s] [ 23%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o
+[61.180s] [ 25%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o
+[61.870s] [ 27%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o
+[68.890s] [ 29%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o
+[69.612s] [ 31%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o
+[70.338s] [ 34%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o
+[74.143s] [ 36%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o
+[78.161s] [ 38%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o
+[80.177s] [ 40%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o
+[87.726s] [ 42%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o
+[88.009s] [ 44%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o
+[92.667s] [ 46%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o
+[97.569s] [ 48%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o
+[102.032s] [ 51%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o
+[107.160s] [ 53%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o
+[112.434s] [ 55%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o
+[116.568s] [ 57%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o
+[120.557s] [ 59%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o
+[124.830s] [ 61%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o
+[129.379s] [ 63%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o
+[133.031s] [ 65%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o
+[137.075s] [ 68%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o
+[141.232s] [ 70%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/p2p/AgentDiscovererLinux.cpp.o
+[145.847s] [ 72%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o
+[146.790s] [ 74%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o
+[149.146s] [ 76%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o
+[156.464s] [ 78%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o
+[167.009s] [ 80%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/ced/CedEntities.cpp.o
+[168.422s] [ 82%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/ced/CedMiddleware.cpp.o
+[170.710s] [ 85%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/p2p/AgentDiscoverer.cpp.o
+[171.600s] [ 87%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/p2p/InternalClientManager.cpp.o
+[172.295s] [ 89%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/p2p/InternalClient.cpp.o
+[176.531s] [ 91%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o
+[183.435s] [ 93%] Building CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o
+[195.243s] [ 95%] Linking CXX shared library libmicroxrcedds_agent.so
+[195.720s] [ 95%] Built target microxrcedds_agent
+[195.748s] [ 97%] Building CXX object CMakeFiles/MicroXRCEAgent.dir/microxrce_agent.cpp.o
+[197.489s] [100%] Linking CXX executable MicroXRCEAgent
+[197.793s] [100%] Built target MicroXRCEAgent
+[197.839s] No install step for 'uagent'
+[197.885s] Completed 'uagent'
+[197.936s] Built target uagent
+[197.956s] Invoked command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent -- -j4 -l4
+[197.958s] Invoking command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent
+[197.975s] -- Install configuration: "Release"
+[197.975s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.3.0.1
+[197.980s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.3.0
+[197.984s] -- Set runtime path of "/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.3.0.1" to ""
+[197.984s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so
+[197.984s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent
+[197.984s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/processor
+[197.984s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/processor/Processor.hpp
+[197.984s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/datareader
+[197.985s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/datareader/DataReader.hpp
+[197.985s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/object
+[197.985s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/object/XRCEObject.hpp
+[197.987s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/requester
+[197.991s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/requester/Requester.hpp
+[197.991s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/datawriter
+[197.991s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/datawriter/DataWriter.hpp
+[197.991s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/publisher
+[197.991s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/publisher/Publisher.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client/session
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client/session/SessionInfo.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client/session/stream
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client/session/stream/OutputStream.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client/session/stream/InputStream.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client/session/Session.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/client/ProxyClient.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/topic
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/topic/Topic.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/ArgumentParser.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/SeqNum.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/SharedMutexPriority.hpp
+[197.992s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/Functions.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/Time.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/Color.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/Conversion.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/SharedMutex.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/utils/TokenBucket.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/subscriber
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/subscriber/Subscriber.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/types
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/types/MessageHeader.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/types/Optional.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/types/XRCETypes.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/types/SubMessageHeader.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/types/TopicPubSubType.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/participant
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/participant/Participant.hpp
+[197.993s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/Agent.hpp
+[197.994s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/scheduler
+[197.994s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/scheduler/Scheduler.hpp
+[197.994s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/scheduler/PacketScheduler.hpp
+[197.994s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport
+[197.997s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint
+[197.997s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp
+[197.998s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp
+[197.998s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp
+[197.999s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp
+[197.999s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp
+[197.999s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp
+[197.999s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/stream_framing
+[197.999s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp
+[197.999s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/Server.hpp
+[198.000s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp
+[198.000s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp
+[198.000s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp
+[198.000s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp
+[198.001s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp
+[198.001s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/util
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/custom
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/custom/CustomAgent.hpp
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/TransportRc.hpp
+[198.002s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/can
+[198.003s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp
+[198.003s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery
+[198.003s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp
+[198.003s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp
+[198.003s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp
+[198.003s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/p2p
+[198.007s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/transport/SessionManager.hpp
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/p2p
+[198.008s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/p2p/InternalClient.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/p2p/InternalClientManager.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/message
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/message/InputMessage.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/message/OutputMessage.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/message/Packet.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/logger
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/logger/Logger.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/utils
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/utils/Callbacks.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/ced
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/ced/CedEntities.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/middleware/Middleware.hpp
+[198.009s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/AgentInstance.hpp
+[198.010s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/Root.hpp
+[198.010s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/visibility.hpp
+[198.010s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/reader
+[198.010s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/reader/Reader.hpp
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/replier
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/replier/Replier.hpp
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin/MicroXRCEAgent
+[198.014s] -- Set runtime path of "/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin/MicroXRCEAgent" to ""
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/include/uxr/agent/config.hpp
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/LICENSE
+[198.014s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake
+[198.015s] -- Installing: /home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake
+[198.015s] Invoked command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent

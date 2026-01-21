@@ -1,0 +1,11 @@
+rf2o_laser_odometry:
+  ros__parameters:
+    # KRİTİK: RF2O default topic'i /laser_scan, remapping ile /scan'e yönlendiriliyor
+    # Config'de default topic adını kullan (remapping çalışacak)
+    laser_scan_topic: "/laser_scan"  # Default topic (remapping /scan'e yönlendirecek)
+    odom_topic: "/odom_rf2o"  # Default topic (remapping /rf2o/odom'a yönlendirecek)
+    base_frame_id: "base_link"
+    odom_frame_id: "odom"
+    publish_tf: false  # EKF ile çakışmayı önlemek için false
+    freq: 40.0  # OPTİMİZE: 30.0 -> 40.0 (daha yüksek frekans = daha sık güncelleme = daha yüksek doğruluk)
+    init_pose_from_topic: ""  # Boş string = GT pose kullanma, otomatik initialize et

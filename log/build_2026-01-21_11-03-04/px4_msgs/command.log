@@ -1,0 +1,1 @@
+Invoking command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/px4_msgs -- -j4 -l4

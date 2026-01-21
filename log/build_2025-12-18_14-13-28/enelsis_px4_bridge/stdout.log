@@ -1,0 +1,38 @@
+running egg_info
+creating ../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info
+writing ../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/PKG-INFO
+writing dependency_links to ../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/dependency_links.txt
+writing entry points to ../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/entry_points.txt
+writing requirements to ../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/requires.txt
+writing top-level names to ../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/top_level.txt
+writing manifest file '../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/SOURCES.txt'
+reading manifest file '../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/SOURCES.txt'
+writing manifest file '../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build
+creating /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib
+creating /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib/enelsis_px4_bridge
+copying enelsis_px4_bridge/__init__.py -> /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib/enelsis_px4_bridge
+copying enelsis_px4_bridge/px4_to_imu_bridge.py -> /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib/enelsis_px4_bridge
+copying enelsis_px4_bridge/px4_imu_bridge.py -> /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib/enelsis_px4_bridge
+running install
+running install_lib
+creating /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge
+copying /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib/enelsis_px4_bridge/__init__.py -> /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge
+copying /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib/enelsis_px4_bridge/px4_to_imu_bridge.py -> /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge
+copying /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build/lib/enelsis_px4_bridge/px4_imu_bridge.py -> /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge
+byte-compiling /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge/px4_to_imu_bridge.py to px4_to_imu_bridge.cpython-310.pyc
+byte-compiling /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge/px4_imu_bridge.py to px4_imu_bridge.cpython-310.pyc
+running install_data
+creating /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/ament_index
+creating /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/ament_index/resource_index
+creating /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/ament_index/resource_index/packages
+copying resource/enelsis_px4_bridge -> /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/ament_index/resource_index/packages
+copying package.xml -> /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge
+running install_egg_info
+Copying ../../build/enelsis_px4_bridge/enelsis_px4_bridge.egg-info to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis_px4_bridge-0.0.0-py3.10.egg-info
+running install_scripts
+Installing px4_to_imu_bridge script to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/enelsis_px4_bridge
+writing list of installed files to '/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/install.log'

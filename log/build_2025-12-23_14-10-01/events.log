@@ -1,0 +1,57 @@
+[0.000000] (-) TimerEvent: {}
+[0.000134] (-) JobUnselected: {'identifier': 'enelsis_bringup'}
+[0.001859] (-) JobUnselected: {'identifier': 'enelsis_px4_bridge'}
+[0.001911] (-) JobUnselected: {'identifier': 'enelsis_robot_description'}
+[0.001938] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.001961] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.001985] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.002007] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.002028] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.002053] (px4_obstacle_publisher) JobQueued: {'identifier': 'px4_obstacle_publisher', 'dependencies': OrderedDict([('px4_msgs', '/home/ati/px4_lidar_slam_ws/install/px4_msgs')])}
+[0.002083] (px4_obstacle_publisher) JobStarted: {'identifier': 'px4_obstacle_publisher'}
+[0.099690] (-) TimerEvent: {}
+[0.203829] (-) TimerEvent: {}
+[0.304044] (-) TimerEvent: {}
+[0.404792] (-) TimerEvent: {}
+[0.504970] (-) TimerEvent: {}
+[0.605153] (-) TimerEvent: {}
+[0.705348] (-) TimerEvent: {}
+[0.808245] (-) TimerEvent: {}
+[0.891907] (px4_obstacle_publisher) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher/build', '--no-deps', 'symlink_data'], 'cwd': '/home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/ati', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'USER': 'ati', 'LC_TIME': 'tr_TR.UTF-8', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'CI': '1', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/ati', 'CHROME_DESKTOP': 'cursor.desktop', 'OLDPWD': '/home/ati/px4_lidar_slam_ws', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-9d6685ed-2.2.-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/cursor.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'tr_TR.UTF-8', 'MANAGERPID': '3924', 'SYSTEMD_EXEC_PID': '4162', 'IM_CONFIG_CHECK_ENV': '1', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '6617', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'VSCODE_L10N_BUNDLE_LOCATION': '', 'COLCON_PREFIX_PATH': '/home/ati/px4_lidar_slam_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ati', 'FORCE_COLOR': '0', 'JOURNAL_STREAM': '8:44884', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ati', 'TERM': 'dumb', 'EVERYSPHERE_RIPGREP_PATH': '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/bin:/home/ati/.local/bin:/home/ati/.local/bin:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin:/opt/ros/humble/bin:/home/ati/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/ati:@/tmp/.ICE-unix/4136,unix/ati:/tmp/.ICE-unix/4136', 'INVOCATION_ID': '9dc8974ab7cc4ed3bece8a9e3779bfca', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'tr_TR.UTF-8', 'VSCODE_PROCESS_TITLE': 'extension-host  [2-4]', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'CURSOR_AGENT': '1', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'LC_TELEPHONE': 'tr_TR.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.NGPRH3', 'LS_COLORS': '', 'CURSOR_TRACE_ID': '8fe99c7323eb43728ffbfad6691934da', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description:/opt/ros/humble', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'tr_TR.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'tr_TR.UTF-8', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'tr_TR.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/ati/.config/Cursor/CachedData/b3573281c4775bfc6bba466bf6563d3d498d1070', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher:/home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/build/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'tr_TR.UTF-8', 'LC_PAPER': 'tr_TR.UTF-8', 'COLCON': '1', '_ZO_DOCTOR': '0', 'CMAKE_PREFIX_PATH': '/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description', 'VSCODE_PID': '6617'}, 'shell': False}
+[0.908361] (-) TimerEvent: {}
+[1.008580] (-) TimerEvent: {}
+[1.111216] (-) TimerEvent: {}
+[1.211392] (-) TimerEvent: {}
+[1.255209] (px4_obstacle_publisher) StdoutLine: {'line': b'running develop\n'}
+[1.311854] (-) TimerEvent: {}
+[1.412034] (-) TimerEvent: {}
+[1.456284] (px4_obstacle_publisher) StdoutLine: {'line': b'running egg_info\n'}
+[1.456489] (px4_obstacle_publisher) StdoutLine: {'line': b'creating px4_obstacle_publisher.egg-info\n'}
+[1.456566] (px4_obstacle_publisher) StdoutLine: {'line': b'writing px4_obstacle_publisher.egg-info/PKG-INFO\n'}
+[1.456635] (px4_obstacle_publisher) StdoutLine: {'line': b'writing dependency_links to px4_obstacle_publisher.egg-info/dependency_links.txt\n'}
+[1.456702] (px4_obstacle_publisher) StdoutLine: {'line': b'writing entry points to px4_obstacle_publisher.egg-info/entry_points.txt\n'}
+[1.456768] (px4_obstacle_publisher) StdoutLine: {'line': b'writing requirements to px4_obstacle_publisher.egg-info/requires.txt\n'}
+[1.456832] (px4_obstacle_publisher) StdoutLine: {'line': b'writing top-level names to px4_obstacle_publisher.egg-info/top_level.txt\n'}
+[1.456896] (px4_obstacle_publisher) StdoutLine: {'line': b"writing manifest file 'px4_obstacle_publisher.egg-info/SOURCES.txt'\n"}
+[1.459488] (px4_obstacle_publisher) StdoutLine: {'line': b"reading manifest file 'px4_obstacle_publisher.egg-info/SOURCES.txt'\n"}
+[1.460965] (px4_obstacle_publisher) StdoutLine: {'line': b"writing manifest file 'px4_obstacle_publisher.egg-info/SOURCES.txt'\n"}
+[1.463460] (px4_obstacle_publisher) StdoutLine: {'line': b'running build_ext\n'}
+[1.464107] (px4_obstacle_publisher) StdoutLine: {'line': b'Creating /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/lib/python3.10/site-packages/px4-obstacle-publisher.egg-link (link to .)\n'}
+[1.465778] (px4_obstacle_publisher) StdoutLine: {'line': b'Installing obstacle_distance_inspector script to /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/bin\n'}
+[1.468449] (px4_obstacle_publisher) StdoutLine: {'line': b'Installing scan_to_obstacle_distance script to /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/bin\n'}
+[1.468686] (px4_obstacle_publisher) StdoutLine: {'line': b'\n'}
+[1.468755] (px4_obstacle_publisher) StdoutLine: {'line': b'Installed /home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher\n'}
+[1.468819] (px4_obstacle_publisher) StdoutLine: {'line': b'running symlink_data\n'}
+[1.468880] (px4_obstacle_publisher) StdoutLine: {'line': b'creating /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/ament_index\n'}
+[1.468943] (px4_obstacle_publisher) StdoutLine: {'line': b'creating /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/ament_index/resource_index\n'}
+[1.469005] (px4_obstacle_publisher) StdoutLine: {'line': b'creating /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/ament_index/resource_index/packages\n'}
+[1.469067] (px4_obstacle_publisher) StdoutLine: {'line': b'symbolically linking /home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher/resource/px4_obstacle_publisher -> /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/ament_index/resource_index/packages\n'}
+[1.469131] (px4_obstacle_publisher) StdoutLine: {'line': b'symbolically linking /home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher/package.xml -> /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/px4_obstacle_publisher\n'}
+[1.469221] (px4_obstacle_publisher) StdoutLine: {'line': b'creating /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/px4_obstacle_publisher/launch\n'}
+[1.469286] (px4_obstacle_publisher) StdoutLine: {'line': b'symbolically linking /home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher/launch/scan_to_obstacle_distance.launch.py -> /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/px4_obstacle_publisher/launch\n'}
+[1.469358] (px4_obstacle_publisher) StdoutLine: {'line': b'creating /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/px4_obstacle_publisher/config\n'}
+[1.469419] (px4_obstacle_publisher) StdoutLine: {'line': b'symbolically linking /home/ati/px4_lidar_slam_ws/build/px4_obstacle_publisher/config/px4_obstacle_publisher.yaml -> /home/ati/px4_lidar_slam_ws/install/px4_obstacle_publisher/share/px4_obstacle_publisher/config\n'}
+[1.513225] (-) TimerEvent: {}
+[1.533818] (px4_obstacle_publisher) CommandEnded: {'returncode': 0}
+[1.558742] (px4_obstacle_publisher) JobEnded: {'identifier': 'px4_obstacle_publisher', 'rc': 0}
+[1.559744] (-) EventReactorShutdown: {}

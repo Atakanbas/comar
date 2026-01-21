@@ -1,0 +1,31 @@
+# Micro-XRCE-DDS Agent Topic Configuration
+# This file configures which PX4 uORB topics are bridged to/from ROS 2
+#
+# Usage:
+#   MicroXRCEAgent udp4 -p 8888 -r /path/to/dds_topics.yaml
+#
+# Note: This configuration assumes px4_msgs package is built in ROS 2 workspace
+
+# Publications: PX4 → ROS 2 (PX4 publishes, ROS 2 subscribes)
+publications:
+  # Wheel encoder data from arduino_enc_i2c module
+  # Front: steering angle (rad), Rear: speed (m/s) and distance (m)
+  - topic: /fmu/out/wheel_encoders
+    type: px4_msgs/msg/WheelEncoders
+
+  # IMU data (already being used by px4_imu_bridge.py)
+  - topic: /fmu/out/vehicle_imu
+    type: px4_msgs/msg/VehicleImu
+
+  # Vehicle status for monitoring
+  - topic: /fmu/out/vehicle_status
+    type: px4_msgs/msg/VehicleStatus
+
+# Subscriptions: ROS 2 → PX4 (ROS 2 publishes, PX4 subscribes)
+subscriptions:
+  # Lidar obstacle distance from scan_to_obstacle_distance.py
+  # Used by rover_lidar_guard module for autonomous navigation
+  - topic: /fmu/in/obstacle_distance
+    type: px4_msgs/msg/ObstacleDistance
+
+

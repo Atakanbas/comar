@@ -1,0 +1,12 @@
+[0.000000] (-) TimerEvent: {}
+[0.002539] (-) JobUnselected: {'identifier': 'enelsis_px4_bridge'}
+[0.002599] (-) JobUnselected: {'identifier': 'enelsis_robot_description'}
+[0.002617] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.002633] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.002648] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.002663] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.002678] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.002696] (enelsis_bringup) JobQueued: {'identifier': 'enelsis_bringup', 'dependencies': OrderedDict([('rf2o_laser_odometry', '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry'), ('ydlidar_ros2_driver', '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver')])}
+[0.002720] (enelsis_bringup) JobStarted: {'identifier': 'enelsis_bringup'}
+[0.009167] (enelsis_bringup) JobEnded: {'identifier': 'enelsis_bringup', 'rc': 1}
+[0.010011] (-) EventReactorShutdown: {}

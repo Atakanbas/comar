@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing enelsis_px4_bridge.egg-info/PKG-INFO
+writing dependency_links to enelsis_px4_bridge.egg-info/dependency_links.txt
+writing entry points to enelsis_px4_bridge.egg-info/entry_points.txt
+writing requirements to enelsis_px4_bridge.egg-info/requires.txt
+writing top-level names to enelsis_px4_bridge.egg-info/top_level.txt
+reading manifest file 'enelsis_px4_bridge.egg-info/SOURCES.txt'
+writing manifest file 'enelsis_px4_bridge.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis-px4-bridge.egg-link (link to .)
+Installing cmd_vel_to_px4_bridge script to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/enelsis_px4_bridge
+Installing px4_to_imu_bridge script to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/enelsis_px4_bridge
+Installing simple_obstacle_stop script to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/enelsis_px4_bridge
+
+Installed /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge
+running symlink_data
+symbolically linking /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/resource/enelsis_px4_bridge -> /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/ament_index/resource_index/packages
+symbolically linking /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/package.xml -> /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge

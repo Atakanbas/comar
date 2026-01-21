@@ -1,0 +1,1298 @@
+[0.000000] (-) TimerEvent: {}
+[0.000101] (-) JobUnselected: {'identifier': 'enelsis_bringup'}
+[0.000137] (-) JobUnselected: {'identifier': 'enelsis_px4_bridge'}
+[0.000155] (-) JobUnselected: {'identifier': 'enelsis_robot_description'}
+[0.000171] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.000187] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.000202] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.000217] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.000237] (px4_msgs) JobQueued: {'identifier': 'px4_msgs', 'dependencies': OrderedDict()}
+[0.001710] (px4_msgs) JobStarted: {'identifier': 'px4_msgs'}
+[0.012008] (px4_msgs) JobProgress: {'identifier': 'px4_msgs', 'progress': 'cmake'}
+[0.013060] (px4_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/ati/px4_lidar_slam_ws/src/px4_msgs', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ati/px4_lidar_slam_ws/install/px4_msgs'], 'cwd': '/home/ati/px4_lidar_slam_ws/build/px4_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/ati'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('USER', 'ati'), ('LC_TIME', 'tr_TR.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('CI', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ati'), ('CHROME_DESKTOP', 'cursor.desktop'), ('OLDPWD', '/home/ati/px4_lidar_slam_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9d6685ed-2.2.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'tr_TR.UTF-8'), ('MANAGERPID', '1762'), ('SYSTEMD_EXEC_PID', '2051'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '10503'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ati'), ('FORCE_COLOR', '0'), ('JOURNAL_STREAM', '8:15849'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ati'), ('TERM', 'dumb'), ('EVERYSPHERE_RIPGREP_PATH', '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ati:@/tmp/.ICE-unix/2028,unix/ati:/tmp/.ICE-unix/2028'), ('INVOCATION_ID', '9c215d4af5784f27b0dd7a9c65d5ea2b'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'tr_TR.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host  [1-3]'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'tr_TR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.XBJ6H3'), ('LS_COLORS', ''), ('CURSOR_TRACE_ID', '2e9ea3b8c2bc4da7a89b9da5372f19bc'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'tr_TR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'tr_TR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'tr_TR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ati/px4_lidar_slam_ws/build/px4_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/ati/.config/Cursor/CachedData/b3573281c4775bfc6bba466bf6563d3d498d1070'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'tr_TR.UTF-8'), ('LC_PAPER', 'tr_TR.UTF-8'), ('COLCON', '1'), ('_ZO_DOCTOR', '0'), ('CMAKE_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble'), ('VSCODE_PID', '10503')]), 'shell': False}
+[0.030802] (px4_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.100058] (-) TimerEvent: {}
+[0.199207] (px4_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.200300] (-) TimerEvent: {}
+[0.210413] (px4_msgs) StdoutLine: {'line': b'-- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)\n'}
+[0.235254] (px4_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.240375] (px4_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.245508] (px4_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.257602] (px4_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.272370] (px4_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.285730] (px4_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.300411] (-) TimerEvent: {}
+[0.400591] (-) TimerEvent: {}
+[0.500817] (-) TimerEvent: {}
+[0.601019] (-) TimerEvent: {}
+[0.701213] (-) TimerEvent: {}
+[0.801955] (-) TimerEvent: {}
+[0.902145] (-) TimerEvent: {}
+[1.002323] (-) TimerEvent: {}
+[1.102503] (-) TimerEvent: {}
+[1.202679] (-) TimerEvent: {}
+[1.302856] (-) TimerEvent: {}
+[1.403023] (-) TimerEvent: {}
+[1.503204] (-) TimerEvent: {}
+[1.603373] (-) TimerEvent: {}
+[1.704400] (-) TimerEvent: {}
+[1.804576] (-) TimerEvent: {}
+[1.904752] (-) TimerEvent: {}
+[2.004932] (-) TimerEvent: {}
+[2.105140] (-) TimerEvent: {}
+[2.206150] (-) TimerEvent: {}
+[2.306334] (-) TimerEvent: {}
+[2.406525] (-) TimerEvent: {}
+[2.506728] (-) TimerEvent: {}
+[2.548846] (px4_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.606817] (-) TimerEvent: {}
+[2.707003] (-) TimerEvent: {}
+[2.807148] (-) TimerEvent: {}
+[2.907326] (-) TimerEvent: {}
+[3.003930] (px4_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.007397] (-) TimerEvent: {}
+[3.107561] (-) TimerEvent: {}
+[3.181741] (px4_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.207666] (-) TimerEvent: {}
+[3.209285] (px4_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.236973] (px4_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.237176] (px4_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.237265] (px4_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.307771] (-) TimerEvent: {}
+[3.361348] (px4_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.407876] (-) TimerEvent: {}
+[3.508072] (-) TimerEvent: {}
+[3.608291] (-) TimerEvent: {}
+[3.708612] (-) TimerEvent: {}
+[3.809163] (-) TimerEvent: {}
+[3.878747] (px4_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[3.909274] (-) TimerEvent: {}
+[3.933472] (px4_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/ati/px4_lidar_slam_ws/build/px4_msgs\n'}
+[3.961262] (px4_msgs) CommandEnded: {'returncode': 0}
+[3.963514] (px4_msgs) JobProgress: {'identifier': 'px4_msgs', 'progress': 'build'}
+[3.963597] (px4_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ati/px4_lidar_slam_ws/build/px4_msgs', '--', '-j4', '-l4'], 'cwd': '/home/ati/px4_lidar_slam_ws/build/px4_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/ati'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('USER', 'ati'), ('LC_TIME', 'tr_TR.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('CI', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ati'), ('CHROME_DESKTOP', 'cursor.desktop'), ('OLDPWD', '/home/ati/px4_lidar_slam_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9d6685ed-2.2.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'tr_TR.UTF-8'), ('MANAGERPID', '1762'), ('SYSTEMD_EXEC_PID', '2051'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '10503'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ati'), ('FORCE_COLOR', '0'), ('JOURNAL_STREAM', '8:15849'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ati'), ('TERM', 'dumb'), ('EVERYSPHERE_RIPGREP_PATH', '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ati:@/tmp/.ICE-unix/2028,unix/ati:/tmp/.ICE-unix/2028'), ('INVOCATION_ID', '9c215d4af5784f27b0dd7a9c65d5ea2b'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'tr_TR.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host  [1-3]'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'tr_TR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.XBJ6H3'), ('LS_COLORS', ''), ('CURSOR_TRACE_ID', '2e9ea3b8c2bc4da7a89b9da5372f19bc'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'tr_TR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'tr_TR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'tr_TR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ati/px4_lidar_slam_ws/build/px4_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/ati/.config/Cursor/CachedData/b3573281c4775bfc6bba466bf6563d3d498d1070'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'tr_TR.UTF-8'), ('LC_PAPER', 'tr_TR.UTF-8'), ('COLCON', '1'), ('_ZO_DOCTOR', '0'), ('CMAKE_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble'), ('VSCODE_PID', '10503')]), 'shell': False}
+[4.013180] (-) TimerEvent: {}
+[4.113423] (-) TimerEvent: {}
+[4.213667] (-) TimerEvent: {}
+[4.313859] (-) TimerEvent: {}
+[4.414077] (-) TimerEvent: {}
+[4.514306] (-) TimerEvent: {}
+[4.577446] (px4_msgs) StderrLine: {'line': b"failed to create symbolic link '/home/ati/px4_lidar_slam_ws/build/px4_msgs/ament_cmake_python/px4_msgs/px4_msgs' because existing path cannot be removed: Is a directory\n"}
+[4.577881] (px4_msgs) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_px4_msgs.dir/build.make:70: CMakeFiles/ament_cmake_python_symlink_px4_msgs] Error 1\n'}
+[4.577994] (px4_msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:421: CMakeFiles/ament_cmake_python_symlink_px4_msgs.dir/all] Error 2\n'}
+[4.578060] (px4_msgs) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[4.582951] (px4_msgs) StdoutLine: {'line': b'[  0%] Generating C code for ROS interfaces\n'}
+[4.613759] (px4_msgs) StdoutLine: {'line': b'[  0%] Built target px4_msgs__cpp\n'}
+[4.614379] (-) TimerEvent: {}
+[4.714541] (-) TimerEvent: {}
+[4.814758] (-) TimerEvent: {}
+[4.914950] (-) TimerEvent: {}
+[5.015145] (-) TimerEvent: {}
+[5.115318] (-) TimerEvent: {}
+[5.215505] (-) TimerEvent: {}
+[5.318147] (-) TimerEvent: {}
+[5.418342] (-) TimerEvent: {}
+[5.518585] (-) TimerEvent: {}
+[5.618822] (-) TimerEvent: {}
+[5.719069] (-) TimerEvent: {}
+[5.819372] (-) TimerEvent: {}
+[5.919829] (-) TimerEvent: {}
+[6.020147] (-) TimerEvent: {}
+[6.121634] (-) TimerEvent: {}
+[6.221855] (-) TimerEvent: {}
+[6.322066] (-) TimerEvent: {}
+[6.422296] (-) TimerEvent: {}
+[6.522512] (-) TimerEvent: {}
+[6.622722] (-) TimerEvent: {}
+[6.723047] (-) TimerEvent: {}
+[6.823415] (-) TimerEvent: {}
+[6.923607] (-) TimerEvent: {}
+[7.024357] (-) TimerEvent: {}
+[7.124560] (-) TimerEvent: {}
+[7.224755] (-) TimerEvent: {}
+[7.325385] (-) TimerEvent: {}
+[7.425584] (-) TimerEvent: {}
+[7.525798] (-) TimerEvent: {}
+[7.626010] (-) TimerEvent: {}
+[7.726252] (-) TimerEvent: {}
+[7.826670] (-) TimerEvent: {}
+[7.926869] (-) TimerEvent: {}
+[8.027156] (-) TimerEvent: {}
+[8.127375] (-) TimerEvent: {}
+[8.227613] (-) TimerEvent: {}
+[8.327882] (-) TimerEvent: {}
+[8.428147] (-) TimerEvent: {}
+[8.528355] (-) TimerEvent: {}
+[8.628552] (-) TimerEvent: {}
+[8.728901] (-) TimerEvent: {}
+[8.830085] (-) TimerEvent: {}
+[8.930355] (-) TimerEvent: {}
+[9.031533] (-) TimerEvent: {}
+[9.131718] (-) TimerEvent: {}
+[9.231904] (-) TimerEvent: {}
+[9.332120] (-) TimerEvent: {}
+[9.433157] (-) TimerEvent: {}
+[9.533397] (-) TimerEvent: {}
+[9.633605] (-) TimerEvent: {}
+[9.733806] (-) TimerEvent: {}
+[9.834009] (-) TimerEvent: {}
+[9.934400] (-) TimerEvent: {}
+[10.034634] (-) TimerEvent: {}
+[10.137173] (-) TimerEvent: {}
+[10.237602] (-) TimerEvent: {}
+[10.337785] (-) TimerEvent: {}
+[10.438009] (-) TimerEvent: {}
+[10.538207] (-) TimerEvent: {}
+[10.638483] (-) TimerEvent: {}
+[10.738678] (-) TimerEvent: {}
+[10.838868] (-) TimerEvent: {}
+[10.939051] (-) TimerEvent: {}
+[11.039455] (-) TimerEvent: {}
+[11.139636] (-) TimerEvent: {}
+[11.239832] (-) TimerEvent: {}
+[11.340414] (-) TimerEvent: {}
+[11.440605] (-) TimerEvent: {}
+[11.540782] (-) TimerEvent: {}
+[11.641037] (-) TimerEvent: {}
+[11.741371] (-) TimerEvent: {}
+[11.842997] (-) TimerEvent: {}
+[11.943165] (-) TimerEvent: {}
+[12.043386] (-) TimerEvent: {}
+[12.143611] (-) TimerEvent: {}
+[12.243828] (-) TimerEvent: {}
+[12.344027] (-) TimerEvent: {}
+[12.444506] (-) TimerEvent: {}
+[12.544696] (-) TimerEvent: {}
+[12.644891] (-) TimerEvent: {}
+[12.745113] (-) TimerEvent: {}
+[12.845539] (-) TimerEvent: {}
+[12.945720] (-) TimerEvent: {}
+[13.046029] (-) TimerEvent: {}
+[13.146250] (-) TimerEvent: {}
+[13.246566] (-) TimerEvent: {}
+[13.346838] (-) TimerEvent: {}
+[13.447048] (-) TimerEvent: {}
+[13.547436] (-) TimerEvent: {}
+[13.647621] (-) TimerEvent: {}
+[13.747791] (-) TimerEvent: {}
+[13.847982] (-) TimerEvent: {}
+[13.948155] (-) TimerEvent: {}
+[14.048406] (-) TimerEvent: {}
+[14.149059] (-) TimerEvent: {}
+[14.249276] (-) TimerEvent: {}
+[14.349485] (-) TimerEvent: {}
+[14.449882] (-) TimerEvent: {}
+[14.550079] (-) TimerEvent: {}
+[14.650267] (-) TimerEvent: {}
+[14.750448] (-) TimerEvent: {}
+[14.850638] (-) TimerEvent: {}
+[14.950826] (-) TimerEvent: {}
+[15.051001] (-) TimerEvent: {}
+[15.151146] (-) TimerEvent: {}
+[15.251326] (-) TimerEvent: {}
+[15.351521] (-) TimerEvent: {}
+[15.451710] (-) TimerEvent: {}
+[15.552149] (-) TimerEvent: {}
+[15.652332] (-) TimerEvent: {}
+[15.752542] (-) TimerEvent: {}
+[15.852751] (-) TimerEvent: {}
+[15.953173] (-) TimerEvent: {}
+[16.053366] (-) TimerEvent: {}
+[16.153628] (-) TimerEvent: {}
+[16.254017] (-) TimerEvent: {}
+[16.355917] (-) TimerEvent: {}
+[16.456188] (-) TimerEvent: {}
+[16.556393] (-) TimerEvent: {}
+[16.656593] (-) TimerEvent: {}
+[16.756783] (-) TimerEvent: {}
+[16.857165] (-) TimerEvent: {}
+[16.957380] (-) TimerEvent: {}
+[17.058205] (-) TimerEvent: {}
+[17.158465] (-) TimerEvent: {}
+[17.258978] (-) TimerEvent: {}
+[17.359260] (-) TimerEvent: {}
+[17.460460] (-) TimerEvent: {}
+[17.560738] (-) TimerEvent: {}
+[17.661014] (-) TimerEvent: {}
+[17.761420] (-) TimerEvent: {}
+[17.861983] (-) TimerEvent: {}
+[17.962171] (-) TimerEvent: {}
+[18.064174] (-) TimerEvent: {}
+[18.164383] (-) TimerEvent: {}
+[18.264595] (-) TimerEvent: {}
+[18.364868] (-) TimerEvent: {}
+[18.465151] (-) TimerEvent: {}
+[18.566288] (-) TimerEvent: {}
+[18.666555] (-) TimerEvent: {}
+[18.766935] (-) TimerEvent: {}
+[18.867361] (-) TimerEvent: {}
+[18.969297] (-) TimerEvent: {}
+[19.069490] (-) TimerEvent: {}
+[19.169698] (-) TimerEvent: {}
+[19.269919] (-) TimerEvent: {}
+[19.370155] (-) TimerEvent: {}
+[19.470350] (-) TimerEvent: {}
+[19.570545] (-) TimerEvent: {}
+[19.670739] (-) TimerEvent: {}
+[19.771077] (-) TimerEvent: {}
+[19.871274] (-) TimerEvent: {}
+[19.971577] (-) TimerEvent: {}
+[20.072577] (-) TimerEvent: {}
+[20.172766] (-) TimerEvent: {}
+[20.273010] (-) TimerEvent: {}
+[20.373234] (-) TimerEvent: {}
+[20.474383] (-) TimerEvent: {}
+[20.574581] (-) TimerEvent: {}
+[20.674789] (-) TimerEvent: {}
+[20.774983] (-) TimerEvent: {}
+[20.875172] (-) TimerEvent: {}
+[20.975407] (-) TimerEvent: {}
+[21.078318] (-) TimerEvent: {}
+[21.178585] (-) TimerEvent: {}
+[21.278928] (-) TimerEvent: {}
+[21.379437] (-) TimerEvent: {}
+[21.479819] (-) TimerEvent: {}
+[21.580119] (-) TimerEvent: {}
+[21.680427] (-) TimerEvent: {}
+[21.780864] (-) TimerEvent: {}
+[21.881061] (-) TimerEvent: {}
+[21.981250] (-) TimerEvent: {}
+[22.081699] (-) TimerEvent: {}
+[22.181940] (-) TimerEvent: {}
+[22.282146] (-) TimerEvent: {}
+[22.383197] (-) TimerEvent: {}
+[22.483395] (-) TimerEvent: {}
+[22.583590] (-) TimerEvent: {}
+[22.683772] (-) TimerEvent: {}
+[22.783944] (-) TimerEvent: {}
+[22.884401] (-) TimerEvent: {}
+[22.985710] (-) TimerEvent: {}
+[23.085928] (-) TimerEvent: {}
+[23.186139] (-) TimerEvent: {}
+[23.286469] (-) TimerEvent: {}
+[23.386795] (-) TimerEvent: {}
+[23.486983] (-) TimerEvent: {}
+[23.587145] (-) TimerEvent: {}
+[23.687324] (-) TimerEvent: {}
+[23.787498] (-) TimerEvent: {}
+[23.887675] (-) TimerEvent: {}
+[23.987981] (-) TimerEvent: {}
+[24.088305] (-) TimerEvent: {}
+[24.188504] (-) TimerEvent: {}
+[24.288804] (-) TimerEvent: {}
+[24.389084] (-) TimerEvent: {}
+[24.489329] (-) TimerEvent: {}
+[24.589836] (-) TimerEvent: {}
+[24.690781] (-) TimerEvent: {}
+[24.790967] (-) TimerEvent: {}
+[24.891156] (-) TimerEvent: {}
+[24.991362] (-) TimerEvent: {}
+[25.091556] (-) TimerEvent: {}
+[25.191767] (-) TimerEvent: {}
+[25.291967] (-) TimerEvent: {}
+[25.392205] (-) TimerEvent: {}
+[25.492401] (-) TimerEvent: {}
+[25.593170] (-) TimerEvent: {}
+[25.693375] (-) TimerEvent: {}
+[25.793587] (-) TimerEvent: {}
+[25.893812] (-) TimerEvent: {}
+[25.994088] (-) TimerEvent: {}
+[26.094575] (-) TimerEvent: {}
+[26.195183] (-) TimerEvent: {}
+[26.295438] (-) TimerEvent: {}
+[26.395776] (-) TimerEvent: {}
+[26.496070] (-) TimerEvent: {}
+[26.596401] (-) TimerEvent: {}
+[26.696594] (-) TimerEvent: {}
+[26.796843] (-) TimerEvent: {}
+[26.897051] (-) TimerEvent: {}
+[26.997298] (-) TimerEvent: {}
+[27.097940] (-) TimerEvent: {}
+[27.198163] (-) TimerEvent: {}
+[27.298354] (-) TimerEvent: {}
+[27.399174] (-) TimerEvent: {}
+[27.499385] (-) TimerEvent: {}
+[27.599580] (-) TimerEvent: {}
+[27.699767] (-) TimerEvent: {}
+[27.799980] (-) TimerEvent: {}
+[27.900242] (-) TimerEvent: {}
+[28.000616] (-) TimerEvent: {}
+[28.100851] (-) TimerEvent: {}
+[28.201045] (-) TimerEvent: {}
+[28.301246] (-) TimerEvent: {}
+[28.401439] (-) TimerEvent: {}
+[28.502071] (-) TimerEvent: {}
+[28.602276] (-) TimerEvent: {}
+[28.702477] (-) TimerEvent: {}
+[28.802804] (-) TimerEvent: {}
+[28.904292] (-) TimerEvent: {}
+[29.004515] (-) TimerEvent: {}
+[29.104734] (-) TimerEvent: {}
+[29.204957] (-) TimerEvent: {}
+[29.305154] (-) TimerEvent: {}
+[29.405346] (-) TimerEvent: {}
+[29.505544] (-) TimerEvent: {}
+[29.605766] (-) TimerEvent: {}
+[29.705985] (-) TimerEvent: {}
+[29.806181] (-) TimerEvent: {}
+[29.906400] (-) TimerEvent: {}
+[30.006726] (-) TimerEvent: {}
+[30.106967] (-) TimerEvent: {}
+[30.207280] (-) TimerEvent: {}
+[30.307689] (-) TimerEvent: {}
+[30.408160] (-) TimerEvent: {}
+[30.508694] (-) TimerEvent: {}
+[30.608944] (-) TimerEvent: {}
+[30.710199] (-) TimerEvent: {}
+[30.810481] (-) TimerEvent: {}
+[30.910709] (-) TimerEvent: {}
+[31.010948] (-) TimerEvent: {}
+[31.111177] (-) TimerEvent: {}
+[31.211384] (-) TimerEvent: {}
+[31.311595] (-) TimerEvent: {}
+[31.412118] (-) TimerEvent: {}
+[31.513296] (-) TimerEvent: {}
+[31.613501] (-) TimerEvent: {}
+[31.713701] (-) TimerEvent: {}
+[31.813897] (-) TimerEvent: {}
+[31.914119] (-) TimerEvent: {}
+[32.014982] (-) TimerEvent: {}
+[32.115153] (-) TimerEvent: {}
+[32.215346] (-) TimerEvent: {}
+[32.315540] (-) TimerEvent: {}
+[32.415741] (-) TimerEvent: {}
+[32.515936] (-) TimerEvent: {}
+[32.616158] (-) TimerEvent: {}
+[32.716358] (-) TimerEvent: {}
+[32.816539] (-) TimerEvent: {}
+[32.916802] (-) TimerEvent: {}
+[33.017059] (-) TimerEvent: {}
+[33.118344] (-) TimerEvent: {}
+[33.218560] (-) TimerEvent: {}
+[33.318749] (-) TimerEvent: {}
+[33.418934] (-) TimerEvent: {}
+[33.519497] (-) TimerEvent: {}
+[33.619670] (-) TimerEvent: {}
+[33.719848] (-) TimerEvent: {}
+[33.820021] (-) TimerEvent: {}
+[33.920168] (-) TimerEvent: {}
+[34.020500] (-) TimerEvent: {}
+[34.120693] (-) TimerEvent: {}
+[34.221012] (-) TimerEvent: {}
+[34.321200] (-) TimerEvent: {}
+[34.421377] (-) TimerEvent: {}
+[34.523152] (-) TimerEvent: {}
+[34.623325] (-) TimerEvent: {}
+[34.723508] (-) TimerEvent: {}
+[34.823713] (-) TimerEvent: {}
+[34.923943] (-) TimerEvent: {}
+[35.024158] (-) TimerEvent: {}
+[35.124372] (-) TimerEvent: {}
+[35.224590] (-) TimerEvent: {}
+[35.324771] (-) TimerEvent: {}
+[35.424959] (-) TimerEvent: {}
+[35.525146] (-) TimerEvent: {}
+[35.625446] (-) TimerEvent: {}
+[35.726914] (-) TimerEvent: {}
+[35.827171] (-) TimerEvent: {}
+[35.927538] (-) TimerEvent: {}
+[36.027787] (-) TimerEvent: {}
+[36.128008] (-) TimerEvent: {}
+[36.228251] (-) TimerEvent: {}
+[36.328451] (-) TimerEvent: {}
+[36.428658] (-) TimerEvent: {}
+[36.528873] (-) TimerEvent: {}
+[36.629265] (-) TimerEvent: {}
+[36.729689] (-) TimerEvent: {}
+[36.830166] (-) TimerEvent: {}
+[36.931160] (-) TimerEvent: {}
+[37.031357] (-) TimerEvent: {}
+[37.131554] (-) TimerEvent: {}
+[37.231754] (-) TimerEvent: {}
+[37.331946] (-) TimerEvent: {}
+[37.432154] (-) TimerEvent: {}
+[37.533170] (-) TimerEvent: {}
+[37.633389] (-) TimerEvent: {}
+[37.733586] (-) TimerEvent: {}
+[37.833785] (-) TimerEvent: {}
+[37.933976] (-) TimerEvent: {}
+[38.034522] (-) TimerEvent: {}
+[38.134724] (-) TimerEvent: {}
+[38.234930] (-) TimerEvent: {}
+[38.335259] (-) TimerEvent: {}
+[38.436294] (-) TimerEvent: {}
+[38.536499] (-) TimerEvent: {}
+[38.636757] (-) TimerEvent: {}
+[38.737005] (-) TimerEvent: {}
+[38.837170] (-) TimerEvent: {}
+[38.937375] (-) TimerEvent: {}
+[39.037691] (-) TimerEvent: {}
+[39.137909] (-) TimerEvent: {}
+[39.238261] (-) TimerEvent: {}
+[39.338583] (-) TimerEvent: {}
+[39.438887] (-) TimerEvent: {}
+[39.539131] (-) TimerEvent: {}
+[39.639997] (-) TimerEvent: {}
+[39.740162] (-) TimerEvent: {}
+[39.840345] (-) TimerEvent: {}
+[39.940501] (-) TimerEvent: {}
+[40.041187] (-) TimerEvent: {}
+[40.141386] (-) TimerEvent: {}
+[40.241557] (-) TimerEvent: {}
+[40.341747] (-) TimerEvent: {}
+[40.442454] (-) TimerEvent: {}
+[40.543135] (-) TimerEvent: {}
+[40.643334] (-) TimerEvent: {}
+[40.743525] (-) TimerEvent: {}
+[40.844020] (-) TimerEvent: {}
+[40.944283] (-) TimerEvent: {}
+[41.044497] (-) TimerEvent: {}
+[41.145188] (-) TimerEvent: {}
+[41.245380] (-) TimerEvent: {}
+[41.345556] (-) TimerEvent: {}
+[41.446000] (-) TimerEvent: {}
+[41.546225] (-) TimerEvent: {}
+[41.646621] (-) TimerEvent: {}
+[41.746812] (-) TimerEvent: {}
+[41.847112] (-) TimerEvent: {}
+[41.947328] (-) TimerEvent: {}
+[42.048038] (-) TimerEvent: {}
+[42.148253] (-) TimerEvent: {}
+[42.248458] (-) TimerEvent: {}
+[42.348647] (-) TimerEvent: {}
+[42.448835] (-) TimerEvent: {}
+[42.549236] (-) TimerEvent: {}
+[42.649630] (-) TimerEvent: {}
+[42.749840] (-) TimerEvent: {}
+[42.850030] (-) TimerEvent: {}
+[42.950230] (-) TimerEvent: {}
+[43.050477] (-) TimerEvent: {}
+[43.151185] (-) TimerEvent: {}
+[43.251394] (-) TimerEvent: {}
+[43.351593] (-) TimerEvent: {}
+[43.451808] (-) TimerEvent: {}
+[43.552663] (-) TimerEvent: {}
+[43.652852] (-) TimerEvent: {}
+[43.753040] (-) TimerEvent: {}
+[43.853464] (-) TimerEvent: {}
+[43.954963] (-) TimerEvent: {}
+[44.055165] (-) TimerEvent: {}
+[44.155368] (-) TimerEvent: {}
+[44.255636] (-) TimerEvent: {}
+[44.356165] (-) TimerEvent: {}
+[44.456490] (-) TimerEvent: {}
+[44.556976] (-) TimerEvent: {}
+[44.657323] (-) TimerEvent: {}
+[44.757503] (-) TimerEvent: {}
+[44.857680] (-) TimerEvent: {}
+[44.957862] (-) TimerEvent: {}
+[45.059167] (-) TimerEvent: {}
+[45.159401] (-) TimerEvent: {}
+[45.259625] (-) TimerEvent: {}
+[45.359823] (-) TimerEvent: {}
+[45.460045] (-) TimerEvent: {}
+[45.561171] (-) TimerEvent: {}
+[45.661372] (-) TimerEvent: {}
+[45.761784] (-) TimerEvent: {}
+[45.862315] (-) TimerEvent: {}
+[45.962513] (-) TimerEvent: {}
+[46.062715] (-) TimerEvent: {}
+[46.162898] (-) TimerEvent: {}
+[46.263103] (-) TimerEvent: {}
+[46.363478] (-) TimerEvent: {}
+[46.463708] (-) TimerEvent: {}
+[46.563878] (-) TimerEvent: {}
+[46.664049] (-) TimerEvent: {}
+[46.764422] (-) TimerEvent: {}
+[46.864611] (-) TimerEvent: {}
+[46.965953] (-) TimerEvent: {}
+[47.066158] (-) TimerEvent: {}
+[47.166336] (-) TimerEvent: {}
+[47.266735] (-) TimerEvent: {}
+[47.366963] (-) TimerEvent: {}
+[47.467263] (-) TimerEvent: {}
+[47.568134] (-) TimerEvent: {}
+[47.668329] (-) TimerEvent: {}
+[47.768517] (-) TimerEvent: {}
+[47.868707] (-) TimerEvent: {}
+[47.968884] (-) TimerEvent: {}
+[48.069158] (-) TimerEvent: {}
+[48.169332] (-) TimerEvent: {}
+[48.270986] (-) TimerEvent: {}
+[48.371227] (-) TimerEvent: {}
+[48.471419] (-) TimerEvent: {}
+[48.571607] (-) TimerEvent: {}
+[48.671800] (-) TimerEvent: {}
+[48.771993] (-) TimerEvent: {}
+[48.872712] (-) TimerEvent: {}
+[48.972915] (-) TimerEvent: {}
+[49.073271] (-) TimerEvent: {}
+[49.173464] (-) TimerEvent: {}
+[49.273649] (-) TimerEvent: {}
+[49.373855] (-) TimerEvent: {}
+[49.474046] (-) TimerEvent: {}
+[49.574266] (-) TimerEvent: {}
+[49.674538] (-) TimerEvent: {}
+[49.777169] (-) TimerEvent: {}
+[49.877423] (-) TimerEvent: {}
+[49.977689] (-) TimerEvent: {}
+[50.077884] (-) TimerEvent: {}
+[50.178083] (-) TimerEvent: {}
+[50.278445] (-) TimerEvent: {}
+[50.378651] (-) TimerEvent: {}
+[50.479645] (-) TimerEvent: {}
+[50.579872] (-) TimerEvent: {}
+[50.680077] (-) TimerEvent: {}
+[50.780295] (-) TimerEvent: {}
+[50.880571] (-) TimerEvent: {}
+[50.980817] (-) TimerEvent: {}
+[51.081045] (-) TimerEvent: {}
+[51.181376] (-) TimerEvent: {}
+[51.281753] (-) TimerEvent: {}
+[51.381964] (-) TimerEvent: {}
+[51.482148] (-) TimerEvent: {}
+[51.583270] (-) TimerEvent: {}
+[51.683455] (-) TimerEvent: {}
+[51.783672] (-) TimerEvent: {}
+[51.883870] (-) TimerEvent: {}
+[51.984043] (-) TimerEvent: {}
+[52.084227] (-) TimerEvent: {}
+[52.184405] (-) TimerEvent: {}
+[52.284591] (-) TimerEvent: {}
+[52.384966] (-) TimerEvent: {}
+[52.485227] (-) TimerEvent: {}
+[52.585410] (-) TimerEvent: {}
+[52.685592] (-) TimerEvent: {}
+[52.785781] (-) TimerEvent: {}
+[52.885972] (-) TimerEvent: {}
+[52.986149] (-) TimerEvent: {}
+[53.086330] (-) TimerEvent: {}
+[53.186503] (-) TimerEvent: {}
+[53.286672] (-) TimerEvent: {}
+[53.386872] (-) TimerEvent: {}
+[53.487068] (-) TimerEvent: {}
+[53.587267] (-) TimerEvent: {}
+[53.688165] (-) TimerEvent: {}
+[53.788454] (-) TimerEvent: {}
+[53.888641] (-) TimerEvent: {}
+[53.989318] (-) TimerEvent: {}
+[54.089501] (-) TimerEvent: {}
+[54.189714] (-) TimerEvent: {}
+[54.290604] (-) TimerEvent: {}
+[54.390862] (-) TimerEvent: {}
+[54.491051] (-) TimerEvent: {}
+[54.591297] (-) TimerEvent: {}
+[54.691953] (-) TimerEvent: {}
+[54.792221] (-) TimerEvent: {}
+[54.892449] (-) TimerEvent: {}
+[54.992670] (-) TimerEvent: {}
+[55.092886] (-) TimerEvent: {}
+[55.193355] (-) TimerEvent: {}
+[55.293556] (-) TimerEvent: {}
+[55.393870] (-) TimerEvent: {}
+[55.494391] (-) TimerEvent: {}
+[55.594976] (-) TimerEvent: {}
+[55.695156] (-) TimerEvent: {}
+[55.795354] (-) TimerEvent: {}
+[55.895562] (-) TimerEvent: {}
+[55.996180] (-) TimerEvent: {}
+[56.096468] (-) TimerEvent: {}
+[56.196916] (-) TimerEvent: {}
+[56.297154] (-) TimerEvent: {}
+[56.397399] (-) TimerEvent: {}
+[56.497712] (-) TimerEvent: {}
+[56.598022] (-) TimerEvent: {}
+[56.698770] (-) TimerEvent: {}
+[56.799153] (-) TimerEvent: {}
+[56.899447] (-) TimerEvent: {}
+[56.999703] (-) TimerEvent: {}
+[57.099961] (-) TimerEvent: {}
+[57.200659] (-) TimerEvent: {}
+[57.300904] (-) TimerEvent: {}
+[57.401142] (-) TimerEvent: {}
+[57.501356] (-) TimerEvent: {}
+[57.601603] (-) TimerEvent: {}
+[57.701871] (-) TimerEvent: {}
+[57.802053] (-) TimerEvent: {}
+[57.902282] (-) TimerEvent: {}
+[58.002537] (-) TimerEvent: {}
+[58.102761] (-) TimerEvent: {}
+[58.202983] (-) TimerEvent: {}
+[58.303333] (-) TimerEvent: {}
+[58.404438] (-) TimerEvent: {}
+[58.504658] (-) TimerEvent: {}
+[58.604909] (-) TimerEvent: {}
+[58.705115] (-) TimerEvent: {}
+[58.805297] (-) TimerEvent: {}
+[58.905520] (-) TimerEvent: {}
+[59.005895] (-) TimerEvent: {}
+[59.107168] (-) TimerEvent: {}
+[59.207358] (-) TimerEvent: {}
+[59.307583] (-) TimerEvent: {}
+[59.407842] (-) TimerEvent: {}
+[59.508113] (-) TimerEvent: {}
+[59.608339] (-) TimerEvent: {}
+[59.708857] (-) TimerEvent: {}
+[59.809390] (-) TimerEvent: {}
+[59.910166] (-) TimerEvent: {}
+[60.010426] (-) TimerEvent: {}
+[60.111110] (-) TimerEvent: {}
+[60.211344] (-) TimerEvent: {}
+[60.312187] (-) TimerEvent: {}
+[60.412380] (-) TimerEvent: {}
+[60.512589] (-) TimerEvent: {}
+[60.612780] (-) TimerEvent: {}
+[60.713208] (-) TimerEvent: {}
+[60.813420] (-) TimerEvent: {}
+[60.914162] (-) TimerEvent: {}
+[61.014407] (-) TimerEvent: {}
+[61.114661] (-) TimerEvent: {}
+[61.214866] (-) TimerEvent: {}
+[61.315061] (-) TimerEvent: {}
+[61.415446] (-) TimerEvent: {}
+[61.516134] (-) TimerEvent: {}
+[61.616488] (-) TimerEvent: {}
+[61.716664] (-) TimerEvent: {}
+[61.816827] (-) TimerEvent: {}
+[61.917782] (-) TimerEvent: {}
+[62.018014] (-) TimerEvent: {}
+[62.118249] (-) TimerEvent: {}
+[62.218452] (-) TimerEvent: {}
+[62.318671] (-) TimerEvent: {}
+[62.418952] (-) TimerEvent: {}
+[62.519335] (-) TimerEvent: {}
+[62.620270] (-) TimerEvent: {}
+[62.720566] (-) TimerEvent: {}
+[62.822173] (-) TimerEvent: {}
+[62.922455] (-) TimerEvent: {}
+[63.022701] (-) TimerEvent: {}
+[63.122932] (-) TimerEvent: {}
+[63.223381] (-) TimerEvent: {}
+[63.323610] (-) TimerEvent: {}
+[63.424760] (-) TimerEvent: {}
+[63.524981] (-) TimerEvent: {}
+[63.625155] (-) TimerEvent: {}
+[63.725364] (-) TimerEvent: {}
+[63.825877] (-) TimerEvent: {}
+[63.926399] (-) TimerEvent: {}
+[64.026926] (-) TimerEvent: {}
+[64.128189] (-) TimerEvent: {}
+[64.229230] (-) TimerEvent: {}
+[64.330411] (-) TimerEvent: {}
+[64.430719] (-) TimerEvent: {}
+[64.531139] (-) TimerEvent: {}
+[64.631350] (-) TimerEvent: {}
+[64.731558] (-) TimerEvent: {}
+[64.832166] (-) TimerEvent: {}
+[64.932363] (-) TimerEvent: {}
+[65.033644] (-) TimerEvent: {}
+[65.133944] (-) TimerEvent: {}
+[65.234381] (-) TimerEvent: {}
+[65.334581] (-) TimerEvent: {}
+[65.434929] (-) TimerEvent: {}
+[65.535889] (-) TimerEvent: {}
+[65.636208] (-) TimerEvent: {}
+[65.736690] (-) TimerEvent: {}
+[65.837147] (-) TimerEvent: {}
+[65.938216] (-) TimerEvent: {}
+[66.038467] (-) TimerEvent: {}
+[66.141189] (-) TimerEvent: {}
+[66.241409] (-) TimerEvent: {}
+[66.343186] (-) TimerEvent: {}
+[66.443530] (-) TimerEvent: {}
+[66.543865] (-) TimerEvent: {}
+[66.644134] (-) TimerEvent: {}
+[66.744552] (-) TimerEvent: {}
+[66.849148] (-) TimerEvent: {}
+[66.949488] (-) TimerEvent: {}
+[67.049683] (-) TimerEvent: {}
+[67.149893] (-) TimerEvent: {}
+[67.250167] (-) TimerEvent: {}
+[67.350389] (-) TimerEvent: {}
+[67.450584] (-) TimerEvent: {}
+[67.550997] (-) TimerEvent: {}
+[67.651764] (-) TimerEvent: {}
+[67.752063] (-) TimerEvent: {}
+[67.853154] (-) TimerEvent: {}
+[67.953393] (-) TimerEvent: {}
+[68.053642] (-) TimerEvent: {}
+[68.153956] (-) TimerEvent: {}
+[68.254176] (-) TimerEvent: {}
+[68.354613] (-) TimerEvent: {}
+[68.454852] (-) TimerEvent: {}
+[68.555034] (-) TimerEvent: {}
+[68.655243] (-) TimerEvent: {}
+[68.755431] (-) TimerEvent: {}
+[68.855624] (-) TimerEvent: {}
+[68.955808] (-) TimerEvent: {}
+[69.055996] (-) TimerEvent: {}
+[69.156159] (-) TimerEvent: {}
+[69.256358] (-) TimerEvent: {}
+[69.356557] (-) TimerEvent: {}
+[69.458365] (-) TimerEvent: {}
+[69.558662] (-) TimerEvent: {}
+[69.659340] (-) TimerEvent: {}
+[69.759664] (-) TimerEvent: {}
+[69.859871] (-) TimerEvent: {}
+[69.962159] (-) TimerEvent: {}
+[70.062393] (-) TimerEvent: {}
+[70.163190] (-) TimerEvent: {}
+[70.265263] (-) TimerEvent: {}
+[70.365457] (-) TimerEvent: {}
+[70.465687] (-) TimerEvent: {}
+[70.565961] (-) TimerEvent: {}
+[70.666168] (-) TimerEvent: {}
+[70.766673] (-) TimerEvent: {}
+[70.866943] (-) TimerEvent: {}
+[70.967160] (-) TimerEvent: {}
+[71.067356] (-) TimerEvent: {}
+[71.167558] (-) TimerEvent: {}
+[71.267915] (-) TimerEvent: {}
+[71.368154] (-) TimerEvent: {}
+[71.468362] (-) TimerEvent: {}
+[71.568552] (-) TimerEvent: {}
+[71.668764] (-) TimerEvent: {}
+[71.768958] (-) TimerEvent: {}
+[71.869159] (-) TimerEvent: {}
+[71.969349] (-) TimerEvent: {}
+[72.071184] (-) TimerEvent: {}
+[72.171386] (-) TimerEvent: {}
+[72.271581] (-) TimerEvent: {}
+[72.371789] (-) TimerEvent: {}
+[72.471986] (-) TimerEvent: {}
+[72.572170] (-) TimerEvent: {}
+[72.672370] (-) TimerEvent: {}
+[72.772558] (-) TimerEvent: {}
+[72.872755] (-) TimerEvent: {}
+[72.972964] (-) TimerEvent: {}
+[73.076002] (-) TimerEvent: {}
+[73.176307] (-) TimerEvent: {}
+[73.276517] (-) TimerEvent: {}
+[73.376890] (-) TimerEvent: {}
+[73.478172] (-) TimerEvent: {}
+[73.578867] (-) TimerEvent: {}
+[73.679117] (-) TimerEvent: {}
+[73.779691] (-) TimerEvent: {}
+[73.879903] (-) TimerEvent: {}
+[73.982187] (-) TimerEvent: {}
+[74.082413] (-) TimerEvent: {}
+[74.182715] (-) TimerEvent: {}
+[74.282920] (-) TimerEvent: {}
+[74.385193] (-) TimerEvent: {}
+[74.471614] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/action_request__functions.c.o\n'}
+[74.485685] (-) TimerEvent: {}
+[74.578440] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/actuator_motors__functions.c.o\n'}
+[74.585792] (-) TimerEvent: {}
+[74.686215] (-) TimerEvent: {}
+[74.686644] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/actuator_outputs__functions.c.o\n'}
+[74.786315] (-) TimerEvent: {}
+[74.797974] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/actuator_servos__functions.c.o\n'}
+[74.886417] (-) TimerEvent: {}
+[74.911959] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/actuator_servos_trim__functions.c.o\n'}
+[74.986521] (-) TimerEvent: {}
+[75.016198] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/actuator_test__functions.c.o\n'}
+[75.086621] (-) TimerEvent: {}
+[75.117978] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/adc_report__functions.c.o\n'}
+[75.186724] (-) TimerEvent: {}
+[75.236942] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/airspeed__functions.c.o\n'}
+[75.286848] (-) TimerEvent: {}
+[75.339644] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/airspeed_validated__functions.c.o\n'}
+[75.387174] (-) TimerEvent: {}
+[75.449883] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/airspeed_wind__functions.c.o\n'}
+[75.487294] (-) TimerEvent: {}
+[75.569532] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/arming_check_reply__functions.c.o\n'}
+[75.587417] (-) TimerEvent: {}
+[75.687811] (-) TimerEvent: {}
+[75.712024] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/arming_check_request__functions.c.o\n'}
+[75.787917] (-) TimerEvent: {}
+[75.823844] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/autotune_attitude_control_status__functions.c.o\n'}
+[75.888047] (-) TimerEvent: {}
+[75.949360] (px4_msgs) StdoutLine: {'line': b'[  0%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/battery_info__functions.c.o\n'}
+[75.988177] (-) TimerEvent: {}
+[76.064704] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/battery_status__functions.c.o\n'}
+[76.088294] (-) TimerEvent: {}
+[76.188494] (-) TimerEvent: {}
+[76.202406] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/button_event__functions.c.o\n'}
+[76.288624] (-) TimerEvent: {}
+[76.317079] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/camera_capture__functions.c.o\n'}
+[76.388720] (-) TimerEvent: {}
+[76.426189] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/camera_status__functions.c.o\n'}
+[76.488831] (-) TimerEvent: {}
+[76.524706] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/camera_trigger__functions.c.o\n'}
+[76.588934] (-) TimerEvent: {}
+[76.624128] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/can_interface_status__functions.c.o\n'}
+[76.689038] (-) TimerEvent: {}
+[76.728483] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/cellular_status__functions.c.o\n'}
+[76.789156] (-) TimerEvent: {}
+[76.832278] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/collision_constraints__functions.c.o\n'}
+[76.889259] (-) TimerEvent: {}
+[76.934164] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/config_overrides__functions.c.o\n'}
+[76.989527] (-) TimerEvent: {}
+[77.044017] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/control_allocator_status__functions.c.o\n'}
+[77.089640] (-) TimerEvent: {}
+[77.161787] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/cpuload__functions.c.o\n'}
+[77.189884] (-) TimerEvent: {}
+[77.268929] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/dataman_request__functions.c.o\n'}
+[77.290002] (-) TimerEvent: {}
+[77.390262] (-) TimerEvent: {}
+[77.392381] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/dataman_response__functions.c.o\n'}
+[77.490402] (-) TimerEvent: {}
+[77.519436] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/debug_array__functions.c.o\n'}
+[77.590735] (-) TimerEvent: {}
+[77.642056] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/debug_key_value__functions.c.o\n'}
+[77.690861] (-) TimerEvent: {}
+[77.758339] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/debug_value__functions.c.o\n'}
+[77.790988] (-) TimerEvent: {}
+[77.871031] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/debug_vect__functions.c.o\n'}
+[77.891102] (-) TimerEvent: {}
+[77.992193] (-) TimerEvent: {}
+[78.000154] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/device_information__functions.c.o\n'}
+[78.092314] (-) TimerEvent: {}
+[78.124351] (px4_msgs) StdoutLine: {'line': b'[  1%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/differential_pressure__functions.c.o\n'}
+[78.192413] (-) TimerEvent: {}
+[78.226963] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/distance_sensor__functions.c.o\n'}
+[78.292555] (-) TimerEvent: {}
+[78.344956] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/distance_sensor_mode_change_request__functions.c.o\n'}
+[78.393817] (-) TimerEvent: {}
+[78.449833] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/dronecan_node_status__functions.c.o\n'}
+[78.494031] (-) TimerEvent: {}
+[78.553256] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/ekf2_timestamps__functions.c.o\n'}
+[78.594236] (-) TimerEvent: {}
+[78.660389] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/esc_report__functions.c.o\n'}
+[78.694980] (-) TimerEvent: {}
+[78.772586] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/esc_status__functions.c.o\n'}
+[78.795574] (-) TimerEvent: {}
+[78.895966] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_aid_source1d__functions.c.o\n'}
+[78.896202] (-) TimerEvent: {}
+[78.996523] (-) TimerEvent: {}
+[79.006684] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_aid_source2d__functions.c.o\n'}
+[79.097513] (-) TimerEvent: {}
+[79.123120] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_aid_source3d__functions.c.o\n'}
+[79.197419] (-) TimerEvent: {}
+[79.245362] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_bias__functions.c.o\n'}
+[79.297566] (-) TimerEvent: {}
+[79.365140] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_bias3d__functions.c.o\n'}
+[79.397670] (-) TimerEvent: {}
+[79.491261] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_event_flags__functions.c.o\n'}
+[79.498163] (-) TimerEvent: {}
+[79.598691] (-) TimerEvent: {}
+[79.622760] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_gps_status__functions.c.o\n'}
+[79.700052] (-) TimerEvent: {}
+[79.747498] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_innovations__functions.c.o\n'}
+[79.800153] (-) TimerEvent: {}
+[79.880169] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_selector_status__functions.c.o\n'}
+[79.900254] (-) TimerEvent: {}
+[80.000456] (-) TimerEvent: {}
+[80.006264] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_sensor_bias__functions.c.o\n'}
+[80.100571] (-) TimerEvent: {}
+[80.130366] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_states__functions.c.o\n'}
+[80.201897] (-) TimerEvent: {}
+[80.244140] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_status__functions.c.o\n'}
+[80.302018] (-) TimerEvent: {}
+[80.374152] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/estimator_status_flags__functions.c.o\n'}
+[80.402124] (-) TimerEvent: {}
+[80.502324] (-) TimerEvent: {}
+[80.525283] (px4_msgs) StdoutLine: {'line': b'[  2%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/event__functions.c.o\n'}
+[80.602428] (-) TimerEvent: {}
+[80.655942] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/failsafe_flags__functions.c.o\n'}
+[80.702539] (-) TimerEvent: {}
+[80.774727] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/failure_detector_status__functions.c.o\n'}
+[80.803186] (-) TimerEvent: {}
+[80.888931] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/figure_eight_status__functions.c.o\n'}
+[80.903295] (-) TimerEvent: {}
+[81.003511] (-) TimerEvent: {}
+[81.004773] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/fixed_wing_lateral_guidance_status__functions.c.o\n'}
+[81.104081] (-) TimerEvent: {}
+[81.138543] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/fixed_wing_lateral_setpoint__functions.c.o\n'}
+[81.204177] (-) TimerEvent: {}
+[81.248153] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/fixed_wing_lateral_status__functions.c.o\n'}
+[81.304282] (-) TimerEvent: {}
+[81.348741] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/fixed_wing_longitudinal_setpoint__functions.c.o\n'}
+[81.404387] (-) TimerEvent: {}
+[81.458919] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/fixed_wing_runway_control__functions.c.o\n'}
+[81.504930] (-) TimerEvent: {}
+[81.571836] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/flight_phase_estimation__functions.c.o\n'}
+[81.605029] (-) TimerEvent: {}
+[81.684574] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/follow_target__functions.c.o\n'}
+[81.705137] (-) TimerEvent: {}
+[81.792181] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/follow_target_estimator__functions.c.o\n'}
+[81.805256] (-) TimerEvent: {}
+[81.905455] (-) TimerEvent: {}
+[81.907800] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/follow_target_status__functions.c.o\n'}
+[82.005557] (-) TimerEvent: {}
+[82.019393] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/fuel_tank_status__functions.c.o\n'}
+[82.105663] (-) TimerEvent: {}
+[82.130873] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gain_compression__functions.c.o\n'}
+[82.205767] (-) TimerEvent: {}
+[82.239944] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/generator_status__functions.c.o\n'}
+[82.305873] (-) TimerEvent: {}
+[82.349716] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/geofence_result__functions.c.o\n'}
+[82.405980] (-) TimerEvent: {}
+[82.454317] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/geofence_status__functions.c.o\n'}
+[82.506082] (-) TimerEvent: {}
+[82.556202] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_controls__functions.c.o\n'}
+[82.606159] (-) TimerEvent: {}
+[82.665835] (px4_msgs) StdoutLine: {'line': b'[  3%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_device_attitude_status__functions.c.o\n'}
+[82.706259] (-) TimerEvent: {}
+[82.773544] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_device_information__functions.c.o\n'}
+[82.806362] (-) TimerEvent: {}
+[82.887231] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_device_set_attitude__functions.c.o\n'}
+[82.906462] (-) TimerEvent: {}
+[83.000886] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_manager_information__functions.c.o\n'}
+[83.006574] (-) TimerEvent: {}
+[83.106898] (-) TimerEvent: {}
+[83.111532] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_manager_set_attitude__functions.c.o\n'}
+[83.207006] (-) TimerEvent: {}
+[83.220356] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_manager_set_manual_control__functions.c.o\n'}
+[83.308190] (-) TimerEvent: {}
+[83.337601] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gimbal_manager_status__functions.c.o\n'}
+[83.408309] (-) TimerEvent: {}
+[83.455694] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/goto_setpoint__functions.c.o\n'}
+[83.508472] (-) TimerEvent: {}
+[83.580185] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gpio_config__functions.c.o\n'}
+[83.608574] (-) TimerEvent: {}
+[83.689489] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gpio_in__functions.c.o\n'}
+[83.708680] (-) TimerEvent: {}
+[83.795027] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gpio_out__functions.c.o\n'}
+[83.808787] (-) TimerEvent: {}
+[83.897188] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gpio_request__functions.c.o\n'}
+[83.908900] (-) TimerEvent: {}
+[84.000962] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gps_dump__functions.c.o\n'}
+[84.009022] (-) TimerEvent: {}
+[84.106691] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gps_inject_data__functions.c.o\n'}
+[84.109192] (-) TimerEvent: {}
+[84.209807] (-) TimerEvent: {}
+[84.217097] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/gripper__functions.c.o\n'}
+[84.310494] (-) TimerEvent: {}
+[84.314108] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/health_report__functions.c.o\n'}
+[84.410705] (-) TimerEvent: {}
+[84.414450] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/heater_status__functions.c.o\n'}
+[84.510818] (-) TimerEvent: {}
+[84.521003] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/home_position__functions.c.o\n'}
+[84.610975] (-) TimerEvent: {}
+[84.626020] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/hover_thrust_estimate__functions.c.o\n'}
+[84.711104] (-) TimerEvent: {}
+[84.728004] (px4_msgs) StdoutLine: {'line': b'[  4%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/input_rc__functions.c.o\n'}
+[84.812182] (-) TimerEvent: {}
+[84.837682] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/internal_combustion_engine_control__functions.c.o\n'}
+[84.913183] (-) TimerEvent: {}
+[84.938171] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/internal_combustion_engine_status__functions.c.o\n'}
+[85.013356] (-) TimerEvent: {}
+[85.055879] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/iridiumsbd_status__functions.c.o\n'}
+[85.113491] (-) TimerEvent: {}
+[85.166239] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/irlock_report__functions.c.o\n'}
+[85.215468] (-) TimerEvent: {}
+[85.283326] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/landing_gear__functions.c.o\n'}
+[85.315601] (-) TimerEvent: {}
+[85.406532] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/landing_gear_wheel__functions.c.o\n'}
+[85.416448] (-) TimerEvent: {}
+[85.516677] (-) TimerEvent: {}
+[85.531218] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/landing_target_innovations__functions.c.o\n'}
+[85.617181] (-) TimerEvent: {}
+[85.648368] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/landing_target_pose__functions.c.o\n'}
+[85.717586] (-) TimerEvent: {}
+[85.769785] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/lateral_control_configuration__functions.c.o\n'}
+[85.817704] (-) TimerEvent: {}
+[85.882139] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/launch_detection_status__functions.c.o\n'}
+[85.918012] (-) TimerEvent: {}
+[85.993997] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/led_control__functions.c.o\n'}
+[86.019050] (-) TimerEvent: {}
+[86.108066] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/log_message__functions.c.o\n'}
+[86.119568] (-) TimerEvent: {}
+[86.220064] (-) TimerEvent: {}
+[86.221831] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/logger_status__functions.c.o\n'}
+[86.320162] (-) TimerEvent: {}
+[86.346381] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/longitudinal_control_configuration__functions.c.o\n'}
+[86.420262] (-) TimerEvent: {}
+[86.452901] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/mag_worker_data__functions.c.o\n'}
+[86.520369] (-) TimerEvent: {}
+[86.570238] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/magnetometer_bias_estimate__functions.c.o\n'}
+[86.622284] (-) TimerEvent: {}
+[86.704790] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/manual_control_setpoint__functions.c.o\n'}
+[86.722763] (-) TimerEvent: {}
+[86.820435] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/manual_control_switches__functions.c.o\n'}
+[86.823332] (-) TimerEvent: {}
+[86.922620] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/mavlink_log__functions.c.o\n'}
+[86.923432] (-) TimerEvent: {}
+[87.023636] (-) TimerEvent: {}
+[87.028345] (px4_msgs) StdoutLine: {'line': b'[  5%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/mavlink_tunnel__functions.c.o\n'}
+[87.123934] (-) TimerEvent: {}
+[87.168080] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/message_format_request__functions.c.o\n'}
+[87.224054] (-) TimerEvent: {}
+[87.276276] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/message_format_response__functions.c.o\n'}
+[87.327164] (-) TimerEvent: {}
+[87.387132] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/mission__functions.c.o\n'}
+[87.427284] (-) TimerEvent: {}
+[87.508211] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/mission_result__functions.c.o\n'}
+[87.527406] (-) TimerEvent: {}
+[87.627700] (-) TimerEvent: {}
+[87.629590] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/mode_completed__functions.c.o\n'}
+[87.727862] (-) TimerEvent: {}
+[87.746947] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/mount_orientation__functions.c.o\n'}
+[87.827968] (-) TimerEvent: {}
+[87.860159] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/navigator_mission_item__functions.c.o\n'}
+[87.928270] (-) TimerEvent: {}
+[87.970209] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/navigator_status__functions.c.o\n'}
+[88.028390] (-) TimerEvent: {}
+[88.071037] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/neural_control__functions.c.o\n'}
+[88.129011] (-) TimerEvent: {}
+[88.183780] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/normalized_unsigned_setpoint__functions.c.o\n'}
+[88.229475] (-) TimerEvent: {}
+[88.285725] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/obstacle_distance__functions.c.o\n'}
+[88.329576] (-) TimerEvent: {}
+[88.398755] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/offboard_control_mode__functions.c.o\n'}
+[88.429701] (-) TimerEvent: {}
+[88.504832] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/onboard_computer_status__functions.c.o\n'}
+[88.529817] (-) TimerEvent: {}
+[88.630260] (-) TimerEvent: {}
+[88.638948] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/open_drone_id_arm_status__functions.c.o\n'}
+[88.730697] (-) TimerEvent: {}
+[88.742498] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/open_drone_id_operator_id__functions.c.o\n'}
+[88.830819] (-) TimerEvent: {}
+[88.849682] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/open_drone_id_self_id__functions.c.o\n'}
+[88.930927] (-) TimerEvent: {}
+[88.961597] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/open_drone_id_system__functions.c.o\n'}
+[89.031054] (-) TimerEvent: {}
+[89.071911] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/orb_test__functions.c.o\n'}
+[89.131530] (-) TimerEvent: {}
+[89.172340] (px4_msgs) StdoutLine: {'line': b'[  6%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/orb_test_large__functions.c.o\n'}
+[89.231631] (-) TimerEvent: {}
+[89.278346] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/orb_test_medium__functions.c.o\n'}
+[89.331779] (-) TimerEvent: {}
+[89.380016] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/orbit_status__functions.c.o\n'}
+[89.431902] (-) TimerEvent: {}
+[89.485298] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/parameter_reset_request__functions.c.o\n'}
+[89.532212] (-) TimerEvent: {}
+[89.589606] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/parameter_set_used_request__functions.c.o\n'}
+[89.632418] (-) TimerEvent: {}
+[89.703806] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/parameter_set_value_request__functions.c.o\n'}
+[89.732561] (-) TimerEvent: {}
+[89.822602] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/parameter_set_value_response__functions.c.o\n'}
+[89.832661] (-) TimerEvent: {}
+[89.926329] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/parameter_update__functions.c.o\n'}
+[89.932808] (-) TimerEvent: {}
+[90.028373] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/ping__functions.c.o\n'}
+[90.032911] (-) TimerEvent: {}
+[90.133165] (-) TimerEvent: {}
+[90.142192] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/position_controller_landing_status__functions.c.o\n'}
+[90.233276] (-) TimerEvent: {}
+[90.256839] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/position_controller_status__functions.c.o\n'}
+[90.333397] (-) TimerEvent: {}
+[90.374596] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/position_setpoint__functions.c.o\n'}
+[90.434198] (-) TimerEvent: {}
+[90.497150] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/position_setpoint_triplet__functions.c.o\n'}
+[90.534324] (-) TimerEvent: {}
+[90.612734] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/power_button_state__functions.c.o\n'}
+[90.635112] (-) TimerEvent: {}
+[90.721554] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/power_monitor__functions.c.o\n'}
+[90.735628] (-) TimerEvent: {}
+[90.835898] (-) TimerEvent: {}
+[90.836243] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/pps_capture__functions.c.o\n'}
+[90.935997] (-) TimerEvent: {}
+[90.946344] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/pure_pursuit_status__functions.c.o\n'}
+[91.036296] (-) TimerEvent: {}
+[91.052701] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/pwm_input__functions.c.o\n'}
+[91.136404] (-) TimerEvent: {}
+[91.160048] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/px4io_status__functions.c.o\n'}
+[91.236506] (-) TimerEvent: {}
+[91.301105] (px4_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/qshell_req__functions.c.o\n'}
+[91.336640] (-) TimerEvent: {}
+[91.415209] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/qshell_retval__functions.c.o\n'}
+[91.436742] (-) TimerEvent: {}
+[91.531724] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/radio_status__functions.c.o\n'}
+[91.536860] (-) TimerEvent: {}
+[91.637056] (-) TimerEvent: {}
+[91.658063] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rate_ctrl_status__functions.c.o\n'}
+[91.737163] (-) TimerEvent: {}
+[91.766410] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rc_channels__functions.c.o\n'}
+[91.837543] (-) TimerEvent: {}
+[91.891983] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rc_parameter_map__functions.c.o\n'}
+[91.937710] (-) TimerEvent: {}
+[92.026281] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/register_ext_component_reply__functions.c.o\n'}
+[92.037817] (-) TimerEvent: {}
+[92.132617] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/register_ext_component_request__functions.c.o\n'}
+[92.137927] (-) TimerEvent: {}
+[92.238150] (-) TimerEvent: {}
+[92.239846] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_attitude_setpoint__functions.c.o\n'}
+[92.338268] (-) TimerEvent: {}
+[92.342657] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_attitude_status__functions.c.o\n'}
+[92.438369] (-) TimerEvent: {}
+[92.442847] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_position_setpoint__functions.c.o\n'}
+[92.538489] (-) TimerEvent: {}
+[92.546160] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_rate_setpoint__functions.c.o\n'}
+[92.638585] (-) TimerEvent: {}
+[92.642915] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_rate_status__functions.c.o\n'}
+[92.738696] (-) TimerEvent: {}
+[92.747722] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_speed_setpoint__functions.c.o\n'}
+[92.838800] (-) TimerEvent: {}
+[92.848110] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_speed_status__functions.c.o\n'}
+[92.938905] (-) TimerEvent: {}
+[92.950244] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_steering_setpoint__functions.c.o\n'}
+[93.039009] (-) TimerEvent: {}
+[93.053846] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rover_throttle_setpoint__functions.c.o\n'}
+[93.139142] (-) TimerEvent: {}
+[93.153231] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rpm__functions.c.o\n'}
+[93.239251] (-) TimerEvent: {}
+[93.256921] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rtl_status__functions.c.o\n'}
+[93.339346] (-) TimerEvent: {}
+[93.359659] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/rtl_time_estimate__functions.c.o\n'}
+[93.439449] (-) TimerEvent: {}
+[93.458735] (px4_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/satellite_info__functions.c.o\n'}
+[93.539971] (-) TimerEvent: {}
+[93.579386] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_accel__functions.c.o\n'}
+[93.640086] (-) TimerEvent: {}
+[93.703464] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_accel_fifo__functions.c.o\n'}
+[93.740155] (-) TimerEvent: {}
+[93.832130] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_airflow__functions.c.o\n'}
+[93.840258] (-) TimerEvent: {}
+[93.936554] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_baro__functions.c.o\n'}
+[93.940367] (-) TimerEvent: {}
+[94.038422] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_combined__functions.c.o\n'}
+[94.040458] (-) TimerEvent: {}
+[94.140638] (-) TimerEvent: {}
+[94.149573] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_correction__functions.c.o\n'}
+[94.240740] (-) TimerEvent: {}
+[94.291636] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_gnss_relative__functions.c.o\n'}
+[94.340844] (-) TimerEvent: {}
+[94.406359] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_gnss_status__functions.c.o\n'}
+[94.440948] (-) TimerEvent: {}
+[94.508371] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_gps__functions.c.o\n'}
+[94.541050] (-) TimerEvent: {}
+[94.626442] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_gyro__functions.c.o\n'}
+[94.641198] (-) TimerEvent: {}
+[94.730107] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_gyro_fft__functions.c.o\n'}
+[94.741303] (-) TimerEvent: {}
+[94.841497] (-) TimerEvent: {}
+[94.844260] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_gyro_fifo__functions.c.o\n'}
+[94.941610] (-) TimerEvent: {}
+[94.950542] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_hygrometer__functions.c.o\n'}
+[95.041715] (-) TimerEvent: {}
+[95.056143] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_mag__functions.c.o\n'}
+[95.141935] (-) TimerEvent: {}
+[95.160949] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_optical_flow__functions.c.o\n'}
+[95.242041] (-) TimerEvent: {}
+[95.273540] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_preflight_mag__functions.c.o\n'}
+[95.342203] (-) TimerEvent: {}
+[95.375163] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_selection__functions.c.o\n'}
+[95.444163] (-) TimerEvent: {}
+[95.479758] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_temp__functions.c.o\n'}
+[95.544311] (-) TimerEvent: {}
+[95.585272] (px4_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensor_uwb__functions.c.o\n'}
+[95.644610] (-) TimerEvent: {}
+[95.711374] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensors_status__functions.c.o\n'}
+[95.744744] (-) TimerEvent: {}
+[95.840830] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/sensors_status_imu__functions.c.o\n'}
+[95.844886] (-) TimerEvent: {}
+[95.945122] (-) TimerEvent: {}
+[95.984149] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/system_power__functions.c.o\n'}
+[96.045194] (-) TimerEvent: {}
+[96.107990] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/takeoff_status__functions.c.o\n'}
+[96.146837] (-) TimerEvent: {}
+[96.220976] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/task_stack_info__functions.c.o\n'}
+[96.247179] (-) TimerEvent: {}
+[96.325840] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/tecs_status__functions.c.o\n'}
+[96.347280] (-) TimerEvent: {}
+[96.441674] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/telemetry_status__functions.c.o\n'}
+[96.447439] (-) TimerEvent: {}
+[96.547869] (-) TimerEvent: {}
+[96.567334] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/tiltrotor_extra_controls__functions.c.o\n'}
+[96.647991] (-) TimerEvent: {}
+[96.675480] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/timesync_status__functions.c.o\n'}
+[96.748106] (-) TimerEvent: {}
+[96.783859] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/trajectory_setpoint__functions.c.o\n'}
+[96.848211] (-) TimerEvent: {}
+[96.891071] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/trajectory_setpoint6dof__functions.c.o\n'}
+[96.948347] (-) TimerEvent: {}
+[97.001820] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/transponder_report__functions.c.o\n'}
+[97.048481] (-) TimerEvent: {}
+[97.111179] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/tune_control__functions.c.o\n'}
+[97.148591] (-) TimerEvent: {}
+[97.210510] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/uavcan_parameter_request__functions.c.o\n'}
+[97.248744] (-) TimerEvent: {}
+[97.317470] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/uavcan_parameter_value__functions.c.o\n'}
+[97.348963] (-) TimerEvent: {}
+[97.433575] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/ulog_stream__functions.c.o\n'}
+[97.449128] (-) TimerEvent: {}
+[97.549398] (-) TimerEvent: {}
+[97.556404] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/ulog_stream_ack__functions.c.o\n'}
+[97.649596] (-) TimerEvent: {}
+[97.671062] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/unregister_ext_component__functions.c.o\n'}
+[97.749751] (-) TimerEvent: {}
+[97.787213] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_acceleration__functions.c.o\n'}
+[97.849848] (-) TimerEvent: {}
+[97.889255] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_air_data__functions.c.o\n'}
+[97.949990] (-) TimerEvent: {}
+[97.992950] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_angular_acceleration_setpoint__functions.c.o\n'}
+[98.050109] (-) TimerEvent: {}
+[98.093578] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_angular_velocity__functions.c.o\n'}
+[98.150207] (-) TimerEvent: {}
+[98.200788] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_attitude__functions.c.o\n'}
+[98.250345] (-) TimerEvent: {}
+[98.306033] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_attitude_setpoint__functions.c.o\n'}
+[98.350437] (-) TimerEvent: {}
+[98.407269] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_command__functions.c.o\n'}
+[98.450547] (-) TimerEvent: {}
+[98.516564] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_command_ack__functions.c.o\n'}
+[98.550751] (-) TimerEvent: {}
+[98.614804] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_constraints__functions.c.o\n'}
+[98.650853] (-) TimerEvent: {}
+[98.717591] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_control_mode__functions.c.o\n'}
+[98.750976] (-) TimerEvent: {}
+[98.821386] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_global_position__functions.c.o\n'}
+[98.851085] (-) TimerEvent: {}
+[98.927011] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_imu__functions.c.o\n'}
+[98.951184] (-) TimerEvent: {}
+[99.042152] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_imu_status__functions.c.o\n'}
+[99.051337] (-) TimerEvent: {}
+[99.151565] (-) TimerEvent: {}
+[99.159930] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_land_detected__functions.c.o\n'}
+[99.251669] (-) TimerEvent: {}
+[99.265289] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_local_position__functions.c.o\n'}
+[99.351799] (-) TimerEvent: {}
+[99.405219] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_local_position_setpoint__functions.c.o\n'}
+[99.452036] (-) TimerEvent: {}
+[99.529872] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_magnetometer__functions.c.o\n'}
+[99.552154] (-) TimerEvent: {}
+[99.652358] (-) TimerEvent: {}
+[99.656838] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_odometry__functions.c.o\n'}
+[99.752462] (-) TimerEvent: {}
+[99.788062] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_optical_flow__functions.c.o\n'}
+[99.852585] (-) TimerEvent: {}
+[99.910784] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_optical_flow_vel__functions.c.o\n'}
+[99.954498] (-) TimerEvent: {}
+[100.040455] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_rates_setpoint__functions.c.o\n'}
+[100.054338] (-) TimerEvent: {}
+[100.154726] (-) TimerEvent: {}
+[100.157128] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_roi__functions.c.o\n'}
+[100.254863] (-) TimerEvent: {}
+[100.292856] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_status__functions.c.o\n'}
+[100.354964] (-) TimerEvent: {}
+[100.413683] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_thrust_setpoint__functions.c.o\n'}
+[100.455066] (-) TimerEvent: {}
+[100.512700] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vehicle_torque_setpoint__functions.c.o\n'}
+[100.555161] (-) TimerEvent: {}
+[100.618935] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/velocity_limits__functions.c.o\n'}
+[100.655263] (-) TimerEvent: {}
+[100.719817] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/vtol_vehicle_status__functions.c.o\n'}
+[100.755366] (-) TimerEvent: {}
+[100.818639] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/wheel_encoders__functions.c.o\n'}
+[100.855471] (-) TimerEvent: {}
+[100.923835] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/wind__functions.c.o\n'}
+[100.955607] (-) TimerEvent: {}
+[101.029203] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/yaw_estimator_status__functions.c.o\n'}
+[101.055745] (-) TimerEvent: {}
+[101.143234] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/srv/detail/vehicle_command__functions.c.o\n'}
+[101.155958] (-) TimerEvent: {}
+[101.256187] (-) TimerEvent: {}
+[101.314969] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/actuator_controls_status__functions.c.o\n'}
+[101.356829] (-) TimerEvent: {}
+[101.436090] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/px4_msgs__rosidl_generator_c.dir/rosidl_generator_c/px4_msgs/msg/detail/actuator_armed__functions.c.o\n'}
+[101.457002] (-) TimerEvent: {}
+[101.552017] (px4_msgs) StdoutLine: {'line': b'[ 12%] Linking C shared library libpx4_msgs__rosidl_generator_c.so\n'}
+[101.557134] (-) TimerEvent: {}
+[101.657363] (-) TimerEvent: {}
+[101.659328] (px4_msgs) StdoutLine: {'line': b'[ 12%] Built target px4_msgs__rosidl_generator_c\n'}
+[101.660738] (px4_msgs) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[101.663849] (px4_msgs) CommandEnded: {'returncode': 2}
+[101.677857] (px4_msgs) JobEnded: {'identifier': 'px4_msgs', 'rc': 2}
+[101.688403] (-) EventReactorShutdown: {}

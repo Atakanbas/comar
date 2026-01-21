@@ -1,0 +1,243 @@
+[0.156s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'px4_msgs', '--symlink-install']
+[0.156s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['px4_msgs'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7231378a3e20>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x723137a64820>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x723137a64820>>)
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.375s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ati/px4_lidar_slam_ws'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.392s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['ignore', 'ignore_ament_install']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ignore'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ignore_ament_install'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['colcon_pkg']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'colcon_pkg'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['colcon_meta']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'colcon_meta'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['ros']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ros'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['cmake', 'python']
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'cmake'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'python'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['python_setup_py']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'python_setup_py'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extensions ['ignore', 'ignore_ament_install']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'ignore'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'ignore_ament_install'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extensions ['colcon_pkg']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'colcon_pkg'
+[0.396s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting type 'cmake' of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.396s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting name 'microxrcedds_agent' of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.396s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Micro-XRCE-DDS-Agent' with type 'cmake' and name 'microxrcedds_agent'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'ignore_ament_install'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['colcon_pkg']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'colcon_pkg'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['colcon_meta']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'colcon_meta'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['ros']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'ros'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['cmake', 'python']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'cmake'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'python'
+[0.426s] DEBUG:colcon.colcon_core.package_identification:Package 'src/YDLidar-SDK' with type 'cmake' and name 'ydlidar_sdk'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'ignore'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'ignore_ament_install'
+[0.426s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['colcon_pkg']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'colcon_pkg'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['colcon_meta']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'colcon_meta'
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['ros']
+[0.427s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'ros'
+[0.431s] DEBUG:colcon.colcon_core.package_identification:Package 'src/enelsis_bringup' with type 'ros.ament_python' and name 'enelsis_bringup'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'ignore'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'ignore_ament_install'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['colcon_pkg']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'colcon_pkg'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['colcon_meta']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'colcon_meta'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['ros']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'ros'
+[0.433s] DEBUG:colcon.colcon_core.package_identification:Package 'src/enelsis_px4_bridge' with type 'ros.ament_python' and name 'enelsis_px4_bridge'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'ignore'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'ignore_ament_install'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['colcon_pkg']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'colcon_pkg'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['colcon_meta']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'colcon_meta'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['ros']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'ros'
+[0.435s] DEBUG:colcon.colcon_core.package_identification:Package 'src/enelsis_robot_description' with type 'ros.ament_cmake' and name 'enelsis_robot_description'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore_ament_install'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_pkg']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_pkg'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_meta']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ros']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ros'
+[0.438s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore_ament_install'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_pkg']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_pkg'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_meta']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_meta'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ros']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ros'
+[0.440s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rf2o_laser_odometry' with type 'ros.ament_cmake' and name 'rf2o_laser_odometry'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore_ament_install'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_pkg']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_pkg'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_meta']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_meta'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ros']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ros'
+[0.442s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ydlidar_ros2_driver' with type 'ros.ament_cmake' and name 'ydlidar_ros2_driver'
+[0.443s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.443s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.443s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.443s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.443s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.476s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg: {'name': 'microxrcedds_agent', 'type': 'cmake', 'dependencies': ['fastcdr', 'fastdds'], 'cmake-args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']}
+[0.478s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'enelsis_robot_description' in 'src/enelsis_robot_description'
+[0.478s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'microxrcedds_agent' in 'src/Micro-XRCE-DDS-Agent'
+[0.478s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rf2o_laser_odometry' in 'src/rf2o_laser_odometry'
+[0.478s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ydlidar_ros2_driver' in 'src/ydlidar_ros2_driver'
+[0.478s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ydlidar_sdk' in 'src/YDLidar-SDK'
+[0.478s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'enelsis_bringup' in 'src/enelsis_bringup'
+[0.478s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'enelsis_px4_bridge' in 'src/enelsis_px4_bridge'
+[0.479s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.479s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.483s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/humble
+[0.505s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_target' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'px4_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.559s] DEBUG:colcon.colcon_core.verb:Building package 'px4_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/px4_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/px4_msgs', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/px4_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.559s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.560s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.561s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ati/px4_lidar_slam_ws/src/px4_msgs' with build type 'ament_cmake'
+[0.561s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ati/px4_lidar_slam_ws/src/px4_msgs'
+[0.565s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.565s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.565s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ati/px4_lidar_slam_ws/src/px4_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ati/px4_lidar_slam_ws/install/px4_msgs
+[5.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ati/px4_lidar_slam_ws/src/px4_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ati/px4_lidar_slam_ws/install/px4_msgs
+[5.909s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/px4_msgs -- -j4 -l4
+[975.161s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/px4_msgs -- -j4 -l4
+[975.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/px4_msgs
+[1017.111s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_msgs)
+[1017.111s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/px4_msgs
+[1017.113s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs' for CMake module files
+[1017.114s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs' for CMake config files
+[1017.115s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[1017.115s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.ps1'
+[1017.116s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[1017.116s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[1017.118s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib'
+[1017.118s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[1017.119s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.ps1'
+[1017.119s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[1017.120s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[1017.120s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/bin'
+[1017.120s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[1017.121s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib/python3.10/site-packages'
+[1017.121s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/bin'
+[1017.122s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.ps1'
+[1017.123s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.dsv'
+[1017.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.sh'
+[1017.124s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.bash'
+[1017.124s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.zsh'
+[1017.125s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[1017.126s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_msgs)
+[1017.126s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs' for CMake module files
+[1017.127s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs' for CMake config files
+[1017.127s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'cmake_prefix_path')
+[1017.127s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.ps1'
+[1017.128s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.dsv'
+[1017.128s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/cmake_prefix_path.sh'
+[1017.129s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib'
+[1017.129s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_msgs', 'ld_library_path_lib')
+[1017.129s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.ps1'
+[1017.130s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.dsv'
+[1017.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/hook/ld_library_path_lib.sh'
+[1017.131s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/bin'
+[1017.131s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib/pkgconfig/px4_msgs.pc'
+[1017.131s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib/python3.10/site-packages'
+[1017.131s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/px4_msgs/bin'
+[1017.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.ps1'
+[1017.133s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.dsv'
+[1017.133s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.sh'
+[1017.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.bash'
+[1017.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/px4_msgs/package.zsh'
+[1017.135s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/px4_msgs/share/colcon-core/packages/px4_msgs)
+[1017.136s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1017.136s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1017.136s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1017.136s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1017.142s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1017.142s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1017.142s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1017.154s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1017.155s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.ps1'
+[1017.156s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ati/px4_lidar_slam_ws/install/_local_setup_util_ps1.py'
+[1017.158s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.ps1'
+[1017.159s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.sh'
+[1017.159s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ati/px4_lidar_slam_ws/install/_local_setup_util_sh.py'
+[1017.160s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.sh'
+[1017.161s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.bash'
+[1017.161s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.bash'
+[1017.162s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.zsh'
+[1017.162s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.zsh'

@@ -1,0 +1,23 @@
+ydlidar_ros2_driver_node:
+  ros__parameters:
+    port: /dev/ydlidar_g2  # SABİT PORT - UDEV kuralı ile /dev/ttyUSB1'e symlink (değiştirilmeyecek!)
+    frame_id: laser_frame
+    baudrate: 230400       # Dataset.md: G2 için 230400
+    lidar_type: 1          # Dataset.md: G2, TYPE_TRIANGLE (1) içinde (enum'da belirtilmiş)
+    device_type: 0         # Serial
+    sample_rate: 4          # Driver G2.yaml: 4 (çalışan sistemde bu değer kullanılıyordu)
+    abnormal_check_count: 4
+    fixed_resolution: true
+    reversion: true         # Driver G2.yaml: true (çalışan sistemde bu değer kullanılıyordu)
+    inverted: true          # Driver G2.yaml: true (çalışan sistemde bu değer kullanılıyordu)
+    auto_reconnect: true
+    isSingleChannel: false # Dataset.md: G2 için SingleChannel = false
+    intensity: true        # Dataset.md: G2 için Intensity = true(8)
+    intensity_bit: 10      # Driver G2.yaml: 10 (çalışan sistemde bu değer kullanılıyordu)
+    support_motor_dtr: false # Driver G2.yaml: false (çalışan sistemde bu değer kullanılıyordu - ÖNEMLİ!)
+    angle_max: 180.0
+    angle_min: -180.0
+    range_max: 16.0        # Dataset.md: G2 için Range = 0.28~16 (12.0 değil!)
+    range_min: 0.1         # Driver G2.yaml: 0.1 (çalışan sistemde bu değer kullanılıyordu)
+    frequency: 10.0        # Dataset.md: G2 için Frequency = 5~12 Hz
+    invalid_range_is_inf: false

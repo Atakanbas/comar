@@ -1,0 +1,19 @@
+[1.199s] Invoking command in '/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build --no-deps symlink_data
+[1.594s] running develop
+[1.822s] running egg_info
+[1.822s] writing enelsis_px4_bridge.egg-info/PKG-INFO
+[1.822s] writing dependency_links to enelsis_px4_bridge.egg-info/dependency_links.txt
+[1.823s] writing entry points to enelsis_px4_bridge.egg-info/entry_points.txt
+[1.823s] writing requirements to enelsis_px4_bridge.egg-info/requires.txt
+[1.823s] writing top-level names to enelsis_px4_bridge.egg-info/top_level.txt
+[1.825s] reading manifest file 'enelsis_px4_bridge.egg-info/SOURCES.txt'
+[1.825s] writing manifest file 'enelsis_px4_bridge.egg-info/SOURCES.txt'
+[1.827s] running build_ext
+[1.827s] Creating /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages/enelsis-px4-bridge.egg-link (link to .)
+[1.828s] Installing cmd_vel_to_px4_bridge script to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/enelsis_px4_bridge
+[1.828s] Installing px4_to_imu_bridge script to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/enelsis_px4_bridge
+[1.828s] Installing simple_obstacle_stop script to /home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/enelsis_px4_bridge
+[1.828s] 
+[1.829s] Installed /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge
+[1.829s] running symlink_data
+[1.883s] Invoked command in '/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge' returned '0': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build --no-deps symlink_data

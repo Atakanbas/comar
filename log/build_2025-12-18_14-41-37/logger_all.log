@@ -1,0 +1,512 @@
+[0.167s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-ignore', 'px4_msgs']
+[0.167s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=['px4_msgs'], packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x72c23971c970>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72c23985dde0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72c23985dde0>>)
+[0.389s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.389s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.389s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.389s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.389s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.389s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.390s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ati/px4_lidar_slam_ws'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['ros']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ros'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['cmake', 'python']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'cmake'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'python'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['python_setup_py']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'python_setup_py'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extensions ['ignore', 'ignore_ament_install']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'ignore'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'ignore_ament_install'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extensions ['colcon_pkg']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'colcon_pkg'
+[0.414s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting type 'cmake' of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.414s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting name 'microxrcedds_agent' of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.414s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Micro-XRCE-DDS-Agent' with type 'cmake' and name 'microxrcedds_agent'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['ignore', 'ignore_ament_install']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'ignore'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'ignore_ament_install'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['colcon_pkg']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'colcon_pkg'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['colcon_meta']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'colcon_meta'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['ros']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'ros'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extensions ['cmake', 'python']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'cmake'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/YDLidar-SDK) by extension 'python'
+[0.443s] DEBUG:colcon.colcon_core.package_identification:Package 'src/YDLidar-SDK' with type 'cmake' and name 'ydlidar_sdk'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['colcon_pkg']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'colcon_pkg'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['colcon_meta']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'colcon_meta'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extensions ['ros']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_bringup) by extension 'ros'
+[0.449s] DEBUG:colcon.colcon_core.package_identification:Package 'src/enelsis_bringup' with type 'ros.ament_python' and name 'enelsis_bringup'
+[0.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extensions ['ros']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_px4_bridge) by extension 'ros'
+[0.451s] DEBUG:colcon.colcon_core.package_identification:Package 'src/enelsis_px4_bridge' with type 'ros.ament_python' and name 'enelsis_px4_bridge'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'ignore'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'ignore_ament_install'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['colcon_pkg']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'colcon_pkg'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['colcon_meta']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'colcon_meta'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extensions ['ros']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/enelsis_robot_description) by extension 'ros'
+[0.453s] DEBUG:colcon.colcon_core.package_identification:Package 'src/enelsis_robot_description' with type 'ros.ament_cmake' and name 'enelsis_robot_description'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore_ament_install'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_pkg']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_pkg'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_meta']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_meta'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ros']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ros'
+[0.455s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ignore', 'ignore_ament_install']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore_ament_install'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_pkg']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_pkg'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_meta']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_meta'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ros']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ros'
+[0.458s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rf2o_laser_odometry' with type 'ros.ament_cmake' and name 'rf2o_laser_odometry'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_meta'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ros']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ros'
+[0.460s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ydlidar_ros2_driver' with type 'ros.ament_cmake' and name 'ydlidar_ros2_driver'
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.460s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.493s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg: {'name': 'microxrcedds_agent', 'type': 'cmake', 'dependencies': ['fastcdr', 'fastdds'], 'cmake-args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']}
+[0.495s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.495s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.498s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/ati/px4_lidar_slam_ws/install
+[0.500s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/humble
+[0.523s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'cmake_target' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[0.569s] Level 5:colcon.colcon_core.verb:set package 'enelsis_px4_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.569s] DEBUG:colcon.colcon_core.verb:Building package 'enelsis_px4_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/enelsis_px4_bridge', 'symlink_install': False, 'test_result_base': None}
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'cmake_target' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.570s] Level 5:colcon.colcon_core.verb:set package 'enelsis_robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.570s] DEBUG:colcon.colcon_core.verb:Building package 'enelsis_robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/enelsis_robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/enelsis_robot_description', 'symlink_install': False, 'test_result_base': None}
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_args' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:overwrite package 'microxrcedds_agent' build argument 'cmake_args' from package metadata with '['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']' (before: 'None')
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.571s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.571s] DEBUG:colcon.colcon_core.verb:Building package 'microxrcedds_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/Micro-XRCE-DDS-Agent', 'symlink_install': False, 'test_result_base': None}
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_args' from command line to 'None'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target' from command line to 'None'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_cache' from command line to 'False'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_first' from command line to 'False'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_force_configure' from command line to 'False'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'ament_cmake_args' from command line to 'None'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_cmake_args' from command line to 'None'
+[0.572s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.572s] DEBUG:colcon.colcon_core.verb:Building package 'rf2o_laser_odometry' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/rf2o_laser_odometry', 'symlink_install': False, 'test_result_base': None}
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_args' from command line to 'None'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target' from command line to 'None'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.573s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.573s] DEBUG:colcon.colcon_core.verb:Building package 'ydlidar_ros2_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/ydlidar_ros2_driver', 'symlink_install': False, 'test_result_base': None}
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'cmake_args' from command line to 'None'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'cmake_target' from command line to 'None'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'cmake_clean_first' from command line to 'False'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'cmake_force_configure' from command line to 'False'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'ament_cmake_args' from command line to 'None'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.574s] DEBUG:colcon.colcon_core.verb:Building package 'ydlidar_sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/ydlidar_sdk', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/YDLidar-SDK', 'symlink_install': False, 'test_result_base': None}
+[0.574s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'cmake_args' from command line to 'None'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'cmake_target' from command line to 'None'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.575s] Level 5:colcon.colcon_core.verb:set package 'enelsis_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.575s] DEBUG:colcon.colcon_core.verb:Building package 'enelsis_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup', 'merge_install': False, 'path': '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.575s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.576s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.577s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ati/px4_lidar_slam_ws/src/rf2o_laser_odometry' with build type 'ament_cmake'
+[0.577s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ati/px4_lidar_slam_ws/src/rf2o_laser_odometry'
+[0.580s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.580s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.581s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.586s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ati/px4_lidar_slam_ws/src/ydlidar_ros2_driver' with build type 'ament_cmake'
+[0.586s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ati/px4_lidar_slam_ws/src/ydlidar_ros2_driver'
+[0.586s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.587s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.592s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ati/px4_lidar_slam_ws/src/enelsis_px4_bridge' with build type 'ament_python'
+[0.592s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_px4_bridge', 'ament_prefix_path')
+[0.593s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/hook/ament_prefix_path.ps1'
+[0.594s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/hook/ament_prefix_path.dsv'
+[0.595s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/hook/ament_prefix_path.sh'
+[0.596s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.596s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.601s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ati/px4_lidar_slam_ws/src/enelsis_robot_description' with build type 'ament_cmake'
+[0.602s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ati/px4_lidar_slam_ws/src/enelsis_robot_description'
+[0.602s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.602s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.616s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry -- -j4 -l4
+[0.623s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[1.056s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ati/px4_lidar_slam_ws/src/enelsis_px4_bridge'
+[1.057s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.057s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.069s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/enelsis_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/enelsis_robot_description -- -j4 -l4
+[1.077s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry -- -j4 -l4
+[1.088s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry
+[1.094s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[1.096s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver
+[1.112s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[1.124s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/rf2o_laser_odometry
+[1.129s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry' for CMake module files
+[1.129s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry' for CMake config files
+[1.129s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[1.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[1.131s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[1.132s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[1.137s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/lib'
+[1.137s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/bin'
+[1.137s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[1.137s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[1.138s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/bin'
+[1.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[1.140s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[1.141s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[1.142s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[1.143s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[1.144s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[1.145s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[1.146s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry' for CMake module files
+[1.146s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry' for CMake config files
+[1.147s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[1.148s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[1.149s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[1.149s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/lib'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/bin'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/bin'
+[1.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[1.153s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[1.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[1.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[1.156s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[1.157s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[1.159s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ati/px4_lidar_slam_ws/src/Micro-XRCE-DDS-Agent'
+[1.160s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.160s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.169s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/enelsis_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/enelsis_robot_description -- -j4 -l4
+[1.171s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/enelsis_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/enelsis_robot_description
+[1.171s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/ydlidar_ros2_driver
+[1.171s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[1.173s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver' for CMake module files
+[1.173s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver' for CMake config files
+[1.174s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[1.174s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[1.176s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[1.177s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[1.178s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/lib'
+[1.179s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/bin'
+[1.179s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[1.179s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/bin'
+[1.180s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[1.182s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[1.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[1.185s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[1.186s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[1.186s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[1.187s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[1.188s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver' for CMake module files
+[1.188s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver' for CMake config files
+[1.189s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[1.189s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[1.190s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[1.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/lib'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/bin'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[1.193s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[1.193s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/bin'
+[1.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[1.195s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[1.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[1.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[1.197s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[1.198s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[1.201s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ati/px4_lidar_slam_ws/src/YDLidar-SDK'
+[1.202s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.202s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.222s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(enelsis_robot_description)
+[1.222s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description' for CMake module files
+[1.223s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description' for CMake config files
+[1.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent -- -j4 -l4
+[1.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/enelsis_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/enelsis_robot_description
+[1.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_robot_description', 'cmake_prefix_path')
+[1.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/hook/cmake_prefix_path.ps1'
+[1.227s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/hook/cmake_prefix_path.dsv'
+[1.229s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/hook/cmake_prefix_path.sh'
+[1.233s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/bin'
+[1.233s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/lib/pkgconfig/enelsis_robot_description.pc'
+[1.233s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/lib/python3.10/site-packages'
+[1.234s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/bin'
+[1.236s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.ps1'
+[1.238s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.dsv'
+[1.239s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.sh'
+[1.240s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.bash'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.zsh'
+[1.242s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/colcon-core/packages/enelsis_robot_description)
+[1.243s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(enelsis_robot_description)
+[1.244s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description' for CMake module files
+[1.244s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description' for CMake config files
+[1.245s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_robot_description', 'cmake_prefix_path')
+[1.246s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/hook/cmake_prefix_path.ps1'
+[1.248s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/hook/cmake_prefix_path.dsv'
+[1.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/hook/cmake_prefix_path.sh'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/bin'
+[1.253s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/lib/pkgconfig/enelsis_robot_description.pc'
+[1.253s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/lib/python3.10/site-packages'
+[1.254s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/bin'
+[1.256s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.ps1'
+[1.258s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.dsv'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.sh'
+[1.261s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.bash'
+[1.265s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/enelsis_robot_description/package.zsh'
+[1.268s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description/share/colcon-core/packages/enelsis_robot_description)
+[1.271s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup' with build type 'ament_python'
+[1.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_bringup', 'ament_prefix_path')
+[1.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/ament_prefix_path.ps1'
+[1.275s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/ament_prefix_path.dsv'
+[1.276s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/ament_prefix_path.sh'
+[1.277s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.277s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.289s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_sdk': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/ydlidar_sdk -- -j4 -l4
+[1.829s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup'
+[1.829s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.829s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.842s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent -- -j4 -l4
+[1.843s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent
+[1.887s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microxrcedds_agent)
+[1.888s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent' for CMake module files
+[1.893s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent' for CMake config files
+[1.893s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'cmake_prefix_path')
+[1.894s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.ps1'
+[1.903s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.dsv'
+[1.903s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.sh'
+[1.907s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib'
+[1.907s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'ld_library_path_lib')
+[1.907s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.ps1'
+[1.908s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.dsv'
+[1.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.sh'
+[1.914s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin'
+[1.914s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'path')
+[1.914s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.ps1'
+[1.920s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/microxrcedds_agent
+[1.920s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.dsv'
+[1.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.sh'
+[1.922s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib/pkgconfig/microxrcedds_agent.pc'
+[1.922s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib/python3.10/site-packages'
+[1.925s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin'
+[1.925s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'pythonscriptspath')
+[1.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.ps1'
+[1.928s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.dsv'
+[1.929s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.sh'
+[1.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.ps1'
+[1.931s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.dsv'
+[1.936s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.sh'
+[1.937s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.bash'
+[1.939s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.zsh'
+[1.943s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/share/colcon-core/packages/microxrcedds_agent)
+[1.950s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/src/enelsis_px4_bridge': PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_px4_bridge build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/install.log --single-version-externally-managed install_data
+[2.062s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_sdk' returned '0': /usr/bin/cmake --build /home/ati/px4_lidar_slam_ws/build/ydlidar_sdk -- -j4 -l4
+[2.063s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_sdk': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/ydlidar_sdk
+[2.101s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_sdk)
+[2.102s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk' for CMake module files
+[2.102s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk' for CMake config files
+[2.102s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_sdk', 'cmake_prefix_path')
+[2.103s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/cmake_prefix_path.ps1'
+[2.103s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/cmake_prefix_path.dsv'
+[2.107s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/cmake_prefix_path.sh'
+[2.111s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib'
+[2.111s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin'
+[2.111s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_sdk', 'path')
+[2.112s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/path.ps1'
+[2.113s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/path.dsv'
+[2.113s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/path.sh'
+[2.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/build/ydlidar_sdk' returned '0': /usr/bin/cmake --install /home/ati/px4_lidar_slam_ws/build/ydlidar_sdk
+[2.119s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib/pkgconfig/ydlidar_sdk.pc'
+[2.119s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib/python3.10/site-packages'
+[2.120s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin'
+[2.120s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_sdk', 'pythonscriptspath')
+[2.120s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/pythonscriptspath.ps1'
+[2.121s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/pythonscriptspath.dsv'
+[2.121s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/hook/pythonscriptspath.sh'
+[2.124s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/package.ps1'
+[2.125s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/package.dsv'
+[2.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/package.sh'
+[2.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/package.bash'
+[2.130s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/ydlidar_sdk/package.zsh'
+[2.131s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/colcon-core/packages/ydlidar_sdk)
+[2.436s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge' for CMake module files
+[2.438s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge' for CMake config files
+[2.439s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/src/enelsis_px4_bridge' returned '0': PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_px4_bridge build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_px4_bridge/install.log --single-version-externally-managed install_data
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib'
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/bin'
+[2.439s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/pkgconfig/enelsis_px4_bridge.pc'
+[2.440s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages'
+[2.440s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_px4_bridge', 'pythonpath')
+[2.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/hook/pythonpath.ps1'
+[2.441s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/hook/pythonpath.dsv'
+[2.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/hook/pythonpath.sh'
+[2.446s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/bin'
+[2.448s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(enelsis_px4_bridge)
+[2.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/package.ps1'
+[2.449s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/package.dsv'
+[2.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/package.sh'
+[2.453s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/package.bash'
+[2.453s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/enelsis_px4_bridge/package.zsh'
+[2.456s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/share/colcon-core/packages/enelsis_px4_bridge)
+[2.496s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_bringup build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log --single-version-externally-managed install_data
+[2.936s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup' for CMake module files
+[2.937s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup' returned '0': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_bringup build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log --single-version-externally-managed install_data
+[2.938s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup' for CMake config files
+[2.939s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib'
+[2.939s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin'
+[2.939s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_bringup', 'path')
+[2.939s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/path.ps1'
+[2.940s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/path.dsv'
+[2.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/path.sh'
+[2.943s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/pkgconfig/enelsis_bringup.pc'
+[2.944s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages'
+[2.944s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_bringup', 'pythonpath')
+[2.944s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/pythonpath.ps1'
+[2.946s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/pythonpath.dsv'
+[2.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/pythonpath.sh'
+[2.948s] Level 1:colcon.colcon_core.environment:checking '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin'
+[2.949s] Level 1:colcon.colcon_core.shell:create_environment_hook('enelsis_bringup', 'pythonscriptspath')
+[2.949s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/pythonscriptspath.ps1'
+[2.950s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/pythonscriptspath.dsv'
+[2.950s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/hook/pythonscriptspath.sh'
+[2.951s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(enelsis_bringup)
+[2.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/package.ps1'
+[2.953s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/package.dsv'
+[2.954s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/package.sh'
+[2.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/package.bash'
+[2.957s] INFO:colcon.colcon_core.shell:Creating package script '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/enelsis_bringup/package.zsh'
+[2.958s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/share/colcon-core/packages/enelsis_bringup)
+[2.959s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.959s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.959s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.959s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.968s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.968s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.969s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.006s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.006s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.ps1'
+[3.008s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ati/px4_lidar_slam_ws/install/_local_setup_util_ps1.py'
+[3.010s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.ps1'
+[3.012s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.sh'
+[3.013s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ati/px4_lidar_slam_ws/install/_local_setup_util_sh.py'
+[3.014s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.sh'
+[3.016s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.bash'
+[3.018s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.bash'
+[3.020s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ati/px4_lidar_slam_ws/install/local_setup.zsh'
+[3.021s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ati/px4_lidar_slam_ws/install/setup.zsh'

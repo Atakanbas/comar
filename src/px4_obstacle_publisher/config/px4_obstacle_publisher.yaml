@@ -1,0 +1,28 @@
+scan_to_obstacle_distance:
+  ros__parameters:
+    scan_topic: /scan
+    out_topic: /fmu/in/obstacle_distance
+
+    fov_deg: 180.0
+    bin_deg: 5.0
+
+    # YDLIDAR G2 için tipik değerler
+    min_cm: 10
+    max_cm: 1600
+
+    invert_angle: true  # LaserScan CCW → PX4 CW
+    yaw_offset_deg: 0.0
+    no_data_as_no_obstacle: false  # Unknown = 65535
+
+    # Quantile kullan (gürültü azaltma)
+    use_quantile: true
+    quantile: 0.15  # 15th percentile (outlier önleme)
+
+    # 10 Hz sabit publish rate (PX4 için yeterli)
+    publish_hz: 10.0
+
+    debug: false
+    debug_print_every_n: 20
+
+
+

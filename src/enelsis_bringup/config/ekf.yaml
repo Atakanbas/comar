@@ -1,0 +1,149 @@
+ekf_filter_node:
+  ros__parameters:
+    # ============================================
+    # TEMEL AYARLAR
+    # ============================================
+    frequency: 50.0  # EKF güncelleme frekansı (Hz) - OPTİMİZE: 80→50 (daha stabil, daha az jitter)
+    sensor_timeout: 0.1  # Sensör timeout (saniye) - OPTİMİZE: 0.2→0.1 (daha hızlı timeout, kararsızlığı önler)
+    two_d_mode: true  # 2D haritalama için aktif
+
+    # ============================================
+    # SMOOTHING AYARLARI (JITTER ÖNLEME + STABİLİTE)
+    # ============================================
+    # Production kalitesi: Gecikmeli sensörleri daha stabil birleştirir
+    predict_to_current_time: true  # TF gecikmesi kaynaklı takılmayı azaltır
+    smooth_lagged_data: true  # Gecikmiş verileri yumuşatır → "zıplama"yı keser
+    history_length: 0.3  # OPTİMİZE: 0.5→0.3 (daha az gecikme, daha responsive, drift önleme)
+
+    # ============================================
+    # TF AYARLARI
+    # ============================================
+    publish_tf: true
+    map_frame: map  # SLAM Toolbox yayınlayacak
+    odom_frame: odom  # EKF'nin world frame'i
+    base_link_frame: base_link
+    world_frame: odom  # KRİTİK: EKF world_frame = odom (map değil!)
+
+    # ============================================
+    # RF2O ODOMETRY (Translation GÜÇLÜ, Rotation ZAYIF)
+    # ============================================
+    # STRATEJİ: RF2O translation (x, y, vx, vy) için GÜÇLÜ
+    #           RF2O rotation (yaw, vyaw) için ZAYIF → KAPALI (IMU kullanılacak)
+    odom0: /rf2o/odom_cov
+    odom0_queue_size: 10
+    odom0_differential: false  # Pose için differential mantıklı değil
+    odom0_relative: false
+
+    # State fusion config: [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    odom0_config: [
+      true,  true,  false,   # x, y, z - RF2O translation GÜÇLÜ (kullan)
+      false, false, false,   # roll, pitch, yaw - RF2O rotation ZAYIF (KAPALI, IMU kullanılacak)
+      true,  true,  false,   # vx, vy, vz - RF2O linear velocity GÜÇLÜ (kullan)
+      false, false, false,   # vroll, vpitch, vyaw - RF2O angular velocity ZAYIF (KAPALI, IMU kullanılacak)
+      false, false, false    # ax, ay, az - Acceleration kullanılmıyor
+    ]
+
+    # ============================================
+    # WHEEL ODOMETRY (Ackermann Kinematics - ORTA GÜÇTE)
+    # ============================================
+    # STRATEJİ: Wheel odometry encoder tabanlı, drift az ama kayma riski var
+    #           Position için ORTA güçte (RF2O ile complement)
+    #           Velocity için GÜÇLÜ (doğrudan encoder'dan gelir, güvenilir)
+    odom1: /wheel_odom
+    odom1_queue_size: 10
+    odom1_differential: false
+    odom1_relative: false
+
+    # State fusion config: [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    odom1_config: [
+      true,  true,  false,   # x, y, z - Wheel odom position ORTA GÜÇTE (RF2O ile beraber)
+      false, false, true,    # roll, pitch, yaw - Wheel odom yaw ORTA GÜÇTE (IMU vyaw ile beraber)
+      true,  false, false,   # vx, vy, vz - Wheel odom vx GÜÇLÜ (doğrudan encoder), vy=0 (Ackermann)
+      false, false, true,    # vroll, vpitch, vyaw - Wheel odom vyaw GÜÇLÜ (Ackermann kinematik)
+      false, false, false    # ax, ay, az - Acceleration kullanılmıyor
+    ]
+
+    # ============================================
+    # IMU (Angular Velocity GÜÇLÜ, Orientation ZAYIF)
+    # ============================================
+    # STRATEJİ: IMU angular velocity (vyaw) için GÜÇLÜ → DRIFT YOK
+    #           IMU orientation (yaw) için ZAYIF → DRIFT RİSKİ VAR, KAPALI
+    # NOT: PX4 vehicle_attitude (quaternion) drift'e neden olabilir
+    #      Sadece gyro (angular velocity) kullanarak drift'i minimize ediyoruz
+    imu0: /imu/data_cov
+    imu0_queue_size: 50  # OPTİMİZE: 100→50 (daha az buffer, daha güncel veri)
+    imu0_differential: false  # Orientation ve angular velocity için differential mantıklı değil
+    imu0_relative: true  # KRİTİK: true yaparak IMU drift'ini azaltıyoruz (relative mode)
+    imu0_remove_gravitational_acceleration: false  # Orientation var ama kullanmıyoruz, false
+
+    # State fusion config: [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    # OPTİMİZE: Sadece angular velocity (vyaw) kullanıyoruz, orientation KAPALI (drift önleme)
+    imu0_config: [
+      false, false, false,   # x, y, z - IMU translation ZAYIF (KAPALI, RF2O kullanılacak)
+      false, false, false,   # roll, pitch, yaw - IMU orientation KAPALI (drift riski, sadece gyro kullan)
+      false, false, false,   # vx, vy, vz - IMU linear velocity ZAYIF (KAPALI, RF2O kullanılacak)
+      false, false, true,    # vroll, vpitch, vyaw - IMU angular velocity GÜÇLÜ (sadece vyaw, drift yok)
+      false, false, false    # ax, ay, az - Acceleration kullanılmıyor (drift kaynağı)
+    ]
+
+    # ============================================
+    # PROCESS NOISE COVARIANCE (15x15 matris) - ANİ HAREKET DAYANIKLILIĞI
+    # ============================================
+    # State: [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    # ANİ HAREKET İÇİN: Velocity noise'u biraz artır (ani hareketleri yakalayabilmek için)
+    # Ama position noise'u düşük tut (stabilite için)
+    process_noise_covariance: [
+      0.05, 0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # x (stabil)
+      0.0,  0.05, 0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # y (stabil)
+      0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # z (2D'de kullanılmaz)
+      0.0,  0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # roll (2D'de kullanılmaz)
+      0.0,  0.0,  0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # pitch (2D'de kullanılmaz)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.05, 0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # yaw (stabil)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # vx (ANİ HAREKET: 0.08→0.1, ani hızlanma/yavaşlamayı yakalar)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # vy (ANİ HAREKET: 0.08→0.1, ani hızlanma/yavaşlamayı yakalar)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,   # vz (2D'de kullanılmaz)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,  0.0,   # vroll (2D'de kullanılmaz)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.1,  0.0,  0.0,  0.0,  0.0,   # vpitch (2D'de kullanılmaz)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.02, 0.0,  0.0,  0.0,   # vyaw (ANİ HAREKET: 0.015→0.02, ani dönüşleri yakalar)
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.01, 0.0,  0.0,   # ax
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.01, 0.0,   # ay
+      0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.0,  0.01   # az (2D'de kullanılmaz)
+    ]
+
+    # ============================================
+    # INITIAL STATE (15 states)
+    # ============================================
+    # [x, y, z, roll, pitch, yaw, vx, vy, vz, vroll, vpitch, vyaw, ax, ay, az]
+    initial_state: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+    # ============================================
+    # INITIAL ESTIMATE COVARIANCE (15x15 matris)
+    # ============================================
+    initial_estimate_covariance: [
+      0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0,
+      0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1
+    ]
+
+    # ============================================
+    # SENSOR REJECTION THRESHOLDS
+    # ============================================
+    # OPTİMİZE: Daha düşük threshold'lar = daha sıkı kontrol, daha az outlier
+    odom0_pose_rejection_threshold: 20.0  # RF2O pose rejection (m) - OPTİMİZE: 30→20 (daha sıkı)
+    odom0_twist_rejection_threshold: 0.8   # RF2O twist rejection (m/s, rad/s) - OPTİMİZE: 1.0→0.8 (daha sıkı)
+    odom1_pose_rejection_threshold: 10.0  # Wheel odom pose rejection (m) - Encoder drift kontrolü
+    odom1_twist_rejection_threshold: 2.0   # Wheel odom twist rejection (m/s, rad/s) - Kayma kontrolü
+    imu0_pose_rejection_threshold: 9999.0  # IMU pose rejection (orientation kullanmıyoruz, yüksek tutuyoruz)
+    imu0_twist_rejection_threshold: 5.0  # IMU twist rejection (rad/s) - OPTİMİZE: 9999→5.0 (gyro için makul limit)

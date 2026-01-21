@@ -1,0 +1,8 @@
+[31mCMake Error at cmake_install.cmake:116 (file):
+  file INSTALL cannot copy file
+  "/home/ati/px4_lidar_slam_ws/build/px4_msgs/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/gimbal_controls__rosidl_typesupport_fastrtps_cpp.hpp"
+  to
+  "/home/ati/px4_lidar_slam_ws/install/px4_msgs/include/px4_msgs/px4_msgs/msg/detail/gimbal_controls__rosidl_typesupport_fastrtps_cpp.hpp":
+  No such file or directory.
+
+[0m

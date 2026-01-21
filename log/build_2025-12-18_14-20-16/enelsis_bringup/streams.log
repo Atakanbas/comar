@@ -1,0 +1,21 @@
+[1.555s] Invoking command in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup': AMENT_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_bringup build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log --single-version-externally-managed install_data
+[2.041s] running egg_info
+[2.041s] writing ../../build/enelsis_bringup/enelsis_bringup.egg-info/PKG-INFO
+[2.041s] writing dependency_links to ../../build/enelsis_bringup/enelsis_bringup.egg-info/dependency_links.txt
+[2.043s] writing entry points to ../../build/enelsis_bringup/enelsis_bringup.egg-info/entry_points.txt
+[2.043s] writing requirements to ../../build/enelsis_bringup/enelsis_bringup.egg-info/requires.txt
+[2.043s] writing top-level names to ../../build/enelsis_bringup/enelsis_bringup.egg-info/top_level.txt
+[2.046s] reading manifest file '../../build/enelsis_bringup/enelsis_bringup.egg-info/SOURCES.txt'
+[2.050s] writing manifest file '../../build/enelsis_bringup/enelsis_bringup.egg-info/SOURCES.txt'
+[2.050s] running build
+[2.050s] running build_py
+[2.050s] running install
+[2.051s] running install_lib
+[2.053s] running install_data
+[2.053s] running install_egg_info
+[2.057s] removing '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages/enelsis_bringup-0.0.0-py3.10.egg-info' (and everything under it)
+[2.058s] Copying ../../build/enelsis_bringup/enelsis_bringup.egg-info to /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages/enelsis_bringup-0.0.0-py3.10.egg-info
+[2.062s] running install_scripts
+[2.098s] Installing cov_fixer script to /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin
+[2.098s] writing list of installed files to '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log'
+[2.166s] Invoked command in '/home/ati/px4_lidar_slam_ws/src/enelsis_bringup' returned '0': AMENT_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/enelsis_bringup build --build-base /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build install --record /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/install.log --single-version-externally-managed install_data

@@ -1,0 +1,263 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Current platform: Linux
+-- Could NOT find SWIG (missing: SWIG_EXECUTABLE SWIG_DIR) 
+-- Found PythonInterp: /usr/bin/python3.10 (found version "3.10.12") 
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12") 
+-- Found GTest: /usr/lib/x86_64-linux-gnu/cmake/GTest/GTestConfig.cmake (found version "1.11.0")  
+-- 
+-- +===========================================================================+
+-- |         Resulting configuration for                             |
+-- +===========================================================================+
+--  _________________________ PLATFORM _____________________________
+--  Host                        : Linux6.8.0-90-genericx86_64
+--  Is the system big endian?   :  No 
+--  Word size (32/64 bit)       : 64
+--  CMake version               : 3.22.1
+--  CMake generator             : Unix Makefiles
+--  CMake build tool            : /usr/bin/gmake
+--  Compiler                    : GNU
+--  Configuration               : 
+-- 
+--  __________________________ OPTIONS _____________________________
+--  Build YDLidar-SDK as a shared library?　　 :  No 
+--  Build Examples?　　　　　　　　　　　　　　 : Yes 
+--  Build C Sharp API?　　　　　　　　　　　　 :  No 
+--  Build TEST?  			　　　 :  No 
+-- 
+--  _________________________ INSTALL _____________________
+--  Install prefix                    : /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk
+-- 
+--  _______________________ WRAPPERS/BINDINGS ______________________
+--  Python bindings (pyydlidar)   :  No 
+--   - dep: Swig found?       :  No [Version: ]
+--   - dep: PythonLibs found?  : Yes [Version: 3.10.12]
+-- 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ati/px4_lidar_slam_ws/build/ydlidar_sdk
+[  1%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/base/timer.cpp.o
+[  3%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/network/ActiveSocket.cpp.o
+[  5%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/network/PassiveSocket.cpp.o
+[  7%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/network/SimpleSocket.cpp.o
+[  9%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/serial/serial.cpp.o
+[ 10%] Building C object CMakeFiles/ydlidar_sdk.dir/core/serial/impl/unix/lock.c.o
+[ 12%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/serial/impl/unix/list_ports_linux.cpp.o
+[ 14%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/serial/impl/unix/unix_serial.cpp.o
+[ 16%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/CYdLidar.cpp.o
+[ 18%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/DTSLidarDriver.cpp.o
+[ 20%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/ETLidarDriver.cpp.o
+[ 21%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/GSLidarDriver.cpp.o
+[ 23%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/SDMLidarDriver.cpp.o
+[ 25%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/TiaLidarDriver.cpp.o
+[ 27%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/YDlidarDriver.cpp.o
+[ 29%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/ydlidar_sdk.cpp.o
+[ 30%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/filters/NoiseFilter.cpp.o
+[ 32%] Building CXX object CMakeFiles/ydlidar_sdk.dir/src/filters/StrongLightFilter.cpp.o
+[ 34%] Building C object CMakeFiles/ydlidar_sdk.dir/core/json/cJSON.c.o
+[ 36%] Building CXX object CMakeFiles/ydlidar_sdk.dir/core/common/ydlidar_def.cpp.o
+[ 38%] Linking CXX static library libydlidar_sdk.a
+[ 38%] Built target ydlidar_sdk
+[ 40%] Building CXX object examples/CMakeFiles/et_test.dir/et_test.cpp.o
+[ 41%] Linking CXX executable ../et_test
+[ 41%] Built target et_test
+[ 43%] Building CXX object examples/CMakeFiles/gs_test.dir/gs_test.cpp.o
+[ 45%] Linking CXX executable ../gs_test
+[ 45%] Built target gs_test
+[ 47%] Building CXX object examples/CMakeFiles/gs_test2.dir/gs_test2.cpp.o
+[ 49%] Linking CXX executable ../gs_test2
+[ 49%] Built target gs_test2
+[ 50%] Building CXX object examples/CMakeFiles/scl_test.dir/scl_test.cpp.o
+[ 52%] Linking CXX executable ../scl_test
+[ 52%] Built target scl_test
+[ 54%] Building CXX object examples/CMakeFiles/sdm18_test.dir/sdm18_test.cpp.o
+[ 56%] Linking CXX executable ../sdm18_test
+[ 56%] Built target sdm18_test
+[ 58%] Building CXX object examples/CMakeFiles/sdm_test.dir/sdm_test.cpp.o
+[ 60%] Linking CXX executable ../sdm_test
+[ 60%] Built target sdm_test
+[ 61%] Building CXX object examples/CMakeFiles/tea_test.dir/tea_test.cpp.o
+[ 63%] Linking CXX executable ../tea_test
+[ 63%] Built target tea_test
+[ 65%] Building CXX object examples/CMakeFiles/tia_test.dir/tia_test.cpp.o
+[ 67%] Linking CXX executable ../tia_test
+[ 67%] Built target tia_test
+[ 69%] Building CXX object examples/CMakeFiles/tmini-sh_test.dir/tmini-sh_test.cpp.o
+[ 70%] Linking CXX executable ../tmini-sh_test
+[ 70%] Built target tmini-sh_test
+[ 72%] Building CXX object examples/CMakeFiles/tmini_test.dir/tmini_test.cpp.o
+[ 74%] Linking CXX executable ../tmini_test
+[ 74%] Built target tmini_test
+[ 76%] Building CXX object examples/CMakeFiles/tof_test.dir/tof_test.cpp.o
+[ 78%] Linking CXX executable ../tof_test
+[ 78%] Built target tof_test
+[ 80%] Building CXX object examples/CMakeFiles/tri_and_gs_test.dir/tri_and_gs_test.cpp.o
+[ 81%] Linking CXX executable ../tri_and_gs_test
+[ 81%] Built target tri_and_gs_test
+[ 83%] Building CXX object examples/CMakeFiles/tri_restart.dir/tri_restart.cpp.o
+[ 85%] Linking CXX executable ../tri_restart
+[ 85%] Built target tri_restart
+[ 87%] Building CXX object examples/CMakeFiles/tri_test.dir/tri_test.cpp.o
+[ 89%] Linking CXX executable ../tri_test
+[ 89%] Built target tri_test
+[ 90%] Building C object examples/CMakeFiles/lidar_c_api_test.dir/lidar_c_api_test.c.o
+[ 92%] Linking CXX executable ../lidar_c_api_test
+[ 92%] Built target lidar_c_api_test
+[ 94%] Building CXX object examples/CMakeFiles/gs_restart.dir/gs_restart.cpp.o
+[ 96%] Linking CXX executable ../gs_restart
+[ 96%] Built target gs_restart
+[ 98%] Building CXX object examples/CMakeFiles/gs_ota.dir/gs_ota.cpp.o
+[100%] Linking CXX executable ../gs_ota
+[100%] Built target gs_ota
+-- Install configuration: ""
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/datatype.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/locker.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/thread.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/timer.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/typedef.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/utils.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/v8stdint.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/base/ydlidar.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/common/ChannelDevice.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/common/DriverInterface.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/common/ydlidar_datatype.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/common/ydlidar_def.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/common/ydlidar_help.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/common/ydlidar_protocol.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/json/cJSON.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/math/angles.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/network/ActiveSocket.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/network/PassiveSocket.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/network/SimpleSocket.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/network/StatTimer.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/serial/common.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/serial/serial.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/serial/impl/unix/lock.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/serial/impl/unix/unix.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/core/serial/impl/unix/unix_serial.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/CYdLidar.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/DTSLidarDriver.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/ETLidarDriver.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/GSLidarDriver.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/SDMLidarDriver.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/TiaLidarDriver.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/YDlidarDriver.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/ydlidar_sdk.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/filters/FilterInterface.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/filters/NoiseFilter.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/src/filters/StrongLightFilter.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/include/ydlidar_config.h
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib/libydlidar_sdk.a
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib/pkgconfig/YDLIDAR_SDK.pc
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib/cmake/ydlidar_sdk/ydlidar_sdkConfig.cmake
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib/cmake/ydlidar_sdk/ydlidar_sdkTargets.cmake
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/lib/cmake/ydlidar_sdk/ydlidar_sdkConfigVersion.cmake
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/FindYDLIDAR_SDK.cmake
+-- Up-to-date: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/PkgConfig.pc.in
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/PackageConfigVersion.cmake.in
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/common
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/common/ydlidar_parse.cmake
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/common/ydlidar_base.cmake
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/script_show_final_summary.cmake
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/PackageConfig.cmake.in
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/cmake_uninstall.cmake.in
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/install_package.cmake
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/FindPackage.cmake.in
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/LICENSE.txt
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/README.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/quickstart
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/quickstart/ydlidar_sdk_software_installation_guide.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/quickstart/README.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar-SDK-Communication-Protocol.pdf
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/Diagram.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/examine_the_simple_lidar_tutorial.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_tutorial_c++.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_tutorial_c.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_network_adapter_tutorial_c++.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/tutorials/writing_lidar_tutorial_python.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar_SDK_Communication_Protocol.pdf
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLIDAR_SDK_API_for_Developers.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Hardware_FAQs_cn.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/General_FAQs.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Software_FAQs_cn.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Software_FAQs.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/Hardware_FAQs.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/General_FAQs_cn.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/FAQs/README.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/frame.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/YDLidar.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/frame_intensity.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/FlowChart.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/communication_mechanism.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/YDLidar.jpg
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/EAI.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/system_workflow.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sequence.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sdk_scanning.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sdk_architecture.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/sdk_init.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/images/angle_q2.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/Dataset.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar-SDK-Communication-Protocol.html
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/Tutorials.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_build_and_debug_using_vscode.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_create_a_csharp_project.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/vscode
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/vscode/tasks.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/vscode/run_tasks.jpg
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/cpack.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_project.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/ydlidar_lidar_monitor.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_running.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_library.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_build.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/csharp_exception.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/ttyUSB0.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/sequence.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/sdk_scanning.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/ttyUSB1.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/images/sdk_init.png
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_create_a_pull.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_build_and_install.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_create_a_udev_rules.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_gerenrate_vs_project_by_cmake.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/README.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/howto/how_to_solve_slow_pull_from_cn.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/SDK.pdf
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/README.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/share/YDLIDAR_SDK/doc/YDLidar-SDK-Communication-Protocol.md
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/startup/initenv.sh
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/et_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/gs_ota
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/gs_restart
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/gs_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/gs_test2
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/scl_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/sdm18_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/sdm_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tea_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tia_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tmini-sh_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tmini_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tof_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tri_and_gs_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tri_restart
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/tri_test
+-- Installing: /home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin/lidar_c_api_test

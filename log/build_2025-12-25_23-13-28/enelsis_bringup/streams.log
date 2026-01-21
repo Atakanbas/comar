@@ -1,0 +1,17 @@
+[0.960s] Invoking command in '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build --no-deps symlink_data
+[1.241s] running develop
+[1.421s] running egg_info
+[1.422s] writing enelsis_bringup.egg-info/PKG-INFO
+[1.422s] writing dependency_links to enelsis_bringup.egg-info/dependency_links.txt
+[1.422s] writing entry points to enelsis_bringup.egg-info/entry_points.txt
+[1.422s] writing requirements to enelsis_bringup.egg-info/requires.txt
+[1.422s] writing top-level names to enelsis_bringup.egg-info/top_level.txt
+[1.425s] reading manifest file 'enelsis_bringup.egg-info/SOURCES.txt'
+[1.425s] writing manifest file 'enelsis_bringup.egg-info/SOURCES.txt'
+[1.426s] running build_ext
+[1.426s] Creating /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages/enelsis-bringup.egg-link (link to .)
+[1.427s] Installing cov_fixer script to /home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin
+[1.428s] 
+[1.428s] Installed /home/ati/px4_lidar_slam_ws/build/enelsis_bringup
+[1.428s] running symlink_data
+[1.476s] Invoked command in '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup' returned '0': CMAKE_PREFIX_PATH=/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description PYTHONPATH=/home/ati/px4_lidar_slam_ws/build/enelsis_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ati/px4_lidar_slam_ws/build/enelsis_bringup/build --no-deps symlink_data

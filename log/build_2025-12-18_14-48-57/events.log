@@ -1,0 +1,3266 @@
+[0.000000] (-) TimerEvent: {}
+[0.000690] (-) JobUnselected: {'identifier': 'enelsis_bringup'}
+[0.000770] (-) JobUnselected: {'identifier': 'enelsis_px4_bridge'}
+[0.001038] (-) JobUnselected: {'identifier': 'enelsis_robot_description'}
+[0.001310] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.001354] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.001840] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.001872] (-) JobUnselected: {'identifier': 'ydlidar_sdk'}
+[0.001895] (px4_msgs) JobQueued: {'identifier': 'px4_msgs', 'dependencies': OrderedDict()}
+[0.001919] (px4_msgs) JobStarted: {'identifier': 'px4_msgs'}
+[0.013132] (px4_msgs) JobProgress: {'identifier': 'px4_msgs', 'progress': 'cmake'}
+[0.013806] (px4_msgs) JobProgress: {'identifier': 'px4_msgs', 'progress': 'build'}
+[0.014782] (px4_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ati/px4_lidar_slam_ws/build/px4_msgs', '--', '-j4', '-l4'], 'cwd': '/home/ati/px4_lidar_slam_ws/build/px4_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/ati'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('USER', 'ati'), ('LC_TIME', 'tr_TR.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('CI', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/ati/px4_lidar_slam_ws/install/px4_msgs/lib:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ati'), ('CHROME_DESKTOP', 'cursor.desktop'), ('OLDPWD', '/home/ati/px4_lidar_slam_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9d6685ed-2.2.-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/cursor.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'tr_TR.UTF-8'), ('MANAGERPID', '1762'), ('SYSTEMD_EXEC_PID', '2051'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '10503'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('COLCON_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ati'), ('FORCE_COLOR', '0'), ('JOURNAL_STREAM', '8:15849'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ati'), ('TERM', 'dumb'), ('EVERYSPHERE_RIPGREP_PATH', '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk/bin:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/bin:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ati:@/tmp/.ICE-unix/2028,unix/ati:/tmp/.ICE-unix/2028'), ('INVOCATION_ID', '9c215d4af5784f27b0dd7a9c65d5ea2b'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'tr_TR.UTF-8'), ('VSCODE_PROCESS_TITLE', 'extension-host  [1-3]'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('CURSOR_AGENT', '1'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'tr_TR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.XBJ6H3'), ('LS_COLORS', ''), ('CURSOR_TRACE_ID', '2e9ea3b8c2bc4da7a89b9da5372f19bc'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'tr_TR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'tr_TR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'tr_TR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ati/px4_lidar_slam_ws/build/px4_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/ati/.config/Cursor/CachedData/b3573281c4775bfc6bba466bf6563d3d498d1070'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ati/px4_lidar_slam_ws/build/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge/lib/python3.10/site-packages:/home/ati/px4_lidar_slam_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'tr_TR.UTF-8'), ('LC_PAPER', 'tr_TR.UTF-8'), ('COLCON', '1'), ('_ZO_DOCTOR', '0'), ('CMAKE_PREFIX_PATH', '/home/ati/px4_lidar_slam_ws/install/ydlidar_sdk:/home/ati/px4_lidar_slam_ws/install/ydlidar_ros2_driver:/home/ati/px4_lidar_slam_ws/install/rf2o_laser_odometry:/home/ati/px4_lidar_slam_ws/install/px4_msgs:/home/ati/px4_lidar_slam_ws/install/microxrcedds_agent:/home/ati/px4_lidar_slam_ws/install/enelsis_robot_description:/home/ati/px4_lidar_slam_ws/install/enelsis_bringup:/home/ati/px4_lidar_slam_ws/install/enelsis_px4_bridge:/opt/ros/humble'), ('VSCODE_PID', '10503')]), 'shell': False}
+[0.099865] (-) TimerEvent: {}
+[0.200628] (-) TimerEvent: {}
+[0.300844] (-) TimerEvent: {}
+[0.401061] (-) TimerEvent: {}
+[0.501752] (-) TimerEvent: {}
+[0.602003] (-) TimerEvent: {}
+[0.642983] (px4_msgs) StdoutLine: {'line': b'[  0%] Built target px4_msgs__cpp\n'}
+[0.677059] (px4_msgs) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_symlink_px4_msgs\n'}
+[0.702914] (px4_msgs) StdoutLine: {'line': b'[  0%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[0.703380] (-) TimerEvent: {}
+[0.803538] (-) TimerEvent: {}
+[0.903736] (-) TimerEvent: {}
+[1.003942] (-) TimerEvent: {}
+[1.104156] (-) TimerEvent: {}
+[1.204399] (-) TimerEvent: {}
+[1.304719] (-) TimerEvent: {}
+[1.404942] (-) TimerEvent: {}
+[1.505205] (-) TimerEvent: {}
+[1.605432] (-) TimerEvent: {}
+[1.705659] (-) TimerEvent: {}
+[1.805902] (-) TimerEvent: {}
+[1.906083] (-) TimerEvent: {}
+[2.006237] (-) TimerEvent: {}
+[2.107320] (-) TimerEvent: {}
+[2.207502] (-) TimerEvent: {}
+[2.307705] (-) TimerEvent: {}
+[2.407885] (-) TimerEvent: {}
+[2.508063] (-) TimerEvent: {}
+[2.608247] (-) TimerEvent: {}
+[2.708429] (-) TimerEvent: {}
+[2.808607] (-) TimerEvent: {}
+[2.908763] (-) TimerEvent: {}
+[3.008953] (-) TimerEvent: {}
+[3.109139] (-) TimerEvent: {}
+[3.209319] (-) TimerEvent: {}
+[3.309497] (-) TimerEvent: {}
+[3.409659] (-) TimerEvent: {}
+[3.509839] (-) TimerEvent: {}
+[3.610034] (-) TimerEvent: {}
+[3.710224] (-) TimerEvent: {}
+[3.810470] (-) TimerEvent: {}
+[3.910794] (-) TimerEvent: {}
+[4.011113] (-) TimerEvent: {}
+[4.111335] (-) TimerEvent: {}
+[4.211506] (-) TimerEvent: {}
+[4.311684] (-) TimerEvent: {}
+[4.411862] (-) TimerEvent: {}
+[4.512092] (-) TimerEvent: {}
+[4.612384] (-) TimerEvent: {}
+[4.712652] (-) TimerEvent: {}
+[4.812887] (-) TimerEvent: {}
+[4.913068] (-) TimerEvent: {}
+[5.013226] (-) TimerEvent: {}
+[5.113416] (-) TimerEvent: {}
+[5.213596] (-) TimerEvent: {}
+[5.313776] (-) TimerEvent: {}
+[5.413965] (-) TimerEvent: {}
+[5.514136] (-) TimerEvent: {}
+[5.614449] (-) TimerEvent: {}
+[5.715091] (-) TimerEvent: {}
+[5.815293] (-) TimerEvent: {}
+[5.915497] (-) TimerEvent: {}
+[6.015726] (-) TimerEvent: {}
+[6.116012] (-) TimerEvent: {}
+[6.216433] (-) TimerEvent: {}
+[6.316859] (-) TimerEvent: {}
+[6.417209] (-) TimerEvent: {}
+[6.517396] (-) TimerEvent: {}
+[6.617697] (-) TimerEvent: {}
+[6.717995] (-) TimerEvent: {}
+[6.818446] (-) TimerEvent: {}
+[6.918807] (-) TimerEvent: {}
+[7.019101] (-) TimerEvent: {}
+[7.119411] (-) TimerEvent: {}
+[7.219666] (-) TimerEvent: {}
+[7.319888] (-) TimerEvent: {}
+[7.420135] (-) TimerEvent: {}
+[7.520375] (-) TimerEvent: {}
+[7.620834] (-) TimerEvent: {}
+[7.721043] (-) TimerEvent: {}
+[7.821248] (-) TimerEvent: {}
+[7.921474] (-) TimerEvent: {}
+[8.021679] (-) TimerEvent: {}
+[8.122246] (-) TimerEvent: {}
+[8.222443] (-) TimerEvent: {}
+[8.322652] (-) TimerEvent: {}
+[8.422856] (-) TimerEvent: {}
+[8.523057] (-) TimerEvent: {}
+[8.623597] (-) TimerEvent: {}
+[8.723802] (-) TimerEvent: {}
+[8.823965] (-) TimerEvent: {}
+[8.924141] (-) TimerEvent: {}
+[9.024325] (-) TimerEvent: {}
+[9.124513] (-) TimerEvent: {}
+[9.224694] (-) TimerEvent: {}
+[9.324861] (-) TimerEvent: {}
+[9.425037] (-) TimerEvent: {}
+[9.525213] (-) TimerEvent: {}
+[9.628234] (-) TimerEvent: {}
+[9.728416] (-) TimerEvent: {}
+[9.828603] (-) TimerEvent: {}
+[9.928796] (-) TimerEvent: {}
+[10.028970] (-) TimerEvent: {}
+[10.129156] (-) TimerEvent: {}
+[10.229368] (-) TimerEvent: {}
+[10.329572] (-) TimerEvent: {}
+[10.430199] (-) TimerEvent: {}
+[10.530391] (-) TimerEvent: {}
+[10.630587] (-) TimerEvent: {}
+[10.730812] (-) TimerEvent: {}
+[10.831196] (-) TimerEvent: {}
+[10.931377] (-) TimerEvent: {}
+[11.031645] (-) TimerEvent: {}
+[11.131841] (-) TimerEvent: {}
+[11.232040] (-) TimerEvent: {}
+[11.332446] (-) TimerEvent: {}
+[11.433239] (-) TimerEvent: {}
+[11.533446] (-) TimerEvent: {}
+[11.633885] (-) TimerEvent: {}
+[11.734554] (-) TimerEvent: {}
+[11.834785] (-) TimerEvent: {}
+[11.934973] (-) TimerEvent: {}
+[12.035151] (-) TimerEvent: {}
+[12.135462] (-) TimerEvent: {}
+[12.235675] (-) TimerEvent: {}
+[12.335869] (-) TimerEvent: {}
+[12.436131] (-) TimerEvent: {}
+[12.536359] (-) TimerEvent: {}
+[12.636559] (-) TimerEvent: {}
+[12.736735] (-) TimerEvent: {}
+[12.836930] (-) TimerEvent: {}
+[12.937156] (-) TimerEvent: {}
+[13.037414] (-) TimerEvent: {}
+[13.137612] (-) TimerEvent: {}
+[13.237801] (-) TimerEvent: {}
+[13.338425] (-) TimerEvent: {}
+[13.438657] (-) TimerEvent: {}
+[13.538946] (-) TimerEvent: {}
+[13.639748] (-) TimerEvent: {}
+[13.739991] (-) TimerEvent: {}
+[13.840160] (-) TimerEvent: {}
+[13.940359] (-) TimerEvent: {}
+[14.040566] (-) TimerEvent: {}
+[14.141142] (-) TimerEvent: {}
+[14.241403] (-) TimerEvent: {}
+[14.341650] (-) TimerEvent: {}
+[14.441835] (-) TimerEvent: {}
+[14.542019] (-) TimerEvent: {}
+[14.642211] (-) TimerEvent: {}
+[14.742399] (-) TimerEvent: {}
+[14.842602] (-) TimerEvent: {}
+[14.942775] (-) TimerEvent: {}
+[15.042956] (-) TimerEvent: {}
+[15.143134] (-) TimerEvent: {}
+[15.243324] (-) TimerEvent: {}
+[15.343515] (-) TimerEvent: {}
+[15.443685] (-) TimerEvent: {}
+[15.543886] (-) TimerEvent: {}
+[15.644089] (-) TimerEvent: {}
+[15.744298] (-) TimerEvent: {}
+[15.844479] (-) TimerEvent: {}
+[15.944648] (-) TimerEvent: {}
+[16.044825] (-) TimerEvent: {}
+[16.145391] (-) TimerEvent: {}
+[16.245583] (-) TimerEvent: {}
+[16.345911] (-) TimerEvent: {}
+[16.446108] (-) TimerEvent: {}
+[16.547240] (-) TimerEvent: {}
+[16.647486] (-) TimerEvent: {}
+[16.747693] (-) TimerEvent: {}
+[16.847880] (-) TimerEvent: {}
+[16.948084] (-) TimerEvent: {}
+[17.048304] (-) TimerEvent: {}
+[17.148506] (-) TimerEvent: {}
+[17.248714] (-) TimerEvent: {}
+[17.349112] (-) TimerEvent: {}
+[17.449438] (-) TimerEvent: {}
+[17.549884] (-) TimerEvent: {}
+[17.650066] (-) TimerEvent: {}
+[17.750343] (-) TimerEvent: {}
+[17.850546] (-) TimerEvent: {}
+[17.951050] (-) TimerEvent: {}
+[18.051335] (-) TimerEvent: {}
+[18.151565] (-) TimerEvent: {}
+[18.251747] (-) TimerEvent: {}
+[18.351964] (-) TimerEvent: {}
+[18.452224] (-) TimerEvent: {}
+[18.552452] (-) TimerEvent: {}
+[18.652693] (-) TimerEvent: {}
+[18.752922] (-) TimerEvent: {}
+[18.853144] (-) TimerEvent: {}
+[18.953373] (-) TimerEvent: {}
+[19.053568] (-) TimerEvent: {}
+[19.153758] (-) TimerEvent: {}
+[19.253963] (-) TimerEvent: {}
+[19.354238] (-) TimerEvent: {}
+[19.454452] (-) TimerEvent: {}
+[19.554652] (-) TimerEvent: {}
+[19.654873] (-) TimerEvent: {}
+[19.755146] (-) TimerEvent: {}
+[19.855388] (-) TimerEvent: {}
+[19.955578] (-) TimerEvent: {}
+[20.055785] (-) TimerEvent: {}
+[20.155959] (-) TimerEvent: {}
+[20.256152] (-) TimerEvent: {}
+[20.356345] (-) TimerEvent: {}
+[20.456517] (-) TimerEvent: {}
+[20.556857] (-) TimerEvent: {}
+[20.657266] (-) TimerEvent: {}
+[20.757481] (-) TimerEvent: {}
+[20.857651] (-) TimerEvent: {}
+[20.957833] (-) TimerEvent: {}
+[21.058007] (-) TimerEvent: {}
+[21.158169] (-) TimerEvent: {}
+[21.258366] (-) TimerEvent: {}
+[21.358557] (-) TimerEvent: {}
+[21.458735] (-) TimerEvent: {}
+[21.558958] (-) TimerEvent: {}
+[21.659689] (-) TimerEvent: {}
+[21.759869] (-) TimerEvent: {}
+[21.860050] (-) TimerEvent: {}
+[21.960220] (-) TimerEvent: {}
+[22.060400] (-) TimerEvent: {}
+[22.160580] (-) TimerEvent: {}
+[22.260754] (-) TimerEvent: {}
+[22.360936] (-) TimerEvent: {}
+[22.461143] (-) TimerEvent: {}
+[22.561470] (-) TimerEvent: {}
+[22.661650] (-) TimerEvent: {}
+[22.763048] (-) TimerEvent: {}
+[22.863231] (-) TimerEvent: {}
+[22.963417] (-) TimerEvent: {}
+[23.063701] (-) TimerEvent: {}
+[23.164115] (-) TimerEvent: {}
+[23.265198] (-) TimerEvent: {}
+[23.365394] (-) TimerEvent: {}
+[23.466265] (-) TimerEvent: {}
+[23.566471] (-) TimerEvent: {}
+[23.666665] (-) TimerEvent: {}
+[23.766874] (-) TimerEvent: {}
+[23.867458] (-) TimerEvent: {}
+[23.967710] (-) TimerEvent: {}
+[24.068208] (-) TimerEvent: {}
+[24.168527] (-) TimerEvent: {}
+[24.268792] (-) TimerEvent: {}
+[24.369033] (-) TimerEvent: {}
+[24.469225] (-) TimerEvent: {}
+[24.569415] (-) TimerEvent: {}
+[24.669636] (-) TimerEvent: {}
+[24.769876] (-) TimerEvent: {}
+[24.870576] (-) TimerEvent: {}
+[24.970799] (-) TimerEvent: {}
+[25.070977] (-) TimerEvent: {}
+[25.171155] (-) TimerEvent: {}
+[25.271366] (-) TimerEvent: {}
+[25.371583] (-) TimerEvent: {}
+[25.471796] (-) TimerEvent: {}
+[25.571990] (-) TimerEvent: {}
+[25.672198] (-) TimerEvent: {}
+[25.772408] (-) TimerEvent: {}
+[25.872607] (-) TimerEvent: {}
+[25.972811] (-) TimerEvent: {}
+[26.073029] (-) TimerEvent: {}
+[26.173256] (-) TimerEvent: {}
+[26.273504] (-) TimerEvent: {}
+[26.373706] (-) TimerEvent: {}
+[26.473885] (-) TimerEvent: {}
+[26.574045] (-) TimerEvent: {}
+[26.674232] (-) TimerEvent: {}
+[26.774416] (-) TimerEvent: {}
+[26.874585] (-) TimerEvent: {}
+[26.974765] (-) TimerEvent: {}
+[27.075243] (-) TimerEvent: {}
+[27.177235] (-) TimerEvent: {}
+[27.277430] (-) TimerEvent: {}
+[27.377632] (-) TimerEvent: {}
+[27.477856] (-) TimerEvent: {}
+[27.578245] (-) TimerEvent: {}
+[27.678806] (-) TimerEvent: {}
+[27.779227] (-) TimerEvent: {}
+[27.879410] (-) TimerEvent: {}
+[27.979602] (-) TimerEvent: {}
+[28.079792] (-) TimerEvent: {}
+[28.179984] (-) TimerEvent: {}
+[28.280209] (-) TimerEvent: {}
+[28.382241] (-) TimerEvent: {}
+[28.482422] (-) TimerEvent: {}
+[28.582631] (-) TimerEvent: {}
+[28.682858] (-) TimerEvent: {}
+[28.783108] (-) TimerEvent: {}
+[28.883324] (-) TimerEvent: {}
+[28.983706] (-) TimerEvent: {}
+[29.084243] (-) TimerEvent: {}
+[29.184529] (-) TimerEvent: {}
+[29.285345] (-) TimerEvent: {}
+[29.385555] (-) TimerEvent: {}
+[29.485729] (-) TimerEvent: {}
+[29.585895] (-) TimerEvent: {}
+[29.686110] (-) TimerEvent: {}
+[29.786362] (-) TimerEvent: {}
+[29.886559] (-) TimerEvent: {}
+[29.986785] (-) TimerEvent: {}
+[30.087061] (-) TimerEvent: {}
+[30.187242] (-) TimerEvent: {}
+[30.287482] (-) TimerEvent: {}
+[30.387722] (-) TimerEvent: {}
+[30.487901] (-) TimerEvent: {}
+[30.588266] (-) TimerEvent: {}
+[30.688477] (-) TimerEvent: {}
+[30.788651] (-) TimerEvent: {}
+[30.888884] (-) TimerEvent: {}
+[30.989084] (-) TimerEvent: {}
+[31.089234] (-) TimerEvent: {}
+[31.189424] (-) TimerEvent: {}
+[31.289601] (-) TimerEvent: {}
+[31.389788] (-) TimerEvent: {}
+[31.489978] (-) TimerEvent: {}
+[31.590158] (-) TimerEvent: {}
+[31.690339] (-) TimerEvent: {}
+[31.790507] (-) TimerEvent: {}
+[31.890702] (-) TimerEvent: {}
+[31.991037] (-) TimerEvent: {}
+[32.091222] (-) TimerEvent: {}
+[32.191393] (-) TimerEvent: {}
+[32.291558] (-) TimerEvent: {}
+[32.391730] (-) TimerEvent: {}
+[32.491946] (-) TimerEvent: {}
+[32.592774] (-) TimerEvent: {}
+[32.692969] (-) TimerEvent: {}
+[32.793158] (-) TimerEvent: {}
+[32.893349] (-) TimerEvent: {}
+[32.993536] (-) TimerEvent: {}
+[33.093724] (-) TimerEvent: {}
+[33.193910] (-) TimerEvent: {}
+[33.294095] (-) TimerEvent: {}
+[33.394227] (-) TimerEvent: {}
+[33.494415] (-) TimerEvent: {}
+[33.594580] (-) TimerEvent: {}
+[33.694743] (-) TimerEvent: {}
+[33.794926] (-) TimerEvent: {}
+[33.895122] (-) TimerEvent: {}
+[33.995322] (-) TimerEvent: {}
+[34.095505] (-) TimerEvent: {}
+[34.195688] (-) TimerEvent: {}
+[34.295882] (-) TimerEvent: {}
+[34.396066] (-) TimerEvent: {}
+[34.496227] (-) TimerEvent: {}
+[34.596409] (-) TimerEvent: {}
+[34.696585] (-) TimerEvent: {}
+[34.796771] (-) TimerEvent: {}
+[34.897288] (-) TimerEvent: {}
+[34.997545] (-) TimerEvent: {}
+[35.098131] (-) TimerEvent: {}
+[35.198357] (-) TimerEvent: {}
+[35.298976] (-) TimerEvent: {}
+[35.399182] (-) TimerEvent: {}
+[35.499378] (-) TimerEvent: {}
+[35.599706] (-) TimerEvent: {}
+[35.699891] (-) TimerEvent: {}
+[35.800074] (-) TimerEvent: {}
+[35.900243] (-) TimerEvent: {}
+[36.000446] (-) TimerEvent: {}
+[36.100804] (-) TimerEvent: {}
+[36.201017] (-) TimerEvent: {}
+[36.301228] (-) TimerEvent: {}
+[36.401765] (-) TimerEvent: {}
+[36.501952] (-) TimerEvent: {}
+[36.602541] (-) TimerEvent: {}
+[36.702739] (-) TimerEvent: {}
+[36.805236] (-) TimerEvent: {}
+[36.905438] (-) TimerEvent: {}
+[37.005663] (-) TimerEvent: {}
+[37.105863] (-) TimerEvent: {}
+[37.206766] (-) TimerEvent: {}
+[37.306952] (-) TimerEvent: {}
+[37.407489] (-) TimerEvent: {}
+[37.507753] (-) TimerEvent: {}
+[37.608245] (-) TimerEvent: {}
+[37.708450] (-) TimerEvent: {}
+[37.808646] (-) TimerEvent: {}
+[37.908861] (-) TimerEvent: {}
+[38.009349] (-) TimerEvent: {}
+[38.109756] (-) TimerEvent: {}
+[38.209994] (-) TimerEvent: {}
+[38.310368] (-) TimerEvent: {}
+[38.411026] (-) TimerEvent: {}
+[38.511250] (-) TimerEvent: {}
+[38.611580] (-) TimerEvent: {}
+[38.713247] (-) TimerEvent: {}
+[38.813447] (-) TimerEvent: {}
+[38.913638] (-) TimerEvent: {}
+[39.013841] (-) TimerEvent: {}
+[39.114044] (-) TimerEvent: {}
+[39.214237] (-) TimerEvent: {}
+[39.314425] (-) TimerEvent: {}
+[39.414611] (-) TimerEvent: {}
+[39.514836] (-) TimerEvent: {}
+[39.615058] (-) TimerEvent: {}
+[39.715387] (-) TimerEvent: {}
+[39.815693] (-) TimerEvent: {}
+[39.915898] (-) TimerEvent: {}
+[40.016099] (-) TimerEvent: {}
+[40.116299] (-) TimerEvent: {}
+[40.216491] (-) TimerEvent: {}
+[40.316665] (-) TimerEvent: {}
+[40.416835] (-) TimerEvent: {}
+[40.517020] (-) TimerEvent: {}
+[40.617281] (-) TimerEvent: {}
+[40.717637] (-) TimerEvent: {}
+[40.817864] (-) TimerEvent: {}
+[40.918127] (-) TimerEvent: {}
+[41.019422] (-) TimerEvent: {}
+[41.120022] (-) TimerEvent: {}
+[41.220275] (-) TimerEvent: {}
+[41.320683] (-) TimerEvent: {}
+[41.421102] (-) TimerEvent: {}
+[41.521359] (-) TimerEvent: {}
+[41.621721] (-) TimerEvent: {}
+[41.721910] (-) TimerEvent: {}
+[41.822163] (-) TimerEvent: {}
+[41.922652] (-) TimerEvent: {}
+[42.022980] (-) TimerEvent: {}
+[42.123750] (-) TimerEvent: {}
+[42.223967] (-) TimerEvent: {}
+[42.324183] (-) TimerEvent: {}
+[42.424364] (-) TimerEvent: {}
+[42.524543] (-) TimerEvent: {}
+[42.624778] (-) TimerEvent: {}
+[42.725043] (-) TimerEvent: {}
+[42.825223] (-) TimerEvent: {}
+[42.925401] (-) TimerEvent: {}
+[43.025574] (-) TimerEvent: {}
+[43.125744] (-) TimerEvent: {}
+[43.225934] (-) TimerEvent: {}
+[43.326119] (-) TimerEvent: {}
+[43.426306] (-) TimerEvent: {}
+[43.526521] (-) TimerEvent: {}
+[43.626723] (-) TimerEvent: {}
+[43.726918] (-) TimerEvent: {}
+[43.827105] (-) TimerEvent: {}
+[43.927390] (-) TimerEvent: {}
+[44.027566] (-) TimerEvent: {}
+[44.127733] (-) TimerEvent: {}
+[44.227922] (-) TimerEvent: {}
+[44.328098] (-) TimerEvent: {}
+[44.428229] (-) TimerEvent: {}
+[44.528416] (-) TimerEvent: {}
+[44.628591] (-) TimerEvent: {}
+[44.728778] (-) TimerEvent: {}
+[44.828972] (-) TimerEvent: {}
+[44.929152] (-) TimerEvent: {}
+[45.029346] (-) TimerEvent: {}
+[45.129575] (-) TimerEvent: {}
+[45.230086] (-) TimerEvent: {}
+[45.330590] (-) TimerEvent: {}
+[45.430942] (-) TimerEvent: {}
+[45.531395] (-) TimerEvent: {}
+[45.631790] (-) TimerEvent: {}
+[45.731969] (-) TimerEvent: {}
+[45.832168] (-) TimerEvent: {}
+[45.933212] (-) TimerEvent: {}
+[46.033369] (-) TimerEvent: {}
+[46.133579] (-) TimerEvent: {}
+[46.233986] (-) TimerEvent: {}
+[46.334217] (-) TimerEvent: {}
+[46.434404] (-) TimerEvent: {}
+[46.534703] (-) TimerEvent: {}
+[46.635358] (-) TimerEvent: {}
+[46.735574] (-) TimerEvent: {}
+[46.835845] (-) TimerEvent: {}
+[46.937328] (-) TimerEvent: {}
+[47.037552] (-) TimerEvent: {}
+[47.137792] (-) TimerEvent: {}
+[47.238004] (-) TimerEvent: {}
+[47.338403] (-) TimerEvent: {}
+[47.438754] (-) TimerEvent: {}
+[47.539024] (-) TimerEvent: {}
+[47.639230] (-) TimerEvent: {}
+[47.739422] (-) TimerEvent: {}
+[47.839610] (-) TimerEvent: {}
+[47.940866] (-) TimerEvent: {}
+[48.041435] (-) TimerEvent: {}
+[48.142242] (-) TimerEvent: {}
+[48.242498] (-) TimerEvent: {}
+[48.343098] (-) TimerEvent: {}
+[48.444237] (-) TimerEvent: {}
+[48.544430] (-) TimerEvent: {}
+[48.644852] (-) TimerEvent: {}
+[48.745495] (-) TimerEvent: {}
+[48.846359] (-) TimerEvent: {}
+[48.947410] (-) TimerEvent: {}
+[49.047591] (-) TimerEvent: {}
+[49.147901] (-) TimerEvent: {}
+[49.248099] (-) TimerEvent: {}
+[49.348363] (-) TimerEvent: {}
+[49.448883] (-) TimerEvent: {}
+[49.549062] (-) TimerEvent: {}
+[49.649436] (-) TimerEvent: {}
+[49.749777] (-) TimerEvent: {}
+[49.850168] (-) TimerEvent: {}
+[49.950600] (-) TimerEvent: {}
+[50.050898] (-) TimerEvent: {}
+[50.151152] (-) TimerEvent: {}
+[50.251862] (-) TimerEvent: {}
+[50.352044] (-) TimerEvent: {}
+[50.452449] (-) TimerEvent: {}
+[50.552708] (-) TimerEvent: {}
+[50.652916] (-) TimerEvent: {}
+[50.753251] (-) TimerEvent: {}
+[50.854969] (-) TimerEvent: {}
+[50.955194] (-) TimerEvent: {}
+[51.055415] (-) TimerEvent: {}
+[51.155608] (-) TimerEvent: {}
+[51.255796] (-) TimerEvent: {}
+[51.356069] (-) TimerEvent: {}
+[51.456995] (-) TimerEvent: {}
+[51.557208] (-) TimerEvent: {}
+[51.657569] (-) TimerEvent: {}
+[51.758396] (-) TimerEvent: {}
+[51.858727] (-) TimerEvent: {}
+[51.959384] (-) TimerEvent: {}
+[52.060280] (-) TimerEvent: {}
+[52.160694] (-) TimerEvent: {}
+[52.260982] (-) TimerEvent: {}
+[52.363247] (-) TimerEvent: {}
+[52.463447] (-) TimerEvent: {}
+[52.563659] (-) TimerEvent: {}
+[52.663851] (-) TimerEvent: {}
+[52.764037] (-) TimerEvent: {}
+[52.864410] (-) TimerEvent: {}
+[52.965053] (-) TimerEvent: {}
+[53.065585] (-) TimerEvent: {}
+[53.166048] (-) TimerEvent: {}
+[53.266675] (-) TimerEvent: {}
+[53.367069] (-) TimerEvent: {}
+[53.467246] (-) TimerEvent: {}
+[53.567849] (-) TimerEvent: {}
+[53.668756] (-) TimerEvent: {}
+[53.769003] (-) TimerEvent: {}
+[53.869346] (-) TimerEvent: {}
+[53.969808] (-) TimerEvent: {}
+[54.070410] (-) TimerEvent: {}
+[54.170781] (-) TimerEvent: {}
+[54.271012] (-) TimerEvent: {}
+[54.371567] (-) TimerEvent: {}
+[54.472503] (-) TimerEvent: {}
+[54.573273] (-) TimerEvent: {}
+[54.673619] (-) TimerEvent: {}
+[54.773806] (-) TimerEvent: {}
+[54.873997] (-) TimerEvent: {}
+[54.974206] (-) TimerEvent: {}
+[55.074410] (-) TimerEvent: {}
+[55.174678] (-) TimerEvent: {}
+[55.274861] (-) TimerEvent: {}
+[55.375050] (-) TimerEvent: {}
+[55.475236] (-) TimerEvent: {}
+[55.575459] (-) TimerEvent: {}
+[55.675687] (-) TimerEvent: {}
+[55.775869] (-) TimerEvent: {}
+[55.876073] (-) TimerEvent: {}
+[55.976422] (-) TimerEvent: {}
+[56.076614] (-) TimerEvent: {}
+[56.176807] (-) TimerEvent: {}
+[56.277036] (-) TimerEvent: {}
+[56.377412] (-) TimerEvent: {}
+[56.477601] (-) TimerEvent: {}
+[56.577809] (-) TimerEvent: {}
+[56.677994] (-) TimerEvent: {}
+[56.778457] (-) TimerEvent: {}
+[56.879920] (-) TimerEvent: {}
+[56.980144] (-) TimerEvent: {}
+[57.081246] (-) TimerEvent: {}
+[57.181446] (-) TimerEvent: {}
+[57.281910] (-) TimerEvent: {}
+[57.382468] (-) TimerEvent: {}
+[57.482663] (-) TimerEvent: {}
+[57.583171] (-) TimerEvent: {}
+[57.684242] (-) TimerEvent: {}
+[57.784451] (-) TimerEvent: {}
+[57.885026] (-) TimerEvent: {}
+[57.985370] (-) TimerEvent: {}
+[58.085576] (-) TimerEvent: {}
+[58.186283] (-) TimerEvent: {}
+[58.286650] (-) TimerEvent: {}
+[58.386928] (-) TimerEvent: {}
+[58.488643] (-) TimerEvent: {}
+[58.589006] (-) TimerEvent: {}
+[58.689243] (-) TimerEvent: {}
+[58.789484] (-) TimerEvent: {}
+[58.890413] (-) TimerEvent: {}
+[58.990664] (-) TimerEvent: {}
+[59.001748] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/action_request__type_support.cpp.o\n'}
+[59.090769] (-) TimerEvent: {}
+[59.191072] (-) TimerEvent: {}
+[59.291609] (-) TimerEvent: {}
+[59.391796] (-) TimerEvent: {}
+[59.492017] (-) TimerEvent: {}
+[59.558887] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/actuator_armed__type_support.cpp.o\n'}
+[59.592122] (-) TimerEvent: {}
+[59.692316] (-) TimerEvent: {}
+[59.793241] (-) TimerEvent: {}
+[59.893435] (-) TimerEvent: {}
+[59.993641] (-) TimerEvent: {}
+[60.093824] (-) TimerEvent: {}
+[60.128394] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/actuator_controls_status__type_support.cpp.o\n'}
+[60.193925] (-) TimerEvent: {}
+[60.294106] (-) TimerEvent: {}
+[60.394311] (-) TimerEvent: {}
+[60.494509] (-) TimerEvent: {}
+[60.594703] (-) TimerEvent: {}
+[60.673223] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/actuator_motors__type_support.cpp.o\n'}
+[60.694809] (-) TimerEvent: {}
+[60.795010] (-) TimerEvent: {}
+[60.895245] (-) TimerEvent: {}
+[60.996132] (-) TimerEvent: {}
+[61.096369] (-) TimerEvent: {}
+[61.196707] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/actuator_outputs__type_support.cpp.o\n'}
+[61.196943] (-) TimerEvent: {}
+[61.298201] (-) TimerEvent: {}
+[61.398676] (-) TimerEvent: {}
+[61.499373] (-) TimerEvent: {}
+[61.601254] (-) TimerEvent: {}
+[61.701756] (-) TimerEvent: {}
+[61.742754] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/actuator_servos__type_support.cpp.o\n'}
+[61.801881] (-) TimerEvent: {}
+[61.902141] (-) TimerEvent: {}
+[62.002402] (-) TimerEvent: {}
+[62.102619] (-) TimerEvent: {}
+[62.202855] (-) TimerEvent: {}
+[62.303041] (-) TimerEvent: {}
+[62.306747] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/actuator_servos_trim__type_support.cpp.o\n'}
+[62.403207] (-) TimerEvent: {}
+[62.503904] (-) TimerEvent: {}
+[62.604205] (-) TimerEvent: {}
+[62.704410] (-) TimerEvent: {}
+[62.804723] (-) TimerEvent: {}
+[62.846075] (px4_msgs) StdoutLine: {'line': b'[  0%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/actuator_test__type_support.cpp.o\n'}
+[62.905319] (-) TimerEvent: {}
+[63.005569] (-) TimerEvent: {}
+[63.105860] (-) TimerEvent: {}
+[63.206242] (-) TimerEvent: {}
+[63.306726] (-) TimerEvent: {}
+[63.398505] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/adc_report__type_support.cpp.o\n'}
+[63.406833] (-) TimerEvent: {}
+[63.507016] (-) TimerEvent: {}
+[63.607277] (-) TimerEvent: {}
+[63.707488] (-) TimerEvent: {}
+[63.809260] (-) TimerEvent: {}
+[63.909463] (-) TimerEvent: {}
+[63.971690] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/airspeed__type_support.cpp.o\n'}
+[64.009576] (-) TimerEvent: {}
+[64.109787] (-) TimerEvent: {}
+[64.210026] (-) TimerEvent: {}
+[64.310838] (-) TimerEvent: {}
+[64.411115] (-) TimerEvent: {}
+[64.511413] (-) TimerEvent: {}
+[64.523414] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/airspeed_validated__type_support.cpp.o\n'}
+[64.611621] (-) TimerEvent: {}
+[64.711896] (-) TimerEvent: {}
+[64.812084] (-) TimerEvent: {}
+[64.912246] (-) TimerEvent: {}
+[65.012455] (-) TimerEvent: {}
+[65.062213] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/airspeed_wind__type_support.cpp.o\n'}
+[65.112559] (-) TimerEvent: {}
+[65.212788] (-) TimerEvent: {}
+[65.313231] (-) TimerEvent: {}
+[65.413739] (-) TimerEvent: {}
+[65.514978] (-) TimerEvent: {}
+[65.615236] (-) TimerEvent: {}
+[65.634063] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/arming_check_reply__type_support.cpp.o\n'}
+[65.715365] (-) TimerEvent: {}
+[65.815785] (-) TimerEvent: {}
+[65.916361] (-) TimerEvent: {}
+[66.017414] (-) TimerEvent: {}
+[66.117659] (-) TimerEvent: {}
+[66.212798] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/arming_check_request__type_support.cpp.o\n'}
+[66.219274] (-) TimerEvent: {}
+[66.319478] (-) TimerEvent: {}
+[66.419742] (-) TimerEvent: {}
+[66.519975] (-) TimerEvent: {}
+[66.620211] (-) TimerEvent: {}
+[66.720447] (-) TimerEvent: {}
+[66.755417] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/autotune_attitude_control_status__type_support.cpp.o\n'}
+[66.820541] (-) TimerEvent: {}
+[66.920737] (-) TimerEvent: {}
+[67.020935] (-) TimerEvent: {}
+[67.121150] (-) TimerEvent: {}
+[67.221375] (-) TimerEvent: {}
+[67.321662] (-) TimerEvent: {}
+[67.341831] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/battery_info__type_support.cpp.o\n'}
+[67.422299] (-) TimerEvent: {}
+[67.522514] (-) TimerEvent: {}
+[67.622703] (-) TimerEvent: {}
+[67.722895] (-) TimerEvent: {}
+[67.823089] (-) TimerEvent: {}
+[67.900266] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/battery_status__type_support.cpp.o\n'}
+[67.923206] (-) TimerEvent: {}
+[68.023394] (-) TimerEvent: {}
+[68.123627] (-) TimerEvent: {}
+[68.223812] (-) TimerEvent: {}
+[68.323992] (-) TimerEvent: {}
+[68.424194] (-) TimerEvent: {}
+[68.509875] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/button_event__type_support.cpp.o\n'}
+[68.524286] (-) TimerEvent: {}
+[68.625245] (-) TimerEvent: {}
+[68.726245] (-) TimerEvent: {}
+[68.826439] (-) TimerEvent: {}
+[68.926635] (-) TimerEvent: {}
+[69.027999] (-) TimerEvent: {}
+[69.071813] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/camera_capture__type_support.cpp.o\n'}
+[69.128121] (-) TimerEvent: {}
+[69.228945] (-) TimerEvent: {}
+[69.331265] (-) TimerEvent: {}
+[69.431595] (-) TimerEvent: {}
+[69.531886] (-) TimerEvent: {}
+[69.632285] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/camera_status__type_support.cpp.o\n'}
+[69.632500] (-) TimerEvent: {}
+[69.732673] (-) TimerEvent: {}
+[69.833259] (-) TimerEvent: {}
+[69.933812] (-) TimerEvent: {}
+[70.034262] (-) TimerEvent: {}
+[70.134464] (-) TimerEvent: {}
+[70.178607] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/camera_trigger__type_support.cpp.o\n'}
+[70.234644] (-) TimerEvent: {}
+[70.334979] (-) TimerEvent: {}
+[70.435467] (-) TimerEvent: {}
+[70.536039] (-) TimerEvent: {}
+[70.636623] (-) TimerEvent: {}
+[70.721632] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/can_interface_status__type_support.cpp.o\n'}
+[70.737127] (-) TimerEvent: {}
+[70.838271] (-) TimerEvent: {}
+[70.938462] (-) TimerEvent: {}
+[71.039194] (-) TimerEvent: {}
+[71.139420] (-) TimerEvent: {}
+[71.239633] (-) TimerEvent: {}
+[71.282223] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/cellular_status__type_support.cpp.o\n'}
+[71.339733] (-) TimerEvent: {}
+[71.439984] (-) TimerEvent: {}
+[71.540365] (-) TimerEvent: {}
+[71.641524] (-) TimerEvent: {}
+[71.741774] (-) TimerEvent: {}
+[71.806605] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/collision_constraints__type_support.cpp.o\n'}
+[71.841881] (-) TimerEvent: {}
+[71.942188] (-) TimerEvent: {}
+[72.042419] (-) TimerEvent: {}
+[72.142608] (-) TimerEvent: {}
+[72.242954] (-) TimerEvent: {}
+[72.342607] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/config_overrides__type_support.cpp.o\n'}
+[72.343106] (-) TimerEvent: {}
+[72.443239] (-) TimerEvent: {}
+[72.543433] (-) TimerEvent: {}
+[72.643613] (-) TimerEvent: {}
+[72.744374] (-) TimerEvent: {}
+[72.844602] (-) TimerEvent: {}
+[72.893320] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/control_allocator_status__type_support.cpp.o\n'}
+[72.945080] (-) TimerEvent: {}
+[73.045246] (-) TimerEvent: {}
+[73.145561] (-) TimerEvent: {}
+[73.245986] (-) TimerEvent: {}
+[73.346571] (-) TimerEvent: {}
+[73.448146] (-) TimerEvent: {}
+[73.451159] (px4_msgs) StdoutLine: {'line': b'[  1%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/cpuload__type_support.cpp.o\n'}
+[73.549255] (-) TimerEvent: {}
+[73.649464] (-) TimerEvent: {}
+[73.749687] (-) TimerEvent: {}
+[73.850332] (-) TimerEvent: {}
+[73.950554] (-) TimerEvent: {}
+[73.999927] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/dataman_request__type_support.cpp.o\n'}
+[74.050681] (-) TimerEvent: {}
+[74.151468] (-) TimerEvent: {}
+[74.252255] (-) TimerEvent: {}
+[74.352466] (-) TimerEvent: {}
+[74.452702] (-) TimerEvent: {}
+[74.553086] (-) TimerEvent: {}
+[74.575563] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/dataman_response__type_support.cpp.o\n'}
+[74.653188] (-) TimerEvent: {}
+[74.754265] (-) TimerEvent: {}
+[74.854488] (-) TimerEvent: {}
+[74.954721] (-) TimerEvent: {}
+[75.054993] (-) TimerEvent: {}
+[75.155284] (-) TimerEvent: {}
+[75.195286] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/debug_array__type_support.cpp.o\n'}
+[75.256242] (-) TimerEvent: {}
+[75.356431] (-) TimerEvent: {}
+[75.456627] (-) TimerEvent: {}
+[75.559276] (-) TimerEvent: {}
+[75.659515] (-) TimerEvent: {}
+[75.735547] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/debug_key_value__type_support.cpp.o\n'}
+[75.759625] (-) TimerEvent: {}
+[75.859841] (-) TimerEvent: {}
+[75.960055] (-) TimerEvent: {}
+[76.060243] (-) TimerEvent: {}
+[76.160432] (-) TimerEvent: {}
+[76.260625] (-) TimerEvent: {}
+[76.264259] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/debug_value__type_support.cpp.o\n'}
+[76.360732] (-) TimerEvent: {}
+[76.460940] (-) TimerEvent: {}
+[76.561135] (-) TimerEvent: {}
+[76.661336] (-) TimerEvent: {}
+[76.762052] (-) TimerEvent: {}
+[76.793754] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/debug_vect__type_support.cpp.o\n'}
+[76.862163] (-) TimerEvent: {}
+[76.962663] (-) TimerEvent: {}
+[77.063309] (-) TimerEvent: {}
+[77.163681] (-) TimerEvent: {}
+[77.264811] (-) TimerEvent: {}
+[77.358750] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/device_information__type_support.cpp.o\n'}
+[77.366614] (-) TimerEvent: {}
+[77.466855] (-) TimerEvent: {}
+[77.567108] (-) TimerEvent: {}
+[77.667394] (-) TimerEvent: {}
+[77.767656] (-) TimerEvent: {}
+[77.868289] (-) TimerEvent: {}
+[77.892003] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/differential_pressure__type_support.cpp.o\n'}
+[77.968399] (-) TimerEvent: {}
+[78.068636] (-) TimerEvent: {}
+[78.168883] (-) TimerEvent: {}
+[78.269578] (-) TimerEvent: {}
+[78.369851] (-) TimerEvent: {}
+[78.426271] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/distance_sensor__type_support.cpp.o\n'}
+[78.470159] (-) TimerEvent: {}
+[78.570454] (-) TimerEvent: {}
+[78.670733] (-) TimerEvent: {}
+[78.771909] (-) TimerEvent: {}
+[78.872155] (-) TimerEvent: {}
+[78.971428] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/distance_sensor_mode_change_request__type_support.cpp.o\n'}
+[78.972258] (-) TimerEvent: {}
+[79.072912] (-) TimerEvent: {}
+[79.173243] (-) TimerEvent: {}
+[79.273444] (-) TimerEvent: {}
+[79.373696] (-) TimerEvent: {}
+[79.474015] (-) TimerEvent: {}
+[79.537074] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/dronecan_node_status__type_support.cpp.o\n'}
+[79.574161] (-) TimerEvent: {}
+[79.674407] (-) TimerEvent: {}
+[79.774648] (-) TimerEvent: {}
+[79.874996] (-) TimerEvent: {}
+[79.975793] (-) TimerEvent: {}
+[80.076212] (-) TimerEvent: {}
+[80.085066] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/ekf2_timestamps__type_support.cpp.o\n'}
+[80.176295] (-) TimerEvent: {}
+[80.276494] (-) TimerEvent: {}
+[80.376711] (-) TimerEvent: {}
+[80.476927] (-) TimerEvent: {}
+[80.577295] (-) TimerEvent: {}
+[80.669858] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/esc_report__type_support.cpp.o\n'}
+[80.677476] (-) TimerEvent: {}
+[80.777789] (-) TimerEvent: {}
+[80.878419] (-) TimerEvent: {}
+[80.978694] (-) TimerEvent: {}
+[81.079030] (-) TimerEvent: {}
+[81.179374] (-) TimerEvent: {}
+[81.269567] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/esc_status__type_support.cpp.o\n'}
+[81.280642] (-) TimerEvent: {}
+[81.380849] (-) TimerEvent: {}
+[81.481185] (-) TimerEvent: {}
+[81.581523] (-) TimerEvent: {}
+[81.681909] (-) TimerEvent: {}
+[81.785231] (-) TimerEvent: {}
+[81.856119] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_aid_source1d__type_support.cpp.o\n'}
+[81.885330] (-) TimerEvent: {}
+[81.985559] (-) TimerEvent: {}
+[82.085793] (-) TimerEvent: {}
+[82.185979] (-) TimerEvent: {}
+[82.286207] (-) TimerEvent: {}
+[82.386443] (-) TimerEvent: {}
+[82.417647] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_aid_source2d__type_support.cpp.o\n'}
+[82.486637] (-) TimerEvent: {}
+[82.587023] (-) TimerEvent: {}
+[82.687673] (-) TimerEvent: {}
+[82.788159] (-) TimerEvent: {}
+[82.888738] (-) TimerEvent: {}
+[82.983097] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_aid_source3d__type_support.cpp.o\n'}
+[82.991138] (-) TimerEvent: {}
+[83.091468] (-) TimerEvent: {}
+[83.191736] (-) TimerEvent: {}
+[83.291989] (-) TimerEvent: {}
+[83.392205] (-) TimerEvent: {}
+[83.492413] (-) TimerEvent: {}
+[83.559864] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_bias__type_support.cpp.o\n'}
+[83.592536] (-) TimerEvent: {}
+[83.692758] (-) TimerEvent: {}
+[83.792962] (-) TimerEvent: {}
+[83.893219] (-) TimerEvent: {}
+[83.996252] (-) TimerEvent: {}
+[84.096454] (-) TimerEvent: {}
+[84.152003] (px4_msgs) StdoutLine: {'line': b'[  2%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_bias3d__type_support.cpp.o\n'}
+[84.197254] (-) TimerEvent: {}
+[84.297460] (-) TimerEvent: {}
+[84.397815] (-) TimerEvent: {}
+[84.498195] (-) TimerEvent: {}
+[84.598604] (-) TimerEvent: {}
+[84.699470] (-) TimerEvent: {}
+[84.719884] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_event_flags__type_support.cpp.o\n'}
+[84.799810] (-) TimerEvent: {}
+[84.900050] (-) TimerEvent: {}
+[85.004026] (-) TimerEvent: {}
+[85.104671] (-) TimerEvent: {}
+[85.205256] (-) TimerEvent: {}
+[85.305791] (-) TimerEvent: {}
+[85.338331] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_gps_status__type_support.cpp.o\n'}
+[85.407036] (-) TimerEvent: {}
+[85.507259] (-) TimerEvent: {}
+[85.607478] (-) TimerEvent: {}
+[85.707677] (-) TimerEvent: {}
+[85.808287] (-) TimerEvent: {}
+[85.908494] (-) TimerEvent: {}
+[85.913692] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_innovations__type_support.cpp.o\n'}
+[86.008598] (-) TimerEvent: {}
+[86.108806] (-) TimerEvent: {}
+[86.209012] (-) TimerEvent: {}
+[86.309422] (-) TimerEvent: {}
+[86.409670] (-) TimerEvent: {}
+[86.486761] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_selector_status__type_support.cpp.o\n'}
+[86.510484] (-) TimerEvent: {}
+[86.610738] (-) TimerEvent: {}
+[86.711847] (-) TimerEvent: {}
+[86.812101] (-) TimerEvent: {}
+[86.912551] (-) TimerEvent: {}
+[87.013432] (-) TimerEvent: {}
+[87.069423] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_sensor_bias__type_support.cpp.o\n'}
+[87.115282] (-) TimerEvent: {}
+[87.215540] (-) TimerEvent: {}
+[87.315743] (-) TimerEvent: {}
+[87.415955] (-) TimerEvent: {}
+[87.516156] (-) TimerEvent: {}
+[87.616384] (-) TimerEvent: {}
+[87.649687] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_states__type_support.cpp.o\n'}
+[87.716716] (-) TimerEvent: {}
+[87.816948] (-) TimerEvent: {}
+[87.917615] (-) TimerEvent: {}
+[88.017896] (-) TimerEvent: {}
+[88.118273] (-) TimerEvent: {}
+[88.204452] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_status__type_support.cpp.o\n'}
+[88.218489] (-) TimerEvent: {}
+[88.319272] (-) TimerEvent: {}
+[88.419512] (-) TimerEvent: {}
+[88.519828] (-) TimerEvent: {}
+[88.620771] (-) TimerEvent: {}
+[88.720997] (-) TimerEvent: {}
+[88.784619] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/estimator_status_flags__type_support.cpp.o\n'}
+[88.821097] (-) TimerEvent: {}
+[88.921298] (-) TimerEvent: {}
+[89.021517] (-) TimerEvent: {}
+[89.122019] (-) TimerEvent: {}
+[89.222232] (-) TimerEvent: {}
+[89.322548] (-) TimerEvent: {}
+[89.396622] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/event__type_support.cpp.o\n'}
+[89.422662] (-) TimerEvent: {}
+[89.523362] (-) TimerEvent: {}
+[89.623580] (-) TimerEvent: {}
+[89.724811] (-) TimerEvent: {}
+[89.825062] (-) TimerEvent: {}
+[89.925237] (-) TimerEvent: {}
+[89.964989] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/failsafe_flags__type_support.cpp.o\n'}
+[90.025344] (-) TimerEvent: {}
+[90.125565] (-) TimerEvent: {}
+[90.225819] (-) TimerEvent: {}
+[90.326265] (-) TimerEvent: {}
+[90.427182] (-) TimerEvent: {}
+[90.527410] (-) TimerEvent: {}
+[90.562428] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/failure_detector_status__type_support.cpp.o\n'}
+[90.629436] (-) TimerEvent: {}
+[90.729655] (-) TimerEvent: {}
+[90.830259] (-) TimerEvent: {}
+[90.931234] (-) TimerEvent: {}
+[91.031435] (-) TimerEvent: {}
+[91.123509] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/figure_eight_status__type_support.cpp.o\n'}
+[91.131959] (-) TimerEvent: {}
+[91.232231] (-) TimerEvent: {}
+[91.332440] (-) TimerEvent: {}
+[91.432755] (-) TimerEvent: {}
+[91.532992] (-) TimerEvent: {}
+[91.633502] (-) TimerEvent: {}
+[91.705767] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/fixed_wing_lateral_guidance_status__type_support.cpp.o\n'}
+[91.733611] (-) TimerEvent: {}
+[91.836259] (-) TimerEvent: {}
+[91.936467] (-) TimerEvent: {}
+[92.036709] (-) TimerEvent: {}
+[92.136955] (-) TimerEvent: {}
+[92.237162] (-) TimerEvent: {}
+[92.247061] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/fixed_wing_lateral_setpoint__type_support.cpp.o\n'}
+[92.337258] (-) TimerEvent: {}
+[92.437474] (-) TimerEvent: {}
+[92.537693] (-) TimerEvent: {}
+[92.637938] (-) TimerEvent: {}
+[92.738424] (-) TimerEvent: {}
+[92.776933] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/fixed_wing_lateral_status__type_support.cpp.o\n'}
+[92.838578] (-) TimerEvent: {}
+[92.939269] (-) TimerEvent: {}
+[93.039495] (-) TimerEvent: {}
+[93.139709] (-) TimerEvent: {}
+[93.239931] (-) TimerEvent: {}
+[93.296658] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/fixed_wing_longitudinal_setpoint__type_support.cpp.o\n'}
+[93.340061] (-) TimerEvent: {}
+[93.441253] (-) TimerEvent: {}
+[93.541453] (-) TimerEvent: {}
+[93.642319] (-) TimerEvent: {}
+[93.742522] (-) TimerEvent: {}
+[93.823914] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/fixed_wing_runway_control__type_support.cpp.o\n'}
+[93.842627] (-) TimerEvent: {}
+[93.942938] (-) TimerEvent: {}
+[94.043266] (-) TimerEvent: {}
+[94.143984] (-) TimerEvent: {}
+[94.245283] (-) TimerEvent: {}
+[94.345485] (-) TimerEvent: {}
+[94.355597] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/flight_phase_estimation__type_support.cpp.o\n'}
+[94.445593] (-) TimerEvent: {}
+[94.545814] (-) TimerEvent: {}
+[94.646022] (-) TimerEvent: {}
+[94.746226] (-) TimerEvent: {}
+[94.847256] (-) TimerEvent: {}
+[94.914129] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/follow_target__type_support.cpp.o\n'}
+[94.947359] (-) TimerEvent: {}
+[95.047546] (-) TimerEvent: {}
+[95.147746] (-) TimerEvent: {}
+[95.247942] (-) TimerEvent: {}
+[95.348400] (-) TimerEvent: {}
+[95.448759] (-) TimerEvent: {}
+[95.460807] (px4_msgs) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/follow_target_estimator__type_support.cpp.o\n'}
+[95.548890] (-) TimerEvent: {}
+[95.649245] (-) TimerEvent: {}
+[95.749630] (-) TimerEvent: {}
+[95.849897] (-) TimerEvent: {}
+[95.950250] (-) TimerEvent: {}
+[96.007730] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/follow_target_status__type_support.cpp.o\n'}
+[96.050379] (-) TimerEvent: {}
+[96.150653] (-) TimerEvent: {}
+[96.250933] (-) TimerEvent: {}
+[96.351489] (-) TimerEvent: {}
+[96.451732] (-) TimerEvent: {}
+[96.513382] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/fuel_tank_status__type_support.cpp.o\n'}
+[96.551860] (-) TimerEvent: {}
+[96.652147] (-) TimerEvent: {}
+[96.752666] (-) TimerEvent: {}
+[96.852911] (-) TimerEvent: {}
+[96.953122] (-) TimerEvent: {}
+[97.038674] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gain_compression__type_support.cpp.o\n'}
+[97.053253] (-) TimerEvent: {}
+[97.153486] (-) TimerEvent: {}
+[97.253771] (-) TimerEvent: {}
+[97.354597] (-) TimerEvent: {}
+[97.454826] (-) TimerEvent: {}
+[97.555310] (-) TimerEvent: {}
+[97.573361] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/generator_status__type_support.cpp.o\n'}
+[97.655445] (-) TimerEvent: {}
+[97.755683] (-) TimerEvent: {}
+[97.855879] (-) TimerEvent: {}
+[97.956119] (-) TimerEvent: {}
+[98.056414] (-) TimerEvent: {}
+[98.101582] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/geofence_result__type_support.cpp.o\n'}
+[98.156503] (-) TimerEvent: {}
+[98.256706] (-) TimerEvent: {}
+[98.357000] (-) TimerEvent: {}
+[98.457243] (-) TimerEvent: {}
+[98.557430] (-) TimerEvent: {}
+[98.609655] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/geofence_status__type_support.cpp.o\n'}
+[98.657533] (-) TimerEvent: {}
+[98.757721] (-) TimerEvent: {}
+[98.857967] (-) TimerEvent: {}
+[98.961263] (-) TimerEvent: {}
+[99.061518] (-) TimerEvent: {}
+[99.154387] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_controls__type_support.cpp.o\n'}
+[99.161662] (-) TimerEvent: {}
+[99.261914] (-) TimerEvent: {}
+[99.362134] (-) TimerEvent: {}
+[99.462433] (-) TimerEvent: {}
+[99.562719] (-) TimerEvent: {}
+[99.662938] (-) TimerEvent: {}
+[99.722557] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_device_attitude_status__type_support.cpp.o\n'}
+[99.763118] (-) TimerEvent: {}
+[99.863622] (-) TimerEvent: {}
+[99.963854] (-) TimerEvent: {}
+[100.064291] (-) TimerEvent: {}
+[100.164559] (-) TimerEvent: {}
+[100.259889] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_device_information__type_support.cpp.o\n'}
+[100.264813] (-) TimerEvent: {}
+[100.365029] (-) TimerEvent: {}
+[100.465256] (-) TimerEvent: {}
+[100.565491] (-) TimerEvent: {}
+[100.665727] (-) TimerEvent: {}
+[100.765948] (-) TimerEvent: {}
+[100.790482] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_device_set_attitude__type_support.cpp.o\n'}
+[100.866096] (-) TimerEvent: {}
+[100.966439] (-) TimerEvent: {}
+[101.066671] (-) TimerEvent: {}
+[101.166935] (-) TimerEvent: {}
+[101.268278] (-) TimerEvent: {}
+[101.306618] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_manager_information__type_support.cpp.o\n'}
+[101.368485] (-) TimerEvent: {}
+[101.469076] (-) TimerEvent: {}
+[101.569342] (-) TimerEvent: {}
+[101.669557] (-) TimerEvent: {}
+[101.769760] (-) TimerEvent: {}
+[101.860555] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_manager_set_attitude__type_support.cpp.o\n'}
+[101.869882] (-) TimerEvent: {}
+[101.970127] (-) TimerEvent: {}
+[102.070570] (-) TimerEvent: {}
+[102.170812] (-) TimerEvent: {}
+[102.271052] (-) TimerEvent: {}
+[102.371246] (-) TimerEvent: {}
+[102.378810] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_manager_set_manual_control__type_support.cpp.o\n'}
+[102.471357] (-) TimerEvent: {}
+[102.571573] (-) TimerEvent: {}
+[102.671960] (-) TimerEvent: {}
+[102.772152] (-) TimerEvent: {}
+[102.872525] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gimbal_manager_status__type_support.cpp.o\n'}
+[102.872781] (-) TimerEvent: {}
+[102.972922] (-) TimerEvent: {}
+[103.073111] (-) TimerEvent: {}
+[103.173328] (-) TimerEvent: {}
+[103.273541] (-) TimerEvent: {}
+[103.363455] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/goto_setpoint__type_support.cpp.o\n'}
+[103.373639] (-) TimerEvent: {}
+[103.473843] (-) TimerEvent: {}
+[103.574053] (-) TimerEvent: {}
+[103.674275] (-) TimerEvent: {}
+[103.774539] (-) TimerEvent: {}
+[103.874726] (-) TimerEvent: {}
+[103.890072] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gpio_config__type_support.cpp.o\n'}
+[103.974832] (-) TimerEvent: {}
+[104.075030] (-) TimerEvent: {}
+[104.175242] (-) TimerEvent: {}
+[104.275423] (-) TimerEvent: {}
+[104.375607] (-) TimerEvent: {}
+[104.384256] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gpio_in__type_support.cpp.o\n'}
+[104.475714] (-) TimerEvent: {}
+[104.575965] (-) TimerEvent: {}
+[104.676237] (-) TimerEvent: {}
+[104.776480] (-) TimerEvent: {}
+[104.876949] (-) TimerEvent: {}
+[104.890022] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gpio_out__type_support.cpp.o\n'}
+[104.977096] (-) TimerEvent: {}
+[105.077891] (-) TimerEvent: {}
+[105.178139] (-) TimerEvent: {}
+[105.279249] (-) TimerEvent: {}
+[105.379506] (-) TimerEvent: {}
+[105.391946] (px4_msgs) StdoutLine: {'line': b'[  4%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gpio_request__type_support.cpp.o\n'}
+[105.479617] (-) TimerEvent: {}
+[105.579825] (-) TimerEvent: {}
+[105.680481] (-) TimerEvent: {}
+[105.780684] (-) TimerEvent: {}
+[105.880991] (-) TimerEvent: {}
+[105.911889] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gps_dump__type_support.cpp.o\n'}
+[105.981148] (-) TimerEvent: {}
+[106.081391] (-) TimerEvent: {}
+[106.181688] (-) TimerEvent: {}
+[106.282032] (-) TimerEvent: {}
+[106.382404] (-) TimerEvent: {}
+[106.419383] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gps_inject_data__type_support.cpp.o\n'}
+[106.482520] (-) TimerEvent: {}
+[106.582733] (-) TimerEvent: {}
+[106.682956] (-) TimerEvent: {}
+[106.783226] (-) TimerEvent: {}
+[106.883499] (-) TimerEvent: {}
+[106.938424] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/gripper__type_support.cpp.o\n'}
+[106.983739] (-) TimerEvent: {}
+[107.084156] (-) TimerEvent: {}
+[107.184412] (-) TimerEvent: {}
+[107.284775] (-) TimerEvent: {}
+[107.385387] (-) TimerEvent: {}
+[107.448364] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/health_report__type_support.cpp.o\n'}
+[107.485968] (-) TimerEvent: {}
+[107.586218] (-) TimerEvent: {}
+[107.686429] (-) TimerEvent: {}
+[107.786656] (-) TimerEvent: {}
+[107.886889] (-) TimerEvent: {}
+[107.960118] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/heater_status__type_support.cpp.o\n'}
+[107.987049] (-) TimerEvent: {}
+[108.087925] (-) TimerEvent: {}
+[108.188164] (-) TimerEvent: {}
+[108.288411] (-) TimerEvent: {}
+[108.388656] (-) TimerEvent: {}
+[108.488866] (-) TimerEvent: {}
+[108.509151] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/home_position__type_support.cpp.o\n'}
+[108.588999] (-) TimerEvent: {}
+[108.689255] (-) TimerEvent: {}
+[108.789592] (-) TimerEvent: {}
+[108.890017] (-) TimerEvent: {}
+[108.990416] (-) TimerEvent: {}
+[109.090607] (-) TimerEvent: {}
+[109.094694] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/hover_thrust_estimate__type_support.cpp.o\n'}
+[109.190705] (-) TimerEvent: {}
+[109.290951] (-) TimerEvent: {}
+[109.391227] (-) TimerEvent: {}
+[109.491426] (-) TimerEvent: {}
+[109.591618] (-) TimerEvent: {}
+[109.619499] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/input_rc__type_support.cpp.o\n'}
+[109.691734] (-) TimerEvent: {}
+[109.791925] (-) TimerEvent: {}
+[109.892111] (-) TimerEvent: {}
+[109.992314] (-) TimerEvent: {}
+[110.092508] (-) TimerEvent: {}
+[110.153313] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/internal_combustion_engine_control__type_support.cpp.o\n'}
+[110.192620] (-) TimerEvent: {}
+[110.292825] (-) TimerEvent: {}
+[110.393023] (-) TimerEvent: {}
+[110.493221] (-) TimerEvent: {}
+[110.593412] (-) TimerEvent: {}
+[110.649775] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/internal_combustion_engine_status__type_support.cpp.o\n'}
+[110.693515] (-) TimerEvent: {}
+[110.793701] (-) TimerEvent: {}
+[110.893900] (-) TimerEvent: {}
+[110.994107] (-) TimerEvent: {}
+[111.094311] (-) TimerEvent: {}
+[111.162465] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/iridiumsbd_status__type_support.cpp.o\n'}
+[111.194407] (-) TimerEvent: {}
+[111.294597] (-) TimerEvent: {}
+[111.395257] (-) TimerEvent: {}
+[111.495493] (-) TimerEvent: {}
+[111.595715] (-) TimerEvent: {}
+[111.695946] (-) TimerEvent: {}
+[111.708560] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/irlock_report__type_support.cpp.o\n'}
+[111.796035] (-) TimerEvent: {}
+[111.896242] (-) TimerEvent: {}
+[111.996466] (-) TimerEvent: {}
+[112.096667] (-) TimerEvent: {}
+[112.186895] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/landing_gear__type_support.cpp.o\n'}
+[112.196777] (-) TimerEvent: {}
+[112.296980] (-) TimerEvent: {}
+[112.397242] (-) TimerEvent: {}
+[112.497486] (-) TimerEvent: {}
+[112.598367] (-) TimerEvent: {}
+[112.684010] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/landing_gear_wheel__type_support.cpp.o\n'}
+[112.698476] (-) TimerEvent: {}
+[112.798743] (-) TimerEvent: {}
+[112.899106] (-) TimerEvent: {}
+[112.999512] (-) TimerEvent: {}
+[113.100083] (-) TimerEvent: {}
+[113.200393] (-) TimerEvent: {}
+[113.212543] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/landing_target_innovations__type_support.cpp.o\n'}
+[113.300636] (-) TimerEvent: {}
+[113.400873] (-) TimerEvent: {}
+[113.502254] (-) TimerEvent: {}
+[113.602501] (-) TimerEvent: {}
+[113.702737] (-) TimerEvent: {}
+[113.783003] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/landing_target_pose__type_support.cpp.o\n'}
+[113.802855] (-) TimerEvent: {}
+[113.904677] (-) TimerEvent: {}
+[114.004927] (-) TimerEvent: {}
+[114.105202] (-) TimerEvent: {}
+[114.205434] (-) TimerEvent: {}
+[114.305679] (-) TimerEvent: {}
+[114.350569] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/lateral_control_configuration__type_support.cpp.o\n'}
+[114.405772] (-) TimerEvent: {}
+[114.505980] (-) TimerEvent: {}
+[114.606414] (-) TimerEvent: {}
+[114.706649] (-) TimerEvent: {}
+[114.806848] (-) TimerEvent: {}
+[114.895350] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/launch_detection_status__type_support.cpp.o\n'}
+[114.906997] (-) TimerEvent: {}
+[115.007302] (-) TimerEvent: {}
+[115.107548] (-) TimerEvent: {}
+[115.207785] (-) TimerEvent: {}
+[115.307988] (-) TimerEvent: {}
+[115.408211] (-) TimerEvent: {}
+[115.449478] (px4_msgs) StdoutLine: {'line': b'[  5%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/led_control__type_support.cpp.o\n'}
+[115.508312] (-) TimerEvent: {}
+[115.609253] (-) TimerEvent: {}
+[115.709626] (-) TimerEvent: {}
+[115.809820] (-) TimerEvent: {}
+[115.910006] (-) TimerEvent: {}
+[115.977840] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/log_message__type_support.cpp.o\n'}
+[116.010115] (-) TimerEvent: {}
+[116.110328] (-) TimerEvent: {}
+[116.210523] (-) TimerEvent: {}
+[116.310722] (-) TimerEvent: {}
+[116.411087] (-) TimerEvent: {}
+[116.465112] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/logger_status__type_support.cpp.o\n'}
+[116.511160] (-) TimerEvent: {}
+[116.611402] (-) TimerEvent: {}
+[116.711611] (-) TimerEvent: {}
+[116.811818] (-) TimerEvent: {}
+[116.912542] (-) TimerEvent: {}
+[116.990058] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/longitudinal_control_configuration__type_support.cpp.o\n'}
+[117.012641] (-) TimerEvent: {}
+[117.112833] (-) TimerEvent: {}
+[117.213022] (-) TimerEvent: {}
+[117.313243] (-) TimerEvent: {}
+[117.413453] (-) TimerEvent: {}
+[117.513851] (-) TimerEvent: {}
+[117.544601] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/mag_worker_data__type_support.cpp.o\n'}
+[117.613991] (-) TimerEvent: {}
+[117.714285] (-) TimerEvent: {}
+[117.815357] (-) TimerEvent: {}
+[117.915584] (-) TimerEvent: {}
+[118.015814] (-) TimerEvent: {}
+[118.103687] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/magnetometer_bias_estimate__type_support.cpp.o\n'}
+[118.116027] (-) TimerEvent: {}
+[118.216251] (-) TimerEvent: {}
+[118.316922] (-) TimerEvent: {}
+[118.417212] (-) TimerEvent: {}
+[118.517464] (-) TimerEvent: {}
+[118.603108] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/manual_control_setpoint__type_support.cpp.o\n'}
+[118.617620] (-) TimerEvent: {}
+[118.717879] (-) TimerEvent: {}
+[118.818269] (-) TimerEvent: {}
+[118.918846] (-) TimerEvent: {}
+[119.019111] (-) TimerEvent: {}
+[119.119376] (-) TimerEvent: {}
+[119.129154] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/manual_control_switches__type_support.cpp.o\n'}
+[119.219487] (-) TimerEvent: {}
+[119.319762] (-) TimerEvent: {}
+[119.420311] (-) TimerEvent: {}
+[119.520779] (-) TimerEvent: {}
+[119.620980] (-) TimerEvent: {}
+[119.639110] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/mavlink_log__type_support.cpp.o\n'}
+[119.721097] (-) TimerEvent: {}
+[119.821334] (-) TimerEvent: {}
+[119.921568] (-) TimerEvent: {}
+[120.021786] (-) TimerEvent: {}
+[120.116527] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/mavlink_tunnel__type_support.cpp.o\n'}
+[120.121880] (-) TimerEvent: {}
+[120.222107] (-) TimerEvent: {}
+[120.322358] (-) TimerEvent: {}
+[120.422554] (-) TimerEvent: {}
+[120.522816] (-) TimerEvent: {}
+[120.613100] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/message_format_request__type_support.cpp.o\n'}
+[120.622905] (-) TimerEvent: {}
+[120.723086] (-) TimerEvent: {}
+[120.823240] (-) TimerEvent: {}
+[120.923525] (-) TimerEvent: {}
+[121.023737] (-) TimerEvent: {}
+[121.097920] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/message_format_response__type_support.cpp.o\n'}
+[121.123862] (-) TimerEvent: {}
+[121.224155] (-) TimerEvent: {}
+[121.324406] (-) TimerEvent: {}
+[121.424592] (-) TimerEvent: {}
+[121.524816] (-) TimerEvent: {}
+[121.626305] (-) TimerEvent: {}
+[121.662546] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/mission__type_support.cpp.o\n'}
+[121.726389] (-) TimerEvent: {}
+[121.827270] (-) TimerEvent: {}
+[121.927508] (-) TimerEvent: {}
+[122.027763] (-) TimerEvent: {}
+[122.128140] (-) TimerEvent: {}
+[122.168567] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/mission_result__type_support.cpp.o\n'}
+[122.228765] (-) TimerEvent: {}
+[122.328969] (-) TimerEvent: {}
+[122.429189] (-) TimerEvent: {}
+[122.529383] (-) TimerEvent: {}
+[122.629580] (-) TimerEvent: {}
+[122.696316] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/mode_completed__type_support.cpp.o\n'}
+[122.729750] (-) TimerEvent: {}
+[122.830202] (-) TimerEvent: {}
+[122.930617] (-) TimerEvent: {}
+[123.030829] (-) TimerEvent: {}
+[123.131029] (-) TimerEvent: {}
+[123.231238] (-) TimerEvent: {}
+[123.272734] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/mount_orientation__type_support.cpp.o\n'}
+[123.331347] (-) TimerEvent: {}
+[123.431552] (-) TimerEvent: {}
+[123.531762] (-) TimerEvent: {}
+[123.631962] (-) TimerEvent: {}
+[123.732206] (-) TimerEvent: {}
+[123.832454] (-) TimerEvent: {}
+[123.875161] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/navigator_mission_item__type_support.cpp.o\n'}
+[123.934049] (-) TimerEvent: {}
+[124.034284] (-) TimerEvent: {}
+[124.134509] (-) TimerEvent: {}
+[124.234751] (-) TimerEvent: {}
+[124.334960] (-) TimerEvent: {}
+[124.435170] (-) TimerEvent: {}
+[124.439402] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/navigator_status__type_support.cpp.o\n'}
+[124.535292] (-) TimerEvent: {}
+[124.635542] (-) TimerEvent: {}
+[124.735756] (-) TimerEvent: {}
+[124.835961] (-) TimerEvent: {}
+[124.932987] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/neural_control__type_support.cpp.o\n'}
+[124.936896] (-) TimerEvent: {}
+[125.037087] (-) TimerEvent: {}
+[125.137433] (-) TimerEvent: {}
+[125.237837] (-) TimerEvent: {}
+[125.338138] (-) TimerEvent: {}
+[125.438347] (-) TimerEvent: {}
+[125.497954] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/normalized_unsigned_setpoint__type_support.cpp.o\n'}
+[125.538451] (-) TimerEvent: {}
+[125.639852] (-) TimerEvent: {}
+[125.740069] (-) TimerEvent: {}
+[125.840240] (-) TimerEvent: {}
+[125.940422] (-) TimerEvent: {}
+[126.036645] (px4_msgs) StdoutLine: {'line': b'[  6%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/obstacle_distance__type_support.cpp.o\n'}
+[126.040540] (-) TimerEvent: {}
+[126.141257] (-) TimerEvent: {}
+[126.241537] (-) TimerEvent: {}
+[126.341784] (-) TimerEvent: {}
+[126.441980] (-) TimerEvent: {}
+[126.534354] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/offboard_control_mode__type_support.cpp.o\n'}
+[126.542084] (-) TimerEvent: {}
+[126.642241] (-) TimerEvent: {}
+[126.742441] (-) TimerEvent: {}
+[126.842784] (-) TimerEvent: {}
+[126.943132] (-) TimerEvent: {}
+[127.030772] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/onboard_computer_status__type_support.cpp.o\n'}
+[127.043246] (-) TimerEvent: {}
+[127.143444] (-) TimerEvent: {}
+[127.243631] (-) TimerEvent: {}
+[127.343825] (-) TimerEvent: {}
+[127.444017] (-) TimerEvent: {}
+[127.544214] (-) TimerEvent: {}
+[127.594374] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/open_drone_id_arm_status__type_support.cpp.o\n'}
+[127.644324] (-) TimerEvent: {}
+[127.744641] (-) TimerEvent: {}
+[127.844840] (-) TimerEvent: {}
+[127.945045] (-) TimerEvent: {}
+[128.045234] (-) TimerEvent: {}
+[128.104528] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/open_drone_id_operator_id__type_support.cpp.o\n'}
+[128.145341] (-) TimerEvent: {}
+[128.247240] (-) TimerEvent: {}
+[128.347442] (-) TimerEvent: {}
+[128.447643] (-) TimerEvent: {}
+[128.548022] (-) TimerEvent: {}
+[128.621416] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/open_drone_id_self_id__type_support.cpp.o\n'}
+[128.648321] (-) TimerEvent: {}
+[128.748524] (-) TimerEvent: {}
+[128.849258] (-) TimerEvent: {}
+[128.949497] (-) TimerEvent: {}
+[129.050268] (-) TimerEvent: {}
+[129.133598] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/open_drone_id_system__type_support.cpp.o\n'}
+[129.150408] (-) TimerEvent: {}
+[129.250631] (-) TimerEvent: {}
+[129.350857] (-) TimerEvent: {}
+[129.451294] (-) TimerEvent: {}
+[129.551587] (-) TimerEvent: {}
+[129.652405] (-) TimerEvent: {}
+[129.664631] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/orb_test__type_support.cpp.o\n'}
+[129.752525] (-) TimerEvent: {}
+[129.852752] (-) TimerEvent: {}
+[129.953151] (-) TimerEvent: {}
+[130.053431] (-) TimerEvent: {}
+[130.153724] (-) TimerEvent: {}
+[130.162512] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/orb_test_large__type_support.cpp.o\n'}
+[130.253853] (-) TimerEvent: {}
+[130.354119] (-) TimerEvent: {}
+[130.454383] (-) TimerEvent: {}
+[130.554646] (-) TimerEvent: {}
+[130.654867] (-) TimerEvent: {}
+[130.670559] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/orb_test_medium__type_support.cpp.o\n'}
+[130.754992] (-) TimerEvent: {}
+[130.855226] (-) TimerEvent: {}
+[130.955468] (-) TimerEvent: {}
+[131.055710] (-) TimerEvent: {}
+[131.155553] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/orbit_status__type_support.cpp.o\n'}
+[131.155832] (-) TimerEvent: {}
+[131.256047] (-) TimerEvent: {}
+[131.356579] (-) TimerEvent: {}
+[131.456803] (-) TimerEvent: {}
+[131.557332] (-) TimerEvent: {}
+[131.657521] (-) TimerEvent: {}
+[131.678032] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/parameter_reset_request__type_support.cpp.o\n'}
+[131.758223] (-) TimerEvent: {}
+[131.858425] (-) TimerEvent: {}
+[131.958758] (-) TimerEvent: {}
+[132.058950] (-) TimerEvent: {}
+[132.159154] (-) TimerEvent: {}
+[132.185271] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/parameter_set_used_request__type_support.cpp.o\n'}
+[132.259235] (-) TimerEvent: {}
+[132.359423] (-) TimerEvent: {}
+[132.459621] (-) TimerEvent: {}
+[132.559813] (-) TimerEvent: {}
+[132.660000] (-) TimerEvent: {}
+[132.683837] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/parameter_set_value_request__type_support.cpp.o\n'}
+[132.760102] (-) TimerEvent: {}
+[132.860292] (-) TimerEvent: {}
+[132.960497] (-) TimerEvent: {}
+[133.060713] (-) TimerEvent: {}
+[133.160902] (-) TimerEvent: {}
+[133.181373] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/parameter_set_value_response__type_support.cpp.o\n'}
+[133.261006] (-) TimerEvent: {}
+[133.361221] (-) TimerEvent: {}
+[133.461429] (-) TimerEvent: {}
+[133.561726] (-) TimerEvent: {}
+[133.661921] (-) TimerEvent: {}
+[133.707584] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/parameter_update__type_support.cpp.o\n'}
+[133.762056] (-) TimerEvent: {}
+[133.862250] (-) TimerEvent: {}
+[133.962450] (-) TimerEvent: {}
+[134.062657] (-) TimerEvent: {}
+[134.162866] (-) TimerEvent: {}
+[134.206795] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/ping__type_support.cpp.o\n'}
+[134.263073] (-) TimerEvent: {}
+[134.363362] (-) TimerEvent: {}
+[134.466265] (-) TimerEvent: {}
+[134.566484] (-) TimerEvent: {}
+[134.667368] (-) TimerEvent: {}
+[134.700076] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/position_controller_landing_status__type_support.cpp.o\n'}
+[134.767577] (-) TimerEvent: {}
+[134.868381] (-) TimerEvent: {}
+[134.968604] (-) TimerEvent: {}
+[135.068845] (-) TimerEvent: {}
+[135.169358] (-) TimerEvent: {}
+[135.181963] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/position_controller_status__type_support.cpp.o\n'}
+[135.270030] (-) TimerEvent: {}
+[135.370250] (-) TimerEvent: {}
+[135.470472] (-) TimerEvent: {}
+[135.570728] (-) TimerEvent: {}
+[135.671004] (-) TimerEvent: {}
+[135.711122] (px4_msgs) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/position_setpoint__type_support.cpp.o\n'}
+[135.771095] (-) TimerEvent: {}
+[135.871303] (-) TimerEvent: {}
+[135.971500] (-) TimerEvent: {}
+[136.071702] (-) TimerEvent: {}
+[136.171876] (-) TimerEvent: {}
+[136.241755] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/position_setpoint_triplet__type_support.cpp.o\n'}
+[136.271984] (-) TimerEvent: {}
+[136.372232] (-) TimerEvent: {}
+[136.472476] (-) TimerEvent: {}
+[136.572713] (-) TimerEvent: {}
+[136.672971] (-) TimerEvent: {}
+[136.745037] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/power_button_state__type_support.cpp.o\n'}
+[136.773075] (-) TimerEvent: {}
+[136.873265] (-) TimerEvent: {}
+[136.973472] (-) TimerEvent: {}
+[137.073658] (-) TimerEvent: {}
+[137.173851] (-) TimerEvent: {}
+[137.228851] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/power_monitor__type_support.cpp.o\n'}
+[137.275260] (-) TimerEvent: {}
+[137.375517] (-) TimerEvent: {}
+[137.475749] (-) TimerEvent: {}
+[137.575949] (-) TimerEvent: {}
+[137.676151] (-) TimerEvent: {}
+[137.776392] (-) TimerEvent: {}
+[137.855154] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/pps_capture__type_support.cpp.o\n'}
+[137.876710] (-) TimerEvent: {}
+[137.977619] (-) TimerEvent: {}
+[138.077833] (-) TimerEvent: {}
+[138.178019] (-) TimerEvent: {}
+[138.278224] (-) TimerEvent: {}
+[138.378410] (-) TimerEvent: {}
+[138.402517] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/pure_pursuit_status__type_support.cpp.o\n'}
+[138.478516] (-) TimerEvent: {}
+[138.578708] (-) TimerEvent: {}
+[138.678912] (-) TimerEvent: {}
+[138.779115] (-) TimerEvent: {}
+[138.879422] (-) TimerEvent: {}
+[138.906777] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/pwm_input__type_support.cpp.o\n'}
+[138.979517] (-) TimerEvent: {}
+[139.079713] (-) TimerEvent: {}
+[139.179934] (-) TimerEvent: {}
+[139.280223] (-) TimerEvent: {}
+[139.381014] (-) TimerEvent: {}
+[139.421144] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/px4io_status__type_support.cpp.o\n'}
+[139.481662] (-) TimerEvent: {}
+[139.583301] (-) TimerEvent: {}
+[139.683508] (-) TimerEvent: {}
+[139.783719] (-) TimerEvent: {}
+[139.883924] (-) TimerEvent: {}
+[139.950621] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/qshell_req__type_support.cpp.o\n'}
+[139.984307] (-) TimerEvent: {}
+[140.084539] (-) TimerEvent: {}
+[140.185216] (-) TimerEvent: {}
+[140.285558] (-) TimerEvent: {}
+[140.386097] (-) TimerEvent: {}
+[140.487356] (-) TimerEvent: {}
+[140.487908] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/qshell_retval__type_support.cpp.o\n'}
+[140.587456] (-) TimerEvent: {}
+[140.687648] (-) TimerEvent: {}
+[140.787865] (-) TimerEvent: {}
+[140.888070] (-) TimerEvent: {}
+[140.987854] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/radio_status__type_support.cpp.o\n'}
+[140.988067] (-) TimerEvent: {}
+[141.088216] (-) TimerEvent: {}
+[141.188406] (-) TimerEvent: {}
+[141.288657] (-) TimerEvent: {}
+[141.388898] (-) TimerEvent: {}
+[141.489140] (-) TimerEvent: {}
+[141.506455] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rate_ctrl_status__type_support.cpp.o\n'}
+[141.589291] (-) TimerEvent: {}
+[141.689571] (-) TimerEvent: {}
+[141.791610] (-) TimerEvent: {}
+[141.891821] (-) TimerEvent: {}
+[141.992009] (-) TimerEvent: {}
+[142.008480] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rc_channels__type_support.cpp.o\n'}
+[142.092110] (-) TimerEvent: {}
+[142.192365] (-) TimerEvent: {}
+[142.292579] (-) TimerEvent: {}
+[142.393426] (-) TimerEvent: {}
+[142.493665] (-) TimerEvent: {}
+[142.586981] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rc_parameter_map__type_support.cpp.o\n'}
+[142.594305] (-) TimerEvent: {}
+[142.694509] (-) TimerEvent: {}
+[142.797242] (-) TimerEvent: {}
+[142.897442] (-) TimerEvent: {}
+[142.997650] (-) TimerEvent: {}
+[143.097882] (-) TimerEvent: {}
+[143.158513] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/register_ext_component_reply__type_support.cpp.o\n'}
+[143.197995] (-) TimerEvent: {}
+[143.298621] (-) TimerEvent: {}
+[143.398836] (-) TimerEvent: {}
+[143.499381] (-) TimerEvent: {}
+[143.602109] (-) TimerEvent: {}
+[143.671589] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/register_ext_component_request__type_support.cpp.o\n'}
+[143.702219] (-) TimerEvent: {}
+[143.802458] (-) TimerEvent: {}
+[143.902695] (-) TimerEvent: {}
+[144.003001] (-) TimerEvent: {}
+[144.103376] (-) TimerEvent: {}
+[144.203690] (-) TimerEvent: {}
+[144.222575] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_attitude_setpoint__type_support.cpp.o\n'}
+[144.303879] (-) TimerEvent: {}
+[144.404141] (-) TimerEvent: {}
+[144.504399] (-) TimerEvent: {}
+[144.604639] (-) TimerEvent: {}
+[144.704896] (-) TimerEvent: {}
+[144.738627] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_attitude_status__type_support.cpp.o\n'}
+[144.805013] (-) TimerEvent: {}
+[144.905230] (-) TimerEvent: {}
+[145.005487] (-) TimerEvent: {}
+[145.105712] (-) TimerEvent: {}
+[145.205957] (-) TimerEvent: {}
+[145.229243] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_position_setpoint__type_support.cpp.o\n'}
+[145.306044] (-) TimerEvent: {}
+[145.406241] (-) TimerEvent: {}
+[145.506473] (-) TimerEvent: {}
+[145.606749] (-) TimerEvent: {}
+[145.706986] (-) TimerEvent: {}
+[145.728457] (px4_msgs) StdoutLine: {'line': b'[  8%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_rate_setpoint__type_support.cpp.o\n'}
+[145.807090] (-) TimerEvent: {}
+[145.907241] (-) TimerEvent: {}
+[146.008346] (-) TimerEvent: {}
+[146.108538] (-) TimerEvent: {}
+[146.208765] (-) TimerEvent: {}
+[146.300058] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_rate_status__type_support.cpp.o\n'}
+[146.308948] (-) TimerEvent: {}
+[146.409231] (-) TimerEvent: {}
+[146.509414] (-) TimerEvent: {}
+[146.609595] (-) TimerEvent: {}
+[146.709789] (-) TimerEvent: {}
+[146.790679] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_speed_setpoint__type_support.cpp.o\n'}
+[146.809888] (-) TimerEvent: {}
+[146.910081] (-) TimerEvent: {}
+[147.010234] (-) TimerEvent: {}
+[147.110419] (-) TimerEvent: {}
+[147.210614] (-) TimerEvent: {}
+[147.311722] (-) TimerEvent: {}
+[147.314198] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_speed_status__type_support.cpp.o\n'}
+[147.411848] (-) TimerEvent: {}
+[147.512088] (-) TimerEvent: {}
+[147.613325] (-) TimerEvent: {}
+[147.713527] (-) TimerEvent: {}
+[147.813731] (-) TimerEvent: {}
+[147.873663] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_steering_setpoint__type_support.cpp.o\n'}
+[147.913848] (-) TimerEvent: {}
+[148.014714] (-) TimerEvent: {}
+[148.114922] (-) TimerEvent: {}
+[148.215262] (-) TimerEvent: {}
+[148.315504] (-) TimerEvent: {}
+[148.415929] (-) TimerEvent: {}
+[148.428602] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rover_throttle_setpoint__type_support.cpp.o\n'}
+[148.516412] (-) TimerEvent: {}
+[148.616653] (-) TimerEvent: {}
+[148.717024] (-) TimerEvent: {}
+[148.817454] (-) TimerEvent: {}
+[148.919073] (-) TimerEvent: {}
+[148.921256] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rpm__type_support.cpp.o\n'}
+[149.019185] (-) TimerEvent: {}
+[149.119437] (-) TimerEvent: {}
+[149.219690] (-) TimerEvent: {}
+[149.319908] (-) TimerEvent: {}
+[149.413910] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rtl_status__type_support.cpp.o\n'}
+[149.420412] (-) TimerEvent: {}
+[149.520687] (-) TimerEvent: {}
+[149.620958] (-) TimerEvent: {}
+[149.721267] (-) TimerEvent: {}
+[149.821518] (-) TimerEvent: {}
+[149.922425] (-) TimerEvent: {}
+[149.936918] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/rtl_time_estimate__type_support.cpp.o\n'}
+[150.022524] (-) TimerEvent: {}
+[150.122722] (-) TimerEvent: {}
+[150.222980] (-) TimerEvent: {}
+[150.323296] (-) TimerEvent: {}
+[150.423537] (-) TimerEvent: {}
+[150.445985] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/satellite_info__type_support.cpp.o\n'}
+[150.523650] (-) TimerEvent: {}
+[150.623868] (-) TimerEvent: {}
+[150.724133] (-) TimerEvent: {}
+[150.824418] (-) TimerEvent: {}
+[150.924671] (-) TimerEvent: {}
+[150.937245] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_accel__type_support.cpp.o\n'}
+[151.025220] (-) TimerEvent: {}
+[151.128694] (-) TimerEvent: {}
+[151.229005] (-) TimerEvent: {}
+[151.329233] (-) TimerEvent: {}
+[151.429440] (-) TimerEvent: {}
+[151.510904] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_accel_fifo__type_support.cpp.o\n'}
+[151.529541] (-) TimerEvent: {}
+[151.629737] (-) TimerEvent: {}
+[151.729967] (-) TimerEvent: {}
+[151.830167] (-) TimerEvent: {}
+[151.931278] (-) TimerEvent: {}
+[152.031513] (-) TimerEvent: {}
+[152.059633] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_airflow__type_support.cpp.o\n'}
+[152.131798] (-) TimerEvent: {}
+[152.232193] (-) TimerEvent: {}
+[152.332966] (-) TimerEvent: {}
+[152.433201] (-) TimerEvent: {}
+[152.533560] (-) TimerEvent: {}
+[152.580204] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_baro__type_support.cpp.o\n'}
+[152.633673] (-) TimerEvent: {}
+[152.733885] (-) TimerEvent: {}
+[152.834267] (-) TimerEvent: {}
+[152.934580] (-) TimerEvent: {}
+[153.034834] (-) TimerEvent: {}
+[153.086262] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_combined__type_support.cpp.o\n'}
+[153.135234] (-) TimerEvent: {}
+[153.235730] (-) TimerEvent: {}
+[153.335948] (-) TimerEvent: {}
+[153.436253] (-) TimerEvent: {}
+[153.537377] (-) TimerEvent: {}
+[153.615223] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_correction__type_support.cpp.o\n'}
+[153.638240] (-) TimerEvent: {}
+[153.738436] (-) TimerEvent: {}
+[153.838644] (-) TimerEvent: {}
+[153.939265] (-) TimerEvent: {}
+[154.039461] (-) TimerEvent: {}
+[154.139662] (-) TimerEvent: {}
+[154.214673] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_gnss_relative__type_support.cpp.o\n'}
+[154.240251] (-) TimerEvent: {}
+[154.340709] (-) TimerEvent: {}
+[154.440923] (-) TimerEvent: {}
+[154.541160] (-) TimerEvent: {}
+[154.641439] (-) TimerEvent: {}
+[154.742095] (-) TimerEvent: {}
+[154.788799] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_gnss_status__type_support.cpp.o\n'}
+[154.842192] (-) TimerEvent: {}
+[154.942562] (-) TimerEvent: {}
+[155.042937] (-) TimerEvent: {}
+[155.143246] (-) TimerEvent: {}
+[155.243808] (-) TimerEvent: {}
+[155.344077] (-) TimerEvent: {}
+[155.368340] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_gps__type_support.cpp.o\n'}
+[155.445262] (-) TimerEvent: {}
+[155.545530] (-) TimerEvent: {}
+[155.645890] (-) TimerEvent: {}
+[155.746231] (-) TimerEvent: {}
+[155.846480] (-) TimerEvent: {}
+[155.946966] (-) TimerEvent: {}
+[155.954511] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_gyro__type_support.cpp.o\n'}
+[156.047260] (-) TimerEvent: {}
+[156.147494] (-) TimerEvent: {}
+[156.248415] (-) TimerEvent: {}
+[156.348630] (-) TimerEvent: {}
+[156.448887] (-) TimerEvent: {}
+[156.528415] (px4_msgs) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_gyro_fft__type_support.cpp.o\n'}
+[156.548980] (-) TimerEvent: {}
+[156.649215] (-) TimerEvent: {}
+[156.749734] (-) TimerEvent: {}
+[156.850133] (-) TimerEvent: {}
+[156.950548] (-) TimerEvent: {}
+[157.050779] (-) TimerEvent: {}
+[157.098496] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_gyro_fifo__type_support.cpp.o\n'}
+[157.151212] (-) TimerEvent: {}
+[157.251429] (-) TimerEvent: {}
+[157.351995] (-) TimerEvent: {}
+[157.454255] (-) TimerEvent: {}
+[157.554457] (-) TimerEvent: {}
+[157.632277] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_hygrometer__type_support.cpp.o\n'}
+[157.654556] (-) TimerEvent: {}
+[157.754747] (-) TimerEvent: {}
+[157.856241] (-) TimerEvent: {}
+[157.956437] (-) TimerEvent: {}
+[158.056633] (-) TimerEvent: {}
+[158.156836] (-) TimerEvent: {}
+[158.177688] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_mag__type_support.cpp.o\n'}
+[158.256943] (-) TimerEvent: {}
+[158.357235] (-) TimerEvent: {}
+[158.457431] (-) TimerEvent: {}
+[158.557636] (-) TimerEvent: {}
+[158.657842] (-) TimerEvent: {}
+[158.733296] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_optical_flow__type_support.cpp.o\n'}
+[158.757963] (-) TimerEvent: {}
+[158.858157] (-) TimerEvent: {}
+[158.958353] (-) TimerEvent: {}
+[159.058575] (-) TimerEvent: {}
+[159.158818] (-) TimerEvent: {}
+[159.259003] (-) TimerEvent: {}
+[159.260027] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_preflight_mag__type_support.cpp.o\n'}
+[159.361244] (-) TimerEvent: {}
+[159.461443] (-) TimerEvent: {}
+[159.561646] (-) TimerEvent: {}
+[159.661902] (-) TimerEvent: {}
+[159.762157] (-) TimerEvent: {}
+[159.829084] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_selection__type_support.cpp.o\n'}
+[159.862251] (-) TimerEvent: {}
+[159.962446] (-) TimerEvent: {}
+[160.062681] (-) TimerEvent: {}
+[160.163020] (-) TimerEvent: {}
+[160.263537] (-) TimerEvent: {}
+[160.364328] (-) TimerEvent: {}
+[160.390913] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_temp__type_support.cpp.o\n'}
+[160.464447] (-) TimerEvent: {}
+[160.564664] (-) TimerEvent: {}
+[160.665042] (-) TimerEvent: {}
+[160.765425] (-) TimerEvent: {}
+[160.865776] (-) TimerEvent: {}
+[160.896091] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensor_uwb__type_support.cpp.o\n'}
+[160.965895] (-) TimerEvent: {}
+[161.066329] (-) TimerEvent: {}
+[161.166603] (-) TimerEvent: {}
+[161.266839] (-) TimerEvent: {}
+[161.367253] (-) TimerEvent: {}
+[161.435607] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensors_status__type_support.cpp.o\n'}
+[161.467367] (-) TimerEvent: {}
+[161.567662] (-) TimerEvent: {}
+[161.667903] (-) TimerEvent: {}
+[161.768196] (-) TimerEvent: {}
+[161.869263] (-) TimerEvent: {}
+[161.969457] (-) TimerEvent: {}
+[162.012543] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/sensors_status_imu__type_support.cpp.o\n'}
+[162.069559] (-) TimerEvent: {}
+[162.169751] (-) TimerEvent: {}
+[162.270680] (-) TimerEvent: {}
+[162.370923] (-) TimerEvent: {}
+[162.471975] (-) TimerEvent: {}
+[162.572208] (-) TimerEvent: {}
+[162.588676] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/system_power__type_support.cpp.o\n'}
+[162.672311] (-) TimerEvent: {}
+[162.773155] (-) TimerEvent: {}
+[162.873545] (-) TimerEvent: {}
+[162.974819] (-) TimerEvent: {}
+[163.075035] (-) TimerEvent: {}
+[163.153229] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/takeoff_status__type_support.cpp.o\n'}
+[163.175142] (-) TimerEvent: {}
+[163.275341] (-) TimerEvent: {}
+[163.375577] (-) TimerEvent: {}
+[163.476258] (-) TimerEvent: {}
+[163.576473] (-) TimerEvent: {}
+[163.676799] (-) TimerEvent: {}
+[163.704556] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/task_stack_info__type_support.cpp.o\n'}
+[163.776902] (-) TimerEvent: {}
+[163.877131] (-) TimerEvent: {}
+[163.977366] (-) TimerEvent: {}
+[164.077600] (-) TimerEvent: {}
+[164.179280] (-) TimerEvent: {}
+[164.231985] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/tecs_status__type_support.cpp.o\n'}
+[164.279572] (-) TimerEvent: {}
+[164.380203] (-) TimerEvent: {}
+[164.481380] (-) TimerEvent: {}
+[164.581607] (-) TimerEvent: {}
+[164.681834] (-) TimerEvent: {}
+[164.782061] (-) TimerEvent: {}
+[164.825968] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/telemetry_status__type_support.cpp.o\n'}
+[164.882181] (-) TimerEvent: {}
+[164.985262] (-) TimerEvent: {}
+[165.085583] (-) TimerEvent: {}
+[165.185818] (-) TimerEvent: {}
+[165.286063] (-) TimerEvent: {}
+[165.374934] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/tiltrotor_extra_controls__type_support.cpp.o\n'}
+[165.386193] (-) TimerEvent: {}
+[165.486452] (-) TimerEvent: {}
+[165.587898] (-) TimerEvent: {}
+[165.688096] (-) TimerEvent: {}
+[165.788261] (-) TimerEvent: {}
+[165.888584] (-) TimerEvent: {}
+[165.940392] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/timesync_status__type_support.cpp.o\n'}
+[165.988690] (-) TimerEvent: {}
+[166.088900] (-) TimerEvent: {}
+[166.189159] (-) TimerEvent: {}
+[166.289384] (-) TimerEvent: {}
+[166.389776] (-) TimerEvent: {}
+[166.490000] (-) TimerEvent: {}
+[166.500490] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/trajectory_setpoint__type_support.cpp.o\n'}
+[166.590104] (-) TimerEvent: {}
+[166.690364] (-) TimerEvent: {}
+[166.790697] (-) TimerEvent: {}
+[166.890932] (-) TimerEvent: {}
+[166.993050] (-) TimerEvent: {}
+[167.052259] (px4_msgs) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/trajectory_setpoint6dof__type_support.cpp.o\n'}
+[167.093154] (-) TimerEvent: {}
+[167.193402] (-) TimerEvent: {}
+[167.293598] (-) TimerEvent: {}
+[167.393782] (-) TimerEvent: {}
+[167.493965] (-) TimerEvent: {}
+[167.587288] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/transponder_report__type_support.cpp.o\n'}
+[167.594070] (-) TimerEvent: {}
+[167.694247] (-) TimerEvent: {}
+[167.794443] (-) TimerEvent: {}
+[167.894650] (-) TimerEvent: {}
+[167.995185] (-) TimerEvent: {}
+[168.095373] (-) TimerEvent: {}
+[168.158077] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/tune_control__type_support.cpp.o\n'}
+[168.196503] (-) TimerEvent: {}
+[168.296727] (-) TimerEvent: {}
+[168.396954] (-) TimerEvent: {}
+[168.497606] (-) TimerEvent: {}
+[168.597813] (-) TimerEvent: {}
+[168.698099] (-) TimerEvent: {}
+[168.721335] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/uavcan_parameter_request__type_support.cpp.o\n'}
+[168.798244] (-) TimerEvent: {}
+[168.898723] (-) TimerEvent: {}
+[168.998980] (-) TimerEvent: {}
+[169.099274] (-) TimerEvent: {}
+[169.200452] (-) TimerEvent: {}
+[169.243723] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/uavcan_parameter_value__type_support.cpp.o\n'}
+[169.300573] (-) TimerEvent: {}
+[169.400777] (-) TimerEvent: {}
+[169.501091] (-) TimerEvent: {}
+[169.601467] (-) TimerEvent: {}
+[169.701979] (-) TimerEvent: {}
+[169.798616] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/ulog_stream__type_support.cpp.o\n'}
+[169.802092] (-) TimerEvent: {}
+[169.902900] (-) TimerEvent: {}
+[170.003143] (-) TimerEvent: {}
+[170.103395] (-) TimerEvent: {}
+[170.203663] (-) TimerEvent: {}
+[170.304003] (-) TimerEvent: {}
+[170.404372] (-) TimerEvent: {}
+[170.409196] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/ulog_stream_ack__type_support.cpp.o\n'}
+[170.504800] (-) TimerEvent: {}
+[170.605040] (-) TimerEvent: {}
+[170.705357] (-) TimerEvent: {}
+[170.805723] (-) TimerEvent: {}
+[170.905931] (-) TimerEvent: {}
+[170.982783] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/unregister_ext_component__type_support.cpp.o\n'}
+[171.006466] (-) TimerEvent: {}
+[171.106741] (-) TimerEvent: {}
+[171.207085] (-) TimerEvent: {}
+[171.307325] (-) TimerEvent: {}
+[171.407553] (-) TimerEvent: {}
+[171.507951] (-) TimerEvent: {}
+[171.549993] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_acceleration__type_support.cpp.o\n'}
+[171.608048] (-) TimerEvent: {}
+[171.708216] (-) TimerEvent: {}
+[171.808398] (-) TimerEvent: {}
+[171.908588] (-) TimerEvent: {}
+[172.008840] (-) TimerEvent: {}
+[172.076879] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_air_data__type_support.cpp.o\n'}
+[172.108929] (-) TimerEvent: {}
+[172.209145] (-) TimerEvent: {}
+[172.309374] (-) TimerEvent: {}
+[172.409577] (-) TimerEvent: {}
+[172.509812] (-) TimerEvent: {}
+[172.611669] (-) TimerEvent: {}
+[172.663216] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_angular_acceleration_setpoint__type_support.cpp.o\n'}
+[172.711841] (-) TimerEvent: {}
+[172.812074] (-) TimerEvent: {}
+[172.912261] (-) TimerEvent: {}
+[173.012514] (-) TimerEvent: {}
+[173.113005] (-) TimerEvent: {}
+[173.213549] (-) TimerEvent: {}
+[173.253949] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_angular_velocity__type_support.cpp.o\n'}
+[173.313686] (-) TimerEvent: {}
+[173.416452] (-) TimerEvent: {}
+[173.516676] (-) TimerEvent: {}
+[173.618377] (-) TimerEvent: {}
+[173.718587] (-) TimerEvent: {}
+[173.810924] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_attitude__type_support.cpp.o\n'}
+[173.822312] (-) TimerEvent: {}
+[173.924243] (-) TimerEvent: {}
+[174.024471] (-) TimerEvent: {}
+[174.124681] (-) TimerEvent: {}
+[174.224919] (-) TimerEvent: {}
+[174.325124] (-) TimerEvent: {}
+[174.346933] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_attitude_setpoint__type_support.cpp.o\n'}
+[174.426252] (-) TimerEvent: {}
+[174.526467] (-) TimerEvent: {}
+[174.626678] (-) TimerEvent: {}
+[174.726917] (-) TimerEvent: {}
+[174.827200] (-) TimerEvent: {}
+[174.916753] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_command__type_support.cpp.o\n'}
+[174.927314] (-) TimerEvent: {}
+[175.027680] (-) TimerEvent: {}
+[175.128011] (-) TimerEvent: {}
+[175.228491] (-) TimerEvent: {}
+[175.328697] (-) TimerEvent: {}
+[175.428925] (-) TimerEvent: {}
+[175.460752] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_command_ack__type_support.cpp.o\n'}
+[175.530267] (-) TimerEvent: {}
+[175.630498] (-) TimerEvent: {}
+[175.730737] (-) TimerEvent: {}
+[175.830958] (-) TimerEvent: {}
+[175.931158] (-) TimerEvent: {}
+[176.027911] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_constraints__type_support.cpp.o\n'}
+[176.031252] (-) TimerEvent: {}
+[176.131465] (-) TimerEvent: {}
+[176.231718] (-) TimerEvent: {}
+[176.332011] (-) TimerEvent: {}
+[176.432406] (-) TimerEvent: {}
+[176.533926] (-) TimerEvent: {}
+[176.588439] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_control_mode__type_support.cpp.o\n'}
+[176.634068] (-) TimerEvent: {}
+[176.734342] (-) TimerEvent: {}
+[176.834879] (-) TimerEvent: {}
+[176.935079] (-) TimerEvent: {}
+[177.035602] (-) TimerEvent: {}
+[177.135814] (-) TimerEvent: {}
+[177.179391] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_global_position__type_support.cpp.o\n'}
+[177.235991] (-) TimerEvent: {}
+[177.336259] (-) TimerEvent: {}
+[177.436472] (-) TimerEvent: {}
+[177.536667] (-) TimerEvent: {}
+[177.638044] (-) TimerEvent: {}
+[177.738449] (-) TimerEvent: {}
+[177.773090] (px4_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_imu__type_support.cpp.o\n'}
+[177.838672] (-) TimerEvent: {}
+[177.938866] (-) TimerEvent: {}
+[178.039456] (-) TimerEvent: {}
+[178.139658] (-) TimerEvent: {}
+[178.240381] (-) TimerEvent: {}
+[178.340630] (-) TimerEvent: {}
+[178.358429] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_imu_status__type_support.cpp.o\n'}
+[178.440790] (-) TimerEvent: {}
+[178.543240] (-) TimerEvent: {}
+[178.643426] (-) TimerEvent: {}
+[178.743619] (-) TimerEvent: {}
+[178.843816] (-) TimerEvent: {}
+[178.941373] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_land_detected__type_support.cpp.o\n'}
+[178.943911] (-) TimerEvent: {}
+[179.044084] (-) TimerEvent: {}
+[179.144240] (-) TimerEvent: {}
+[179.244445] (-) TimerEvent: {}
+[179.344710] (-) TimerEvent: {}
+[179.445022] (-) TimerEvent: {}
+[179.491077] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_local_position__type_support.cpp.o\n'}
+[179.545128] (-) TimerEvent: {}
+[179.645302] (-) TimerEvent: {}
+[179.745531] (-) TimerEvent: {}
+[179.845763] (-) TimerEvent: {}
+[179.945942] (-) TimerEvent: {}
+[180.046864] (-) TimerEvent: {}
+[180.110431] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_local_position_setpoint__type_support.cpp.o\n'}
+[180.146976] (-) TimerEvent: {}
+[180.247558] (-) TimerEvent: {}
+[180.347826] (-) TimerEvent: {}
+[180.448236] (-) TimerEvent: {}
+[180.548581] (-) TimerEvent: {}
+[180.648950] (-) TimerEvent: {}
+[180.652236] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_magnetometer__type_support.cpp.o\n'}
+[180.751531] (-) TimerEvent: {}
+[180.851750] (-) TimerEvent: {}
+[180.951964] (-) TimerEvent: {}
+[181.052270] (-) TimerEvent: {}
+[181.152481] (-) TimerEvent: {}
+[181.201274] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_odometry__type_support.cpp.o\n'}
+[181.252606] (-) TimerEvent: {}
+[181.352812] (-) TimerEvent: {}
+[181.453021] (-) TimerEvent: {}
+[181.553264] (-) TimerEvent: {}
+[181.653486] (-) TimerEvent: {}
+[181.753723] (-) TimerEvent: {}
+[181.755217] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_optical_flow__type_support.cpp.o\n'}
+[181.853851] (-) TimerEvent: {}
+[181.954089] (-) TimerEvent: {}
+[182.054342] (-) TimerEvent: {}
+[182.154554] (-) TimerEvent: {}
+[182.254785] (-) TimerEvent: {}
+[182.341353] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_optical_flow_vel__type_support.cpp.o\n'}
+[182.354873] (-) TimerEvent: {}
+[182.457846] (-) TimerEvent: {}
+[182.558038] (-) TimerEvent: {}
+[182.658253] (-) TimerEvent: {}
+[182.758465] (-) TimerEvent: {}
+[182.858663] (-) TimerEvent: {}
+[182.912456] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_rates_setpoint__type_support.cpp.o\n'}
+[182.958776] (-) TimerEvent: {}
+[183.059248] (-) TimerEvent: {}
+[183.159730] (-) TimerEvent: {}
+[183.259940] (-) TimerEvent: {}
+[183.360140] (-) TimerEvent: {}
+[183.460470] (-) TimerEvent: {}
+[183.466802] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_roi__type_support.cpp.o\n'}
+[183.562042] (-) TimerEvent: {}
+[183.662254] (-) TimerEvent: {}
+[183.762464] (-) TimerEvent: {}
+[183.862715] (-) TimerEvent: {}
+[183.963014] (-) TimerEvent: {}
+[183.992365] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_status__type_support.cpp.o\n'}
+[184.063133] (-) TimerEvent: {}
+[184.163391] (-) TimerEvent: {}
+[184.263607] (-) TimerEvent: {}
+[184.363824] (-) TimerEvent: {}
+[184.464034] (-) TimerEvent: {}
+[184.565316] (-) TimerEvent: {}
+[184.572302] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_thrust_setpoint__type_support.cpp.o\n'}
+[184.666016] (-) TimerEvent: {}
+[184.766286] (-) TimerEvent: {}
+[184.866548] (-) TimerEvent: {}
+[184.967025] (-) TimerEvent: {}
+[185.067423] (-) TimerEvent: {}
+[185.106667] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vehicle_torque_setpoint__type_support.cpp.o\n'}
+[185.167798] (-) TimerEvent: {}
+[185.268149] (-) TimerEvent: {}
+[185.368538] (-) TimerEvent: {}
+[185.469214] (-) TimerEvent: {}
+[185.569462] (-) TimerEvent: {}
+[185.665452] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/velocity_limits__type_support.cpp.o\n'}
+[185.669734] (-) TimerEvent: {}
+[185.770819] (-) TimerEvent: {}
+[185.871049] (-) TimerEvent: {}
+[185.971368] (-) TimerEvent: {}
+[186.071654] (-) TimerEvent: {}
+[186.172273] (-) TimerEvent: {}
+[186.245387] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/vtol_vehicle_status__type_support.cpp.o\n'}
+[186.273266] (-) TimerEvent: {}
+[186.373459] (-) TimerEvent: {}
+[186.473662] (-) TimerEvent: {}
+[186.573855] (-) TimerEvent: {}
+[186.674063] (-) TimerEvent: {}
+[186.774251] (-) TimerEvent: {}
+[186.790276] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/wheel_encoders__type_support.cpp.o\n'}
+[186.874346] (-) TimerEvent: {}
+[186.974531] (-) TimerEvent: {}
+[187.074724] (-) TimerEvent: {}
+[187.174924] (-) TimerEvent: {}
+[187.275505] (-) TimerEvent: {}
+[187.325710] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/wind__type_support.cpp.o\n'}
+[187.375609] (-) TimerEvent: {}
+[187.475958] (-) TimerEvent: {}
+[187.576197] (-) TimerEvent: {}
+[187.676387] (-) TimerEvent: {}
+[187.776591] (-) TimerEvent: {}
+[187.876805] (-) TimerEvent: {}
+[187.891251] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/msg/detail/dds_fastrtps/yaw_estimator_status__type_support.cpp.o\n'}
+[187.976907] (-) TimerEvent: {}
+[188.077100] (-) TimerEvent: {}
+[188.177548] (-) TimerEvent: {}
+[188.277757] (-) TimerEvent: {}
+[188.377979] (-) TimerEvent: {}
+[188.413070] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_msgs/srv/detail/dds_fastrtps/vehicle_command__type_support.cpp.o\n'}
+[188.478077] (-) TimerEvent: {}
+[188.578253] (-) TimerEvent: {}
+[188.678444] (-) TimerEvent: {}
+[188.778640] (-) TimerEvent: {}
+[188.878916] (-) TimerEvent: {}
+[188.979115] (-) TimerEvent: {}
+[188.991580] (px4_msgs) StdoutLine: {'line': b'[ 12%] Linking CXX shared library libpx4_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[189.079909] (-) TimerEvent: {}
+[189.180121] (-) TimerEvent: {}
+[189.208706] (px4_msgs) StdoutLine: {'line': b'[ 12%] Built target px4_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[189.232095] (px4_msgs) StdoutLine: {'line': b'[ 12%] Generating C++ introspection for ROS interfaces\n'}
+[189.280232] (-) TimerEvent: {}
+[189.380596] (-) TimerEvent: {}
+[189.481044] (-) TimerEvent: {}
+[189.581233] (-) TimerEvent: {}
+[189.681947] (-) TimerEvent: {}
+[189.782207] (-) TimerEvent: {}
+[189.883260] (-) TimerEvent: {}
+[189.983484] (-) TimerEvent: {}
+[190.083694] (-) TimerEvent: {}
+[190.183929] (-) TimerEvent: {}
+[190.284195] (-) TimerEvent: {}
+[190.384896] (-) TimerEvent: {}
+[190.486271] (-) TimerEvent: {}
+[190.586484] (-) TimerEvent: {}
+[190.686683] (-) TimerEvent: {}
+[190.786885] (-) TimerEvent: {}
+[190.887071] (-) TimerEvent: {}
+[190.987229] (-) TimerEvent: {}
+[191.087412] (-) TimerEvent: {}
+[191.187599] (-) TimerEvent: {}
+[191.287793] (-) TimerEvent: {}
+[191.387984] (-) TimerEvent: {}
+[191.490233] (-) TimerEvent: {}
+[191.590444] (-) TimerEvent: {}
+[191.690891] (-) TimerEvent: {}
+[191.792198] (-) TimerEvent: {}
+[191.892380] (-) TimerEvent: {}
+[191.992581] (-) TimerEvent: {}
+[192.092778] (-) TimerEvent: {}
+[192.192973] (-) TimerEvent: {}
+[192.293167] (-) TimerEvent: {}
+[192.393474] (-) TimerEvent: {}
+[192.494255] (-) TimerEvent: {}
+[192.594486] (-) TimerEvent: {}
+[192.694663] (-) TimerEvent: {}
+[192.794854] (-) TimerEvent: {}
+[192.895052] (-) TimerEvent: {}
+[192.995929] (-) TimerEvent: {}
+[193.096099] (-) TimerEvent: {}
+[193.196394] (-) TimerEvent: {}
+[193.296562] (-) TimerEvent: {}
+[193.397246] (-) TimerEvent: {}
+[193.497464] (-) TimerEvent: {}
+[193.597727] (-) TimerEvent: {}
+[193.699056] (-) TimerEvent: {}
+[193.799293] (-) TimerEvent: {}
+[193.899699] (-) TimerEvent: {}
+[193.999890] (-) TimerEvent: {}
+[194.100111] (-) TimerEvent: {}
+[194.200343] (-) TimerEvent: {}
+[194.300977] (-) TimerEvent: {}
+[194.401953] (-) TimerEvent: {}
+[194.502157] (-) TimerEvent: {}
+[194.602371] (-) TimerEvent: {}
+[194.702554] (-) TimerEvent: {}
+[194.802764] (-) TimerEvent: {}
+[194.903016] (-) TimerEvent: {}
+[195.003235] (-) TimerEvent: {}
+[195.103580] (-) TimerEvent: {}
+[195.204278] (-) TimerEvent: {}
+[195.304739] (-) TimerEvent: {}
+[195.405752] (-) TimerEvent: {}
+[195.505941] (-) TimerEvent: {}
+[195.606155] (-) TimerEvent: {}
+[195.706392] (-) TimerEvent: {}
+[195.806659] (-) TimerEvent: {}
+[195.906877] (-) TimerEvent: {}
+[196.007601] (-) TimerEvent: {}
+[196.107886] (-) TimerEvent: {}
+[196.208952] (-) TimerEvent: {}
+[196.309191] (-) TimerEvent: {}
+[196.409426] (-) TimerEvent: {}
+[196.509683] (-) TimerEvent: {}
+[196.609915] (-) TimerEvent: {}
+[196.710897] (-) TimerEvent: {}
+[196.811130] (-) TimerEvent: {}
+[196.911352] (-) TimerEvent: {}
+[197.011547] (-) TimerEvent: {}
+[197.112392] (-) TimerEvent: {}
+[197.212603] (-) TimerEvent: {}
+[197.312814] (-) TimerEvent: {}
+[197.413049] (-) TimerEvent: {}
+[197.513541] (-) TimerEvent: {}
+[197.613750] (-) TimerEvent: {}
+[197.714020] (-) TimerEvent: {}
+[197.814347] (-) TimerEvent: {}
+[197.914665] (-) TimerEvent: {}
+[198.015072] (-) TimerEvent: {}
+[198.115511] (-) TimerEvent: {}
+[198.215701] (-) TimerEvent: {}
+[198.315954] (-) TimerEvent: {}
+[198.417832] (-) TimerEvent: {}
+[198.518033] (-) TimerEvent: {}
+[198.618312] (-) TimerEvent: {}
+[198.718527] (-) TimerEvent: {}
+[198.818730] (-) TimerEvent: {}
+[198.918954] (-) TimerEvent: {}
+[199.019186] (-) TimerEvent: {}
+[199.119377] (-) TimerEvent: {}
+[199.219582] (-) TimerEvent: {}
+[199.319769] (-) TimerEvent: {}
+[199.419953] (-) TimerEvent: {}
+[199.520164] (-) TimerEvent: {}
+[199.620547] (-) TimerEvent: {}
+[199.720751] (-) TimerEvent: {}
+[199.822127] (-) TimerEvent: {}
+[199.922485] (-) TimerEvent: {}
+[200.022728] (-) TimerEvent: {}
+[200.123285] (-) TimerEvent: {}
+[200.224741] (-) TimerEvent: {}
+[200.324934] (-) TimerEvent: {}
+[200.425141] (-) TimerEvent: {}
+[200.525353] (-) TimerEvent: {}
+[200.625565] (-) TimerEvent: {}
+[200.726263] (-) TimerEvent: {}
+[200.826456] (-) TimerEvent: {}
+[200.926642] (-) TimerEvent: {}
+[201.026823] (-) TimerEvent: {}
+[201.127074] (-) TimerEvent: {}
+[201.227349] (-) TimerEvent: {}
+[201.328045] (-) TimerEvent: {}
+[201.428228] (-) TimerEvent: {}
+[201.528407] (-) TimerEvent: {}
+[201.628593] (-) TimerEvent: {}
+[201.728784] (-) TimerEvent: {}
+[201.828972] (-) TimerEvent: {}
+[201.929164] (-) TimerEvent: {}
+[202.029381] (-) TimerEvent: {}
+[202.129626] (-) TimerEvent: {}
+[202.229860] (-) TimerEvent: {}
+[202.330497] (-) TimerEvent: {}
+[202.430731] (-) TimerEvent: {}
+[202.531458] (-) TimerEvent: {}
+[202.631871] (-) TimerEvent: {}
+[202.732254] (-) TimerEvent: {}
+[202.833374] (-) TimerEvent: {}
+[202.933570] (-) TimerEvent: {}
+[203.033785] (-) TimerEvent: {}
+[203.134083] (-) TimerEvent: {}
+[203.234764] (-) TimerEvent: {}
+[203.334965] (-) TimerEvent: {}
+[203.435162] (-) TimerEvent: {}
+[203.535536] (-) TimerEvent: {}
+[203.635733] (-) TimerEvent: {}
+[203.736055] (-) TimerEvent: {}
+[203.836396] (-) TimerEvent: {}
+[203.936606] (-) TimerEvent: {}
+[204.036821] (-) TimerEvent: {}
+[204.137021] (-) TimerEvent: {}
+[204.237409] (-) TimerEvent: {}
+[204.337604] (-) TimerEvent: {}
+[204.437801] (-) TimerEvent: {}
+[204.538373] (-) TimerEvent: {}
+[204.638614] (-) TimerEvent: {}
+[204.739237] (-) TimerEvent: {}
+[204.839435] (-) TimerEvent: {}
+[204.939619] (-) TimerEvent: {}
+[205.041247] (-) TimerEvent: {}
+[205.141488] (-) TimerEvent: {}
+[205.241969] (-) TimerEvent: {}
+[205.342413] (-) TimerEvent: {}
+[205.443258] (-) TimerEvent: {}
+[205.543501] (-) TimerEvent: {}
+[205.643705] (-) TimerEvent: {}
+[205.743995] (-) TimerEvent: {}
+[205.844228] (-) TimerEvent: {}
+[205.944405] (-) TimerEvent: {}
+[206.044580] (-) TimerEvent: {}
+[206.144754] (-) TimerEvent: {}
+[206.244928] (-) TimerEvent: {}
+[206.345115] (-) TimerEvent: {}
+[206.445312] (-) TimerEvent: {}
+[206.545485] (-) TimerEvent: {}
+[206.645703] (-) TimerEvent: {}
+[206.747270] (-) TimerEvent: {}
+[206.847515] (-) TimerEvent: {}
+[206.947722] (-) TimerEvent: {}
+[207.047950] (-) TimerEvent: {}
+[207.148164] (-) TimerEvent: {}
+[207.248391] (-) TimerEvent: {}
+[207.348607] (-) TimerEvent: {}
+[207.448815] (-) TimerEvent: {}
+[207.549062] (-) TimerEvent: {}
+[207.649324] (-) TimerEvent: {}
+[207.749684] (-) TimerEvent: {}
+[207.850426] (-) TimerEvent: {}
+[207.950661] (-) TimerEvent: {}
+[208.051347] (-) TimerEvent: {}
+[208.151543] (-) TimerEvent: {}
+[208.251745] (-) TimerEvent: {}
+[208.351993] (-) TimerEvent: {}
+[208.452256] (-) TimerEvent: {}
+[208.553386] (-) TimerEvent: {}
+[208.653579] (-) TimerEvent: {}
+[208.753803] (-) TimerEvent: {}
+[208.854026] (-) TimerEvent: {}
+[208.954246] (-) TimerEvent: {}
+[209.054691] (-) TimerEvent: {}
+[209.154924] (-) TimerEvent: {}
+[209.255230] (-) TimerEvent: {}
+[209.355595] (-) TimerEvent: {}
+[209.455864] (-) TimerEvent: {}
+[209.556118] (-) TimerEvent: {}
+[209.656369] (-) TimerEvent: {}
+[209.756659] (-) TimerEvent: {}
+[209.857099] (-) TimerEvent: {}
+[209.957566] (-) TimerEvent: {}
+[210.058049] (-) TimerEvent: {}
+[210.158243] (-) TimerEvent: {}
+[210.258434] (-) TimerEvent: {}
+[210.358990] (-) TimerEvent: {}
+[210.459229] (-) TimerEvent: {}
+[210.559444] (-) TimerEvent: {}
+[210.659625] (-) TimerEvent: {}
+[210.759809] (-) TimerEvent: {}
+[210.860124] (-) TimerEvent: {}
+[210.961230] (-) TimerEvent: {}
+[211.061441] (-) TimerEvent: {}
+[211.161683] (-) TimerEvent: {}
+[211.261891] (-) TimerEvent: {}
+[211.362246] (-) TimerEvent: {}
+[211.462616] (-) TimerEvent: {}
+[211.565272] (-) TimerEvent: {}
+[211.665520] (-) TimerEvent: {}
+[211.765723] (-) TimerEvent: {}
+[211.865969] (-) TimerEvent: {}
+[211.966232] (-) TimerEvent: {}
+[212.066469] (-) TimerEvent: {}
+[212.166726] (-) TimerEvent: {}
+[212.266982] (-) TimerEvent: {}
+[212.367285] (-) TimerEvent: {}
+[212.467494] (-) TimerEvent: {}
+[212.567747] (-) TimerEvent: {}
+[212.667956] (-) TimerEvent: {}
+[212.768198] (-) TimerEvent: {}
+[212.868402] (-) TimerEvent: {}
+[212.968601] (-) TimerEvent: {}
+[213.068822] (-) TimerEvent: {}
+[213.169235] (-) TimerEvent: {}
+[213.269762] (-) TimerEvent: {}
+[213.370255] (-) TimerEvent: {}
+[213.470710] (-) TimerEvent: {}
+[213.570908] (-) TimerEvent: {}
+[213.671207] (-) TimerEvent: {}
+[213.771557] (-) TimerEvent: {}
+[213.872026] (-) TimerEvent: {}
+[213.972274] (-) TimerEvent: {}
+[214.072546] (-) TimerEvent: {}
+[214.173474] (-) TimerEvent: {}
+[214.273678] (-) TimerEvent: {}
+[214.374137] (-) TimerEvent: {}
+[214.474536] (-) TimerEvent: {}
+[214.575117] (-) TimerEvent: {}
+[214.675317] (-) TimerEvent: {}
+[214.776035] (-) TimerEvent: {}
+[214.876264] (-) TimerEvent: {}
+[214.976904] (-) TimerEvent: {}
+[215.077090] (-) TimerEvent: {}
+[215.177620] (-) TimerEvent: {}
+[215.277829] (-) TimerEvent: {}
+[215.379356] (-) TimerEvent: {}
+[215.479547] (-) TimerEvent: {}
+[215.579952] (-) TimerEvent: {}
+[215.680142] (-) TimerEvent: {}
+[215.780372] (-) TimerEvent: {}
+[215.880931] (-) TimerEvent: {}
+[215.982561] (-) TimerEvent: {}
+[216.082768] (-) TimerEvent: {}
+[216.183006] (-) TimerEvent: {}
+[216.283253] (-) TimerEvent: {}
+[216.383534] (-) TimerEvent: {}
+[216.484250] (-) TimerEvent: {}
+[216.584463] (-) TimerEvent: {}
+[216.684683] (-) TimerEvent: {}
+[216.784999] (-) TimerEvent: {}
+[216.885339] (-) TimerEvent: {}
+[216.985681] (-) TimerEvent: {}
+[217.086012] (-) TimerEvent: {}
+[217.186628] (-) TimerEvent: {}
+[217.287085] (-) TimerEvent: {}
+[217.387348] (-) TimerEvent: {}
+[217.487694] (-) TimerEvent: {}
+[217.588922] (-) TimerEvent: {}
+[217.689136] (-) TimerEvent: {}
+[217.789395] (-) TimerEvent: {}
+[217.889569] (-) TimerEvent: {}
+[217.989764] (-) TimerEvent: {}
+[218.089963] (-) TimerEvent: {}
+[218.190245] (-) TimerEvent: {}
+[218.290459] (-) TimerEvent: {}
+[218.390654] (-) TimerEvent: {}
+[218.490836] (-) TimerEvent: {}
+[218.591042] (-) TimerEvent: {}
+[218.691275] (-) TimerEvent: {}
+[218.791609] (-) TimerEvent: {}
+[218.891785] (-) TimerEvent: {}
+[218.991960] (-) TimerEvent: {}
+[219.092264] (-) TimerEvent: {}
+[219.192520] (-) TimerEvent: {}
+[219.292746] (-) TimerEvent: {}
+[219.392940] (-) TimerEvent: {}
+[219.493509] (-) TimerEvent: {}
+[219.593717] (-) TimerEvent: {}
+[219.693922] (-) TimerEvent: {}
+[219.794128] (-) TimerEvent: {}
+[219.894352] (-) TimerEvent: {}
+[219.994527] (-) TimerEvent: {}
+[220.094705] (-) TimerEvent: {}
+[220.195003] (-) TimerEvent: {}
+[220.297246] (-) TimerEvent: {}
+[220.397436] (-) TimerEvent: {}
+[220.498242] (-) TimerEvent: {}
+[220.598441] (-) TimerEvent: {}
+[220.698634] (-) TimerEvent: {}
+[220.798844] (-) TimerEvent: {}
+[220.899319] (-) TimerEvent: {}
+[220.999927] (-) TimerEvent: {}
+[221.100167] (-) TimerEvent: {}
+[221.200443] (-) TimerEvent: {}
+[221.300655] (-) TimerEvent: {}
+[221.401430] (-) TimerEvent: {}
+[221.501660] (-) TimerEvent: {}
+[221.601835] (-) TimerEvent: {}
+[221.702255] (-) TimerEvent: {}
+[221.802462] (-) TimerEvent: {}
+[221.902649] (-) TimerEvent: {}
+[222.003298] (-) TimerEvent: {}
+[222.105242] (-) TimerEvent: {}
+[222.205434] (-) TimerEvent: {}
+[222.305621] (-) TimerEvent: {}
+[222.405829] (-) TimerEvent: {}
+[222.506014] (-) TimerEvent: {}
+[222.606421] (-) TimerEvent: {}
+[222.706603] (-) TimerEvent: {}
+[222.806913] (-) TimerEvent: {}
+[222.907270] (-) TimerEvent: {}
+[223.007706] (-) TimerEvent: {}
+[223.107933] (-) TimerEvent: {}
+[223.208168] (-) TimerEvent: {}
+[223.308471] (-) TimerEvent: {}
+[223.408661] (-) TimerEvent: {}
+[223.508867] (-) TimerEvent: {}
+[223.609048] (-) TimerEvent: {}
+[223.709502] (-) TimerEvent: {}
+[223.809690] (-) TimerEvent: {}
+[223.909905] (-) TimerEvent: {}
+[224.010097] (-) TimerEvent: {}
+[224.110223] (-) TimerEvent: {}
+[224.210395] (-) TimerEvent: {}
+[224.310581] (-) TimerEvent: {}
+[224.410757] (-) TimerEvent: {}
+[224.510932] (-) TimerEvent: {}
+[224.611101] (-) TimerEvent: {}
+[224.711236] (-) TimerEvent: {}
+[224.811593] (-) TimerEvent: {}
+[224.911940] (-) TimerEvent: {}
+[225.012535] (-) TimerEvent: {}
+[225.112893] (-) TimerEvent: {}
+[225.213226] (-) TimerEvent: {}
+[225.313671] (-) TimerEvent: {}
+[225.413879] (-) TimerEvent: {}
+[225.514363] (-) TimerEvent: {}
+[225.614690] (-) TimerEvent: {}
+[225.716470] (-) TimerEvent: {}
+[225.816646] (-) TimerEvent: {}
+[225.916841] (-) TimerEvent: {}
+[226.017055] (-) TimerEvent: {}
+[226.117259] (-) TimerEvent: {}
+[226.217467] (-) TimerEvent: {}
+[226.317662] (-) TimerEvent: {}
+[226.417855] (-) TimerEvent: {}
+[226.518059] (-) TimerEvent: {}
+[226.618317] (-) TimerEvent: {}
+[226.719013] (-) TimerEvent: {}
+[226.819413] (-) TimerEvent: {}
+[226.919720] (-) TimerEvent: {}
+[227.019917] (-) TimerEvent: {}
+[227.120110] (-) TimerEvent: {}
+[227.220311] (-) TimerEvent: {}
+[227.320591] (-) TimerEvent: {}
+[227.420854] (-) TimerEvent: {}
+[227.521099] (-) TimerEvent: {}
+[227.621304] (-) TimerEvent: {}
+[227.721482] (-) TimerEvent: {}
+[227.821681] (-) TimerEvent: {}
+[227.921851] (-) TimerEvent: {}
+[228.022018] (-) TimerEvent: {}
+[228.122254] (-) TimerEvent: {}
+[228.222489] (-) TimerEvent: {}
+[228.322670] (-) TimerEvent: {}
+[228.422883] (-) TimerEvent: {}
+[228.524231] (-) TimerEvent: {}
+[228.624417] (-) TimerEvent: {}
+[228.724599] (-) TimerEvent: {}
+[228.824773] (-) TimerEvent: {}
+[228.924960] (-) TimerEvent: {}
+[229.025129] (-) TimerEvent: {}
+[229.125313] (-) TimerEvent: {}
+[229.225480] (-) TimerEvent: {}
+[229.325647] (-) TimerEvent: {}
+[229.425827] (-) TimerEvent: {}
+[229.526028] (-) TimerEvent: {}
+[229.627710] (-) TimerEvent: {}
+[229.727949] (-) TimerEvent: {}
+[229.828219] (-) TimerEvent: {}
+[229.928418] (-) TimerEvent: {}
+[230.028617] (-) TimerEvent: {}
+[230.128805] (-) TimerEvent: {}
+[230.229027] (-) TimerEvent: {}
+[230.329249] (-) TimerEvent: {}
+[230.429462] (-) TimerEvent: {}
+[230.529660] (-) TimerEvent: {}
+[230.631240] (-) TimerEvent: {}
+[230.731479] (-) TimerEvent: {}
+[230.831709] (-) TimerEvent: {}
+[230.931935] (-) TimerEvent: {}
+[231.032164] (-) TimerEvent: {}
+[231.132380] (-) TimerEvent: {}
+[231.232591] (-) TimerEvent: {}
+[231.332798] (-) TimerEvent: {}
+[231.433003] (-) TimerEvent: {}
+[231.533317] (-) TimerEvent: {}
+[231.634780] (-) TimerEvent: {}
+[231.735005] (-) TimerEvent: {}
+[231.835258] (-) TimerEvent: {}
+[231.935501] (-) TimerEvent: {}
+[232.035780] (-) TimerEvent: {}
+[232.136026] (-) TimerEvent: {}
+[232.236216] (-) TimerEvent: {}
+[232.336409] (-) TimerEvent: {}
+[232.436798] (-) TimerEvent: {}
+[232.537033] (-) TimerEvent: {}
+[232.637242] (-) TimerEvent: {}
+[232.737639] (-) TimerEvent: {}
+[232.837888] (-) TimerEvent: {}
+[232.938095] (-) TimerEvent: {}
+[233.038355] (-) TimerEvent: {}
+[233.138576] (-) TimerEvent: {}
+[233.238772] (-) TimerEvent: {}
+[233.338968] (-) TimerEvent: {}
+[233.439208] (-) TimerEvent: {}
+[233.540222] (-) TimerEvent: {}
+[233.640470] (-) TimerEvent: {}
+[233.741239] (-) TimerEvent: {}
+[233.841453] (-) TimerEvent: {}
+[233.941671] (-) TimerEvent: {}
+[234.041874] (-) TimerEvent: {}
+[234.142042] (-) TimerEvent: {}
+[234.242228] (-) TimerEvent: {}
+[234.342397] (-) TimerEvent: {}
+[234.442573] (-) TimerEvent: {}
+[234.542766] (-) TimerEvent: {}
+[234.642952] (-) TimerEvent: {}
+[234.743123] (-) TimerEvent: {}
+[234.843328] (-) TimerEvent: {}
+[234.943515] (-) TimerEvent: {}
+[235.043691] (-) TimerEvent: {}
+[235.143862] (-) TimerEvent: {}
+[235.244057] (-) TimerEvent: {}
+[235.344297] (-) TimerEvent: {}
+[235.444715] (-) TimerEvent: {}
+[235.544885] (-) TimerEvent: {}
+[235.645077] (-) TimerEvent: {}
+[235.745315] (-) TimerEvent: {}
+[235.845553] (-) TimerEvent: {}
+[235.945747] (-) TimerEvent: {}
+[236.045937] (-) TimerEvent: {}
+[236.146110] (-) TimerEvent: {}
+[236.246294] (-) TimerEvent: {}
+[236.346464] (-) TimerEvent: {}
+[236.446635] (-) TimerEvent: {}
+[236.546807] (-) TimerEvent: {}
+[236.647003] (-) TimerEvent: {}
+[236.748228] (-) TimerEvent: {}
+[236.848418] (-) TimerEvent: {}
+[236.948603] (-) TimerEvent: {}
+[237.048822] (-) TimerEvent: {}
+[237.149022] (-) TimerEvent: {}
+[237.249234] (-) TimerEvent: {}
+[237.349375] (-) TimerEvent: {}
+[237.449643] (-) TimerEvent: {}
+[237.549857] (-) TimerEvent: {}
+[237.650041] (-) TimerEvent: {}
+[237.750360] (-) TimerEvent: {}
+[237.850566] (-) TimerEvent: {}
+[237.950944] (-) TimerEvent: {}
+[238.051248] (-) TimerEvent: {}
+[238.152082] (-) TimerEvent: {}
+[238.252381] (-) TimerEvent: {}
+[238.352680] (-) TimerEvent: {}
+[238.452980] (-) TimerEvent: {}
+[238.553247] (-) TimerEvent: {}
+[238.653797] (-) TimerEvent: {}
+[238.754051] (-) TimerEvent: {}
+[238.854432] (-) TimerEvent: {}
+[238.954676] (-) TimerEvent: {}
+[239.054873] (-) TimerEvent: {}
+[239.155091] (-) TimerEvent: {}
+[239.255338] (-) TimerEvent: {}
+[239.355584] (-) TimerEvent: {}
+[239.455807] (-) TimerEvent: {}
+[239.556429] (-) TimerEvent: {}
+[239.656763] (-) TimerEvent: {}
+[239.759460] (-) TimerEvent: {}
+[239.859653] (-) TimerEvent: {}
+[239.959837] (-) TimerEvent: {}
+[240.060029] (-) TimerEvent: {}
+[240.160238] (-) TimerEvent: {}
+[240.260441] (-) TimerEvent: {}
+[240.360628] (-) TimerEvent: {}
+[240.460814] (-) TimerEvent: {}
+[240.561019] (-) TimerEvent: {}
+[240.661246] (-) TimerEvent: {}
+[240.761460] (-) TimerEvent: {}
+[240.861650] (-) TimerEvent: {}
+[240.961848] (-) TimerEvent: {}
+[241.062050] (-) TimerEvent: {}
+[241.162237] (-) TimerEvent: {}
+[241.262427] (-) TimerEvent: {}
+[241.362663] (-) TimerEvent: {}
+[241.462898] (-) TimerEvent: {}
+[241.563120] (-) TimerEvent: {}
+[241.663345] (-) TimerEvent: {}
+[241.763538] (-) TimerEvent: {}
+[241.863985] (-) TimerEvent: {}
+[241.964215] (-) TimerEvent: {}
+[242.064716] (-) TimerEvent: {}
+[242.166247] (-) TimerEvent: {}
+[242.266466] (-) TimerEvent: {}
+[242.366669] (-) TimerEvent: {}
+[242.466867] (-) TimerEvent: {}
+[242.567108] (-) TimerEvent: {}
+[242.669168] (-) TimerEvent: {}
+[242.769878] (-) TimerEvent: {}
+[242.870105] (-) TimerEvent: {}
+[242.970321] (-) TimerEvent: {}
+[243.070731] (-) TimerEvent: {}
+[243.170957] (-) TimerEvent: {}
+[243.271281] (-) TimerEvent: {}
+[243.371700] (-) TimerEvent: {}
+[243.472130] (-) TimerEvent: {}
+[243.572392] (-) TimerEvent: {}
+[243.672767] (-) TimerEvent: {}
+[243.771028] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/action_request__type_support.cpp.o\n'}
+[243.773245] (-) TimerEvent: {}
+[243.873428] (-) TimerEvent: {}
+[243.974370] (-) TimerEvent: {}
+[244.074589] (-) TimerEvent: {}
+[244.174796] (-) TimerEvent: {}
+[244.275014] (-) TimerEvent: {}
+[244.327849] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/actuator_armed__type_support.cpp.o\n'}
+[244.377273] (-) TimerEvent: {}
+[244.477496] (-) TimerEvent: {}
+[244.577956] (-) TimerEvent: {}
+[244.678160] (-) TimerEvent: {}
+[244.778458] (-) TimerEvent: {}
+[244.878677] (-) TimerEvent: {}
+[244.881922] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/actuator_controls_status__type_support.cpp.o\n'}
+[244.978780] (-) TimerEvent: {}
+[245.078973] (-) TimerEvent: {}
+[245.179166] (-) TimerEvent: {}
+[245.279467] (-) TimerEvent: {}
+[245.379643] (-) TimerEvent: {}
+[245.413124] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/actuator_motors__type_support.cpp.o\n'}
+[245.479739] (-) TimerEvent: {}
+[245.580033] (-) TimerEvent: {}
+[245.680697] (-) TimerEvent: {}
+[245.781137] (-) TimerEvent: {}
+[245.882258] (-) TimerEvent: {}
+[245.925411] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/actuator_outputs__type_support.cpp.o\n'}
+[245.983298] (-) TimerEvent: {}
+[246.083643] (-) TimerEvent: {}
+[246.184109] (-) TimerEvent: {}
+[246.284344] (-) TimerEvent: {}
+[246.385268] (-) TimerEvent: {}
+[246.454096] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/actuator_servos__type_support.cpp.o\n'}
+[246.486093] (-) TimerEvent: {}
+[246.586468] (-) TimerEvent: {}
+[246.687263] (-) TimerEvent: {}
+[246.787832] (-) TimerEvent: {}
+[246.888290] (-) TimerEvent: {}
+[246.965283] (px4_msgs) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/actuator_servos_trim__type_support.cpp.o\n'}
+[246.988661] (-) TimerEvent: {}
+[247.088909] (-) TimerEvent: {}
+[247.189672] (-) TimerEvent: {}
+[247.290260] (-) TimerEvent: {}
+[247.390601] (-) TimerEvent: {}
+[247.484202] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/actuator_test__type_support.cpp.o\n'}
+[247.490724] (-) TimerEvent: {}
+[247.590931] (-) TimerEvent: {}
+[247.691127] (-) TimerEvent: {}
+[247.791324] (-) TimerEvent: {}
+[247.891517] (-) TimerEvent: {}
+[247.991730] (-) TimerEvent: {}
+[248.019047] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/adc_report__type_support.cpp.o\n'}
+[248.091821] (-) TimerEvent: {}
+[248.192257] (-) TimerEvent: {}
+[248.292701] (-) TimerEvent: {}
+[248.393083] (-) TimerEvent: {}
+[248.493403] (-) TimerEvent: {}
+[248.570871] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/airspeed__type_support.cpp.o\n'}
+[248.593511] (-) TimerEvent: {}
+[248.693708] (-) TimerEvent: {}
+[248.795285] (-) TimerEvent: {}
+[248.895659] (-) TimerEvent: {}
+[248.996014] (-) TimerEvent: {}
+[249.059054] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/airspeed_validated__type_support.cpp.o\n'}
+[249.096115] (-) TimerEvent: {}
+[249.196374] (-) TimerEvent: {}
+[249.296589] (-) TimerEvent: {}
+[249.396842] (-) TimerEvent: {}
+[249.497342] (-) TimerEvent: {}
+[249.562968] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/airspeed_wind__type_support.cpp.o\n'}
+[249.597919] (-) TimerEvent: {}
+[249.698631] (-) TimerEvent: {}
+[249.799267] (-) TimerEvent: {}
+[249.899468] (-) TimerEvent: {}
+[249.999656] (-) TimerEvent: {}
+[250.082509] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/arming_check_reply__type_support.cpp.o\n'}
+[250.099794] (-) TimerEvent: {}
+[250.200273] (-) TimerEvent: {}
+[250.300484] (-) TimerEvent: {}
+[250.400752] (-) TimerEvent: {}
+[250.501152] (-) TimerEvent: {}
+[250.601499] (-) TimerEvent: {}
+[250.629233] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/arming_check_request__type_support.cpp.o\n'}
+[250.701628] (-) TimerEvent: {}
+[250.803268] (-) TimerEvent: {}
+[250.903499] (-) TimerEvent: {}
+[251.003719] (-) TimerEvent: {}
+[251.103950] (-) TimerEvent: {}
+[251.165586] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/autotune_attitude_control_status__type_support.cpp.o\n'}
+[251.204060] (-) TimerEvent: {}
+[251.304265] (-) TimerEvent: {}
+[251.404492] (-) TimerEvent: {}
+[251.504717] (-) TimerEvent: {}
+[251.604933] (-) TimerEvent: {}
+[251.699639] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/battery_info__type_support.cpp.o\n'}
+[251.705291] (-) TimerEvent: {}
+[251.805521] (-) TimerEvent: {}
+[251.906633] (-) TimerEvent: {}
+[252.006854] (-) TimerEvent: {}
+[252.107246] (-) TimerEvent: {}
+[252.195698] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/battery_status__type_support.cpp.o\n'}
+[252.207360] (-) TimerEvent: {}
+[252.307946] (-) TimerEvent: {}
+[252.408154] (-) TimerEvent: {}
+[252.508478] (-) TimerEvent: {}
+[252.608871] (-) TimerEvent: {}
+[252.709094] (-) TimerEvent: {}
+[252.751757] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/button_event__type_support.cpp.o\n'}
+[252.809247] (-) TimerEvent: {}
+[252.910088] (-) TimerEvent: {}
+[253.010314] (-) TimerEvent: {}
+[253.110528] (-) TimerEvent: {}
+[253.210737] (-) TimerEvent: {}
+[253.241225] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/camera_capture__type_support.cpp.o\n'}
+[253.311236] (-) TimerEvent: {}
+[253.411473] (-) TimerEvent: {}
+[253.512905] (-) TimerEvent: {}
+[253.613299] (-) TimerEvent: {}
+[253.713562] (-) TimerEvent: {}
+[253.748205] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/camera_status__type_support.cpp.o\n'}
+[253.813677] (-) TimerEvent: {}
+[253.916412] (-) TimerEvent: {}
+[254.016768] (-) TimerEvent: {}
+[254.117125] (-) TimerEvent: {}
+[254.217508] (-) TimerEvent: {}
+[254.252533] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/camera_trigger__type_support.cpp.o\n'}
+[254.317613] (-) TimerEvent: {}
+[254.417858] (-) TimerEvent: {}
+[254.518136] (-) TimerEvent: {}
+[254.618494] (-) TimerEvent: {}
+[254.719450] (-) TimerEvent: {}
+[254.763198] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/can_interface_status__type_support.cpp.o\n'}
+[254.821159] (-) TimerEvent: {}
+[254.921411] (-) TimerEvent: {}
+[255.021626] (-) TimerEvent: {}
+[255.121853] (-) TimerEvent: {}
+[255.222060] (-) TimerEvent: {}
+[255.266990] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/cellular_status__type_support.cpp.o\n'}
+[255.322167] (-) TimerEvent: {}
+[255.423259] (-) TimerEvent: {}
+[255.523454] (-) TimerEvent: {}
+[255.623671] (-) TimerEvent: {}
+[255.724161] (-) TimerEvent: {}
+[255.794868] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/collision_constraints__type_support.cpp.o\n'}
+[255.824231] (-) TimerEvent: {}
+[255.925813] (-) TimerEvent: {}
+[256.026479] (-) TimerEvent: {}
+[256.126669] (-) TimerEvent: {}
+[256.226853] (-) TimerEvent: {}
+[256.327031] (-) TimerEvent: {}
+[256.335476] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/config_overrides__type_support.cpp.o\n'}
+[256.427412] (-) TimerEvent: {}
+[256.527714] (-) TimerEvent: {}
+[256.627912] (-) TimerEvent: {}
+[256.728218] (-) TimerEvent: {}
+[256.828669] (-) TimerEvent: {}
+[256.832705] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/control_allocator_status__type_support.cpp.o\n'}
+[256.929060] (-) TimerEvent: {}
+[257.029484] (-) TimerEvent: {}
+[257.129913] (-) TimerEvent: {}
+[257.230207] (-) TimerEvent: {}
+[257.331265] (-) TimerEvent: {}
+[257.359908] (px4_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/cpuload__type_support.cpp.o\n'}
+[257.431382] (-) TimerEvent: {}
+[257.531608] (-) TimerEvent: {}
+[257.632768] (-) TimerEvent: {}
+[257.733038] (-) TimerEvent: {}
+[257.833289] (-) TimerEvent: {}
+[257.841582] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/dataman_request__type_support.cpp.o\n'}
+[257.933776] (-) TimerEvent: {}
+[258.034020] (-) TimerEvent: {}
+[258.134326] (-) TimerEvent: {}
+[258.234603] (-) TimerEvent: {}
+[258.319030] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/dataman_response__type_support.cpp.o\n'}
+[258.334715] (-) TimerEvent: {}
+[258.435065] (-) TimerEvent: {}
+[258.535503] (-) TimerEvent: {}
+[258.635745] (-) TimerEvent: {}
+[258.735984] (-) TimerEvent: {}
+[258.799507] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/debug_array__type_support.cpp.o\n'}
+[258.836103] (-) TimerEvent: {}
+[258.936337] (-) TimerEvent: {}
+[259.036574] (-) TimerEvent: {}
+[259.136832] (-) TimerEvent: {}
+[259.237257] (-) TimerEvent: {}
+[259.290423] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/debug_key_value__type_support.cpp.o\n'}
+[259.337376] (-) TimerEvent: {}
+[259.437585] (-) TimerEvent: {}
+[259.537777] (-) TimerEvent: {}
+[259.637967] (-) TimerEvent: {}
+[259.740548] (-) TimerEvent: {}
+[259.762137] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/debug_value__type_support.cpp.o\n'}
+[259.838287] (-) TimerEvent: {}
+[259.938580] (-) TimerEvent: {}
+[260.038816] (-) TimerEvent: {}
+[260.139035] (-) TimerEvent: {}
+[260.213549] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/debug_vect__type_support.cpp.o\n'}
+[260.239124] (-) TimerEvent: {}
+[260.339377] (-) TimerEvent: {}
+[260.439663] (-) TimerEvent: {}
+[260.539917] (-) TimerEvent: {}
+[260.640103] (-) TimerEvent: {}
+[260.690692] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/device_information__type_support.cpp.o\n'}
+[260.740273] (-) TimerEvent: {}
+[260.840539] (-) TimerEvent: {}
+[260.940777] (-) TimerEvent: {}
+[261.040962] (-) TimerEvent: {}
+[261.141158] (-) TimerEvent: {}
+[261.180354] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/differential_pressure__type_support.cpp.o\n'}
+[261.241232] (-) TimerEvent: {}
+[261.341436] (-) TimerEvent: {}
+[261.441696] (-) TimerEvent: {}
+[261.541888] (-) TimerEvent: {}
+[261.626448] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/distance_sensor__type_support.cpp.o\n'}
+[261.641988] (-) TimerEvent: {}
+[261.742221] (-) TimerEvent: {}
+[261.842415] (-) TimerEvent: {}
+[261.942604] (-) TimerEvent: {}
+[262.042841] (-) TimerEvent: {}
+[262.093751] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/distance_sensor_mode_change_request__type_support.cpp.o\n'}
+[262.144001] (-) TimerEvent: {}
+[262.244213] (-) TimerEvent: {}
+[262.344412] (-) TimerEvent: {}
+[262.444613] (-) TimerEvent: {}
+[262.544824] (-) TimerEvent: {}
+[262.569611] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/dronecan_node_status__type_support.cpp.o\n'}
+[262.644921] (-) TimerEvent: {}
+[262.745110] (-) TimerEvent: {}
+[262.845316] (-) TimerEvent: {}
+[262.945506] (-) TimerEvent: {}
+[263.045702] (-) TimerEvent: {}
+[263.053538] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/ekf2_timestamps__type_support.cpp.o\n'}
+[263.145818] (-) TimerEvent: {}
+[263.246032] (-) TimerEvent: {}
+[263.346359] (-) TimerEvent: {}
+[263.447360] (-) TimerEvent: {}
+[263.517913] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/esc_report__type_support.cpp.o\n'}
+[263.547496] (-) TimerEvent: {}
+[263.647772] (-) TimerEvent: {}
+[263.748048] (-) TimerEvent: {}
+[263.848517] (-) TimerEvent: {}
+[263.948818] (-) TimerEvent: {}
+[264.000945] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/esc_status__type_support.cpp.o\n'}
+[264.048956] (-) TimerEvent: {}
+[264.149359] (-) TimerEvent: {}
+[264.249560] (-) TimerEvent: {}
+[264.349813] (-) TimerEvent: {}
+[264.450037] (-) TimerEvent: {}
+[264.520314] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_aid_source1d__type_support.cpp.o\n'}
+[264.550221] (-) TimerEvent: {}
+[264.650459] (-) TimerEvent: {}
+[264.751283] (-) TimerEvent: {}
+[264.851492] (-) TimerEvent: {}
+[264.952271] (-) TimerEvent: {}
+[264.996032] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_aid_source2d__type_support.cpp.o\n'}
+[265.052846] (-) TimerEvent: {}
+[265.153074] (-) TimerEvent: {}
+[265.253274] (-) TimerEvent: {}
+[265.353605] (-) TimerEvent: {}
+[265.454584] (-) TimerEvent: {}
+[265.555463] (-) TimerEvent: {}
+[265.560535] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_aid_source3d__type_support.cpp.o\n'}
+[265.655611] (-) TimerEvent: {}
+[265.755928] (-) TimerEvent: {}
+[265.856205] (-) TimerEvent: {}
+[265.956449] (-) TimerEvent: {}
+[266.056687] (-) TimerEvent: {}
+[266.130610] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_bias__type_support.cpp.o\n'}
+[266.156787] (-) TimerEvent: {}
+[266.257802] (-) TimerEvent: {}
+[266.358704] (-) TimerEvent: {}
+[266.459131] (-) TimerEvent: {}
+[266.559335] (-) TimerEvent: {}
+[266.659661] (-) TimerEvent: {}
+[266.659964] (px4_msgs) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_bias3d__type_support.cpp.o\n'}
+[266.760006] (-) TimerEvent: {}
+[266.860226] (-) TimerEvent: {}
+[266.960555] (-) TimerEvent: {}
+[267.060748] (-) TimerEvent: {}
+[267.161390] (-) TimerEvent: {}
+[267.217282] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_event_flags__type_support.cpp.o\n'}
+[267.261566] (-) TimerEvent: {}
+[267.361849] (-) TimerEvent: {}
+[267.462074] (-) TimerEvent: {}
+[267.565240] (-) TimerEvent: {}
+[267.665436] (-) TimerEvent: {}
+[267.713901] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_gps_status__type_support.cpp.o\n'}
+[267.767245] (-) TimerEvent: {}
+[267.867497] (-) TimerEvent: {}
+[267.968241] (-) TimerEvent: {}
+[268.068456] (-) TimerEvent: {}
+[268.168721] (-) TimerEvent: {}
+[268.206449] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_innovations__type_support.cpp.o\n'}
+[268.268808] (-) TimerEvent: {}
+[268.369032] (-) TimerEvent: {}
+[268.469299] (-) TimerEvent: {}
+[268.570241] (-) TimerEvent: {}
+[268.670443] (-) TimerEvent: {}
+[268.770651] (-) TimerEvent: {}
+[268.790032] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_selector_status__type_support.cpp.o\n'}
+[268.870787] (-) TimerEvent: {}
+[268.971013] (-) TimerEvent: {}
+[269.071682] (-) TimerEvent: {}
+[269.171932] (-) TimerEvent: {}
+[269.272324] (-) TimerEvent: {}
+[269.372748] (-) TimerEvent: {}
+[269.418812] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_sensor_bias__type_support.cpp.o\n'}
+[269.472853] (-) TimerEvent: {}
+[269.573091] (-) TimerEvent: {}
+[269.673378] (-) TimerEvent: {}
+[269.773589] (-) TimerEvent: {}
+[269.873993] (-) TimerEvent: {}
+[269.974440] (-) TimerEvent: {}
+[270.047726] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_states__type_support.cpp.o\n'}
+[270.075127] (-) TimerEvent: {}
+[270.175343] (-) TimerEvent: {}
+[270.275535] (-) TimerEvent: {}
+[270.375770] (-) TimerEvent: {}
+[270.475941] (-) TimerEvent: {}
+[270.576125] (-) TimerEvent: {}
+[270.614554] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_status__type_support.cpp.o\n'}
+[270.676240] (-) TimerEvent: {}
+[270.776449] (-) TimerEvent: {}
+[270.876781] (-) TimerEvent: {}
+[270.976975] (-) TimerEvent: {}
+[271.077203] (-) TimerEvent: {}
+[271.157986] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/estimator_status_flags__type_support.cpp.o\n'}
+[271.177233] (-) TimerEvent: {}
+[271.277412] (-) TimerEvent: {}
+[271.377606] (-) TimerEvent: {}
+[271.477811] (-) TimerEvent: {}
+[271.578005] (-) TimerEvent: {}
+[271.678897] (-) TimerEvent: {}
+[271.701470] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/event__type_support.cpp.o\n'}
+[271.780139] (-) TimerEvent: {}
+[271.880349] (-) TimerEvent: {}
+[271.981206] (-) TimerEvent: {}
+[272.081428] (-) TimerEvent: {}
+[272.181638] (-) TimerEvent: {}
+[272.252114] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/failsafe_flags__type_support.cpp.o\n'}
+[272.283252] (-) TimerEvent: {}
+[272.383589] (-) TimerEvent: {}
+[272.483938] (-) TimerEvent: {}
+[272.584209] (-) TimerEvent: {}
+[272.684453] (-) TimerEvent: {}
+[272.761994] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/failure_detector_status__type_support.cpp.o\n'}
+[272.784585] (-) TimerEvent: {}
+[272.884828] (-) TimerEvent: {}
+[272.985194] (-) TimerEvent: {}
+[273.085450] (-) TimerEvent: {}
+[273.185657] (-) TimerEvent: {}
+[273.286055] (-) TimerEvent: {}
+[273.289937] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/figure_eight_status__type_support.cpp.o\n'}
+[273.386260] (-) TimerEvent: {}
+[273.486873] (-) TimerEvent: {}
+[273.587156] (-) TimerEvent: {}
+[273.687530] (-) TimerEvent: {}
+[273.787752] (-) TimerEvent: {}
+[273.791763] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/fixed_wing_lateral_guidance_status__type_support.cpp.o\n'}
+[273.888368] (-) TimerEvent: {}
+[273.988753] (-) TimerEvent: {}
+[274.089089] (-) TimerEvent: {}
+[274.189484] (-) TimerEvent: {}
+[274.289788] (-) TimerEvent: {}
+[274.292577] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/fixed_wing_lateral_setpoint__type_support.cpp.o\n'}
+[274.389890] (-) TimerEvent: {}
+[274.490080] (-) TimerEvent: {}
+[274.590393] (-) TimerEvent: {}
+[274.690912] (-) TimerEvent: {}
+[274.791983] (-) TimerEvent: {}
+[274.803419] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/fixed_wing_lateral_status__type_support.cpp.o\n'}
+[274.892089] (-) TimerEvent: {}
+[274.992298] (-) TimerEvent: {}
+[275.092590] (-) TimerEvent: {}
+[275.192833] (-) TimerEvent: {}
+[275.280161] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/fixed_wing_longitudinal_setpoint__type_support.cpp.o\n'}
+[275.292942] (-) TimerEvent: {}
+[275.393131] (-) TimerEvent: {}
+[275.493495] (-) TimerEvent: {}
+[275.593682] (-) TimerEvent: {}
+[275.693906] (-) TimerEvent: {}
+[275.755927] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/fixed_wing_runway_control__type_support.cpp.o\n'}
+[275.794001] (-) TimerEvent: {}
+[275.894197] (-) TimerEvent: {}
+[275.994395] (-) TimerEvent: {}
+[276.094581] (-) TimerEvent: {}
+[276.194767] (-) TimerEvent: {}
+[276.225015] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/flight_phase_estimation__type_support.cpp.o\n'}
+[276.294915] (-) TimerEvent: {}
+[276.395305] (-) TimerEvent: {}
+[276.495986] (-) TimerEvent: {}
+[276.596213] (-) TimerEvent: {}
+[276.696547] (-) TimerEvent: {}
+[276.751954] (px4_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/follow_target__type_support.cpp.o\n'}
+[276.796686] (-) TimerEvent: {}
+[276.896973] (-) TimerEvent: {}
+[276.997243] (-) TimerEvent: {}
+[277.097527] (-) TimerEvent: {}
+[277.198390] (-) TimerEvent: {}
+[277.230168] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/follow_target_estimator__type_support.cpp.o\n'}
+[277.298595] (-) TimerEvent: {}
+[277.398887] (-) TimerEvent: {}
+[277.499465] (-) TimerEvent: {}
+[277.599715] (-) TimerEvent: {}
+[277.699947] (-) TimerEvent: {}
+[277.800150] (-) TimerEvent: {}
+[277.820645] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/follow_target_status__type_support.cpp.o\n'}
+[277.900278] (-) TimerEvent: {}
+[278.000926] (-) TimerEvent: {}
+[278.101214] (-) TimerEvent: {}
+[278.201472] (-) TimerEvent: {}
+[278.301217] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/fuel_tank_status__type_support.cpp.o\n'}
+[278.302207] (-) TimerEvent: {}
+[278.402426] (-) TimerEvent: {}
+[278.504247] (-) TimerEvent: {}
+[278.604464] (-) TimerEvent: {}
+[278.704730] (-) TimerEvent: {}
+[278.804984] (-) TimerEvent: {}
+[278.824575] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gain_compression__type_support.cpp.o\n'}
+[278.905094] (-) TimerEvent: {}
+[279.005301] (-) TimerEvent: {}
+[279.105590] (-) TimerEvent: {}
+[279.205895] (-) TimerEvent: {}
+[279.306125] (-) TimerEvent: {}
+[279.406333] (-) TimerEvent: {}
+[279.409057] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/generator_status__type_support.cpp.o\n'}
+[279.506448] (-) TimerEvent: {}
+[279.606869] (-) TimerEvent: {}
+[279.707474] (-) TimerEvent: {}
+[279.807810] (-) TimerEvent: {}
+[279.908135] (-) TimerEvent: {}
+[279.983301] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/geofence_result__type_support.cpp.o\n'}
+[280.008248] (-) TimerEvent: {}
+[280.108444] (-) TimerEvent: {}
+[280.208660] (-) TimerEvent: {}
+[280.308929] (-) TimerEvent: {}
+[280.409161] (-) TimerEvent: {}
+[280.485715] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/geofence_status__type_support.cpp.o\n'}
+[280.509685] (-) TimerEvent: {}
+[280.610033] (-) TimerEvent: {}
+[280.710544] (-) TimerEvent: {}
+[280.810739] (-) TimerEvent: {}
+[280.910965] (-) TimerEvent: {}
+[281.011214] (-) TimerEvent: {}
+[281.026425] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_controls__type_support.cpp.o\n'}
+[281.111326] (-) TimerEvent: {}
+[281.211524] (-) TimerEvent: {}
+[281.311718] (-) TimerEvent: {}
+[281.411934] (-) TimerEvent: {}
+[281.512130] (-) TimerEvent: {}
+[281.530978] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_device_attitude_status__type_support.cpp.o\n'}
+[281.612267] (-) TimerEvent: {}
+[281.712536] (-) TimerEvent: {}
+[281.812787] (-) TimerEvent: {}
+[281.912982] (-) TimerEvent: {}
+[282.012588] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_device_information__type_support.cpp.o\n'}
+[282.013070] (-) TimerEvent: {}
+[282.113233] (-) TimerEvent: {}
+[282.213665] (-) TimerEvent: {}
+[282.313933] (-) TimerEvent: {}
+[282.416064] (-) TimerEvent: {}
+[282.516272] (-) TimerEvent: {}
+[282.556595] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_device_set_attitude__type_support.cpp.o\n'}
+[282.616367] (-) TimerEvent: {}
+[282.716588] (-) TimerEvent: {}
+[282.817284] (-) TimerEvent: {}
+[282.917491] (-) TimerEvent: {}
+[283.017682] (-) TimerEvent: {}
+[283.042522] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_manager_information__type_support.cpp.o\n'}
+[283.117787] (-) TimerEvent: {}
+[283.218222] (-) TimerEvent: {}
+[283.318785] (-) TimerEvent: {}
+[283.419267] (-) TimerEvent: {}
+[283.520297] (-) TimerEvent: {}
+[283.582766] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_manager_set_attitude__type_support.cpp.o\n'}
+[283.620629] (-) TimerEvent: {}
+[283.721146] (-) TimerEvent: {}
+[283.821411] (-) TimerEvent: {}
+[283.921656] (-) TimerEvent: {}
+[284.021851] (-) TimerEvent: {}
+[284.085997] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_manager_set_manual_control__type_support.cpp.o\n'}
+[284.121969] (-) TimerEvent: {}
+[284.222364] (-) TimerEvent: {}
+[284.322592] (-) TimerEvent: {}
+[284.422842] (-) TimerEvent: {}
+[284.523042] (-) TimerEvent: {}
+[284.547495] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gimbal_manager_status__type_support.cpp.o\n'}
+[284.623140] (-) TimerEvent: {}
+[284.723344] (-) TimerEvent: {}
+[284.823543] (-) TimerEvent: {}
+[284.923744] (-) TimerEvent: {}
+[285.023963] (-) TimerEvent: {}
+[285.036586] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/goto_setpoint__type_support.cpp.o\n'}
+[285.124067] (-) TimerEvent: {}
+[285.224236] (-) TimerEvent: {}
+[285.324426] (-) TimerEvent: {}
+[285.424624] (-) TimerEvent: {}
+[285.524817] (-) TimerEvent: {}
+[285.533566] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gpio_config__type_support.cpp.o\n'}
+[285.624925] (-) TimerEvent: {}
+[285.725255] (-) TimerEvent: {}
+[285.825471] (-) TimerEvent: {}
+[285.925750] (-) TimerEvent: {}
+[286.026090] (-) TimerEvent: {}
+[286.057405] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gpio_in__type_support.cpp.o\n'}
+[286.126208] (-) TimerEvent: {}
+[286.226406] (-) TimerEvent: {}
+[286.326640] (-) TimerEvent: {}
+[286.426880] (-) TimerEvent: {}
+[286.527151] (-) TimerEvent: {}
+[286.589538] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gpio_out__type_support.cpp.o\n'}
+[286.627249] (-) TimerEvent: {}
+[286.728434] (-) TimerEvent: {}
+[286.828721] (-) TimerEvent: {}
+[286.928968] (-) TimerEvent: {}
+[287.029184] (-) TimerEvent: {}
+[287.085943] (px4_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gpio_request__type_support.cpp.o\n'}
+[287.129258] (-) TimerEvent: {}
+[287.231097] (-) TimerEvent: {}
+[287.331338] (-) TimerEvent: {}
+[287.431557] (-) TimerEvent: {}
+[287.531779] (-) TimerEvent: {}
+[287.533821] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gps_dump__type_support.cpp.o\n'}
+[287.631906] (-) TimerEvent: {}
+[287.732125] (-) TimerEvent: {}
+[287.832348] (-) TimerEvent: {}
+[287.932722] (-) TimerEvent: {}
+[288.005949] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gps_inject_data__type_support.cpp.o\n'}
+[288.032839] (-) TimerEvent: {}
+[288.133066] (-) TimerEvent: {}
+[288.233535] (-) TimerEvent: {}
+[288.334553] (-) TimerEvent: {}
+[288.434816] (-) TimerEvent: {}
+[288.449361] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/gripper__type_support.cpp.o\n'}
+[288.535634] (-) TimerEvent: {}
+[288.635866] (-) TimerEvent: {}
+[288.736076] (-) TimerEvent: {}
+[288.836419] (-) TimerEvent: {}
+[288.877292] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/health_report__type_support.cpp.o\n'}
+[288.936622] (-) TimerEvent: {}
+[289.036943] (-) TimerEvent: {}
+[289.137137] (-) TimerEvent: {}
+[289.237364] (-) TimerEvent: {}
+[289.311823] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/heater_status__type_support.cpp.o\n'}
+[289.337707] (-) TimerEvent: {}
+[289.437932] (-) TimerEvent: {}
+[289.538138] (-) TimerEvent: {}
+[289.638471] (-) TimerEvent: {}
+[289.738902] (-) TimerEvent: {}
+[289.757971] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/home_position__type_support.cpp.o\n'}
+[289.839011] (-) TimerEvent: {}
+[289.939239] (-) TimerEvent: {}
+[290.041506] (-) TimerEvent: {}
+[290.141717] (-) TimerEvent: {}
+[290.242983] (-) TimerEvent: {}
+[290.243255] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/hover_thrust_estimate__type_support.cpp.o\n'}
+[290.343095] (-) TimerEvent: {}
+[290.444484] (-) TimerEvent: {}
+[290.544726] (-) TimerEvent: {}
+[290.645006] (-) TimerEvent: {}
+[290.745201] (-) TimerEvent: {}
+[290.763124] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/input_rc__type_support.cpp.o\n'}
+[290.845310] (-) TimerEvent: {}
+[290.945514] (-) TimerEvent: {}
+[291.045724] (-) TimerEvent: {}
+[291.146059] (-) TimerEvent: {}
+[291.213981] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/internal_combustion_engine_control__type_support.cpp.o\n'}
+[291.246668] (-) TimerEvent: {}
+[291.346883] (-) TimerEvent: {}
+[291.447083] (-) TimerEvent: {}
+[291.547286] (-) TimerEvent: {}
+[291.647554] (-) TimerEvent: {}
+[291.671974] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/internal_combustion_engine_status__type_support.cpp.o\n'}
+[291.747665] (-) TimerEvent: {}
+[291.847886] (-) TimerEvent: {}
+[291.948155] (-) TimerEvent: {}
+[292.048432] (-) TimerEvent: {}
+[292.121909] (px4_msgs) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/px4_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_msgs/msg/detail/iridiumsbd_status__type_support.cpp.o\n'}
+[292.148570] (-) TimerEvent: {}
+[292.248904] (-) TimerEvent: {}
