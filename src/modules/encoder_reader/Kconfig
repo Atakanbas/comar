@@ -1,0 +1,11 @@
+menuconfig MODULES_ENCODER_READER
+	bool "encoder_reader"
+	default n
+	---help---
+		Enable support for encoder_reader module that reads PWM input from AUX5 and converts to wheel encoder data
+
+
+
+
+
+

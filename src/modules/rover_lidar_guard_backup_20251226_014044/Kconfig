@@ -1,0 +1,11 @@
+menuconfig MODULES_ROVER_LIDAR_GUARD
+	bool "rover_lidar_guard"
+	default n
+	---help---
+		Enable support for Rover Lidar Guard module
+
+		Rover Lidar Guard provides lidar-based obstacle avoidance/guard system
+		for ground rovers. It subscribes to obstacle_distance uORB topic,
+		analyzes 6-sector obstacle data (180° FOV), and controls motor PWM and
+		GPIO outputs based on a state machine.
+

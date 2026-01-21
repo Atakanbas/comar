@@ -1,0 +1,185 @@
+module_name: Encoder Reader
+
+parameters:
+    - group: Encoder Reader
+      definitions:
+
+        ENC_PPR:
+            description:
+                short: Encoder pulses per revolution
+                long: |
+                    Number of pulses per revolution (PPR) of the encoder.
+                    This is used to convert frequency to angular velocity.
+                    For 1024 PPR encoder (single edge counting), set to 1024.
+                    For quadrature 4x counting, set to 4096 (1024 * 4).
+            type: float
+            default: 1024.0
+            min: 1.0
+            max: 10000.0
+
+        ENC_DIR:
+            description:
+                short: Encoder direction multiplier
+                long: |
+                    Direction multiplier for the encoder.
+                    +1 for forward rotation, -1 for reverse rotation.
+            type: int32
+            default: 1
+            min: -1
+            max: 1
+
+        ENC_TIMEOUT_MS:
+            description:
+                short: Encoder timeout (ms)
+                long: |
+                    Timeout in milliseconds. If no PWM input update is received
+                    within this time, the wheel speed will be set to zero.
+            type: int32
+            default: 200
+            min: 50
+            max: 5000
+
+        ENC_WHEEL_INDEX:
+            description:
+                short: Wheel index (0=right, 1=left)
+                long: |
+                    Wheel index in the wheel_encoders message.
+                    0 = right wheel, 1 = left wheel.
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        ENC_FILTER_ALPHA:
+            description:
+                short: EMA filter alpha (0..1)
+                long: |
+                    Exponential moving average (EMA) filter alpha value.
+                    Higher values (closer to 1) = less filtering, faster response.
+                    Lower values (closer to 0) = more filtering, smoother output.
+            type: float
+            default: 0.2
+            min: 0.0
+            max: 1.0
+
+        ENC_GEAR_RATIO:
+            description:
+                short: Gear ratio (motor to wheel)
+                long: |
+                    Gear ratio from motor to wheel.
+                    If encoder is on motor shaft: set to gear ratio (e.g., 100.0 for 100:1).
+                    If encoder is on wheel shaft: set to 1.0.
+                    Formula: omega_wheel = omega_motor / ENC_GEAR_RATIO
+            type: float
+            default: 100.0
+            min: 0.1
+            max: 1000.0
+
+        ENC_RADIUS_M:
+            description:
+                short: Wheel radius (meters)
+                long: |
+                    Wheel radius in meters.
+                    Used to convert angular velocity to linear velocity.
+                    Formula: v_m_s = omega_wheel * ENC_RADIUS_M
+            type: float
+            default: 0.05
+            min: 0.01
+            max: 1.0
+
+        ENC_WRAP_ANGLE:
+            description:
+                short: Wrap angle (0=disabled, 1=enabled)
+                long: |
+                    If enabled, wraps integrated angle to 0-2π range.
+                    Useful for odometry to prevent angle from growing unbounded.
+                    0 = disabled (angle keeps accumulating)
+                    1 = enabled (angle wraps to 0-2π)
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+        ENC_PULSE_MODE:
+            description:
+                short: Pulse mode (DEPRECATED - use ENC_QUAD_MODE instead)
+                long: |
+                    DEPRECATED: Use ENC_QUAD_MODE instead.
+                    Kept for backward compatibility.
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        ENC_MIN_EDGE_US:
+            description:
+                short: Minimum edge interval (microseconds)
+                long: |
+                    Minimum time between valid edges in microseconds.
+                    Edges arriving faster than this are considered glitches and ignored.
+                    Typical values: 50-200 us for fast encoders, 1000-5000 us for slow motors.
+            type: int32
+            default: 50
+            min: 10
+            max: 10000
+
+        ENC_QUAD_MODE:
+            description:
+                short: Quadrature mode (0=x1, 1=x2, 2=x4)
+                long: |
+                    Quadrature decoding mode:
+                    0 = A rising edge only (x1 resolution)
+                    1 = A both edges (x2 resolution)
+                    2 = A+B both edges, full quadrature (x4 resolution) [RECOMMENDED]
+                    CPR (counts per revolution) = ENC_PPR * multiplier
+            type: int32
+            default: 2
+            min: 0
+            max: 2
+
+        ENC_SWAP_AB:
+            description:
+                short: Swap A and B channels
+                long: |
+                    If enabled (1), swaps A and B channel inputs.
+                    Use this if encoder direction is inverted.
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        ENC_DIR_INV:
+            description:
+                short: Invert direction
+                long: |
+                    If enabled (1), inverts the detected direction.
+                    Use this if encoder rotates in opposite direction than expected.
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        ENC_RPM_ALPHA:
+            description:
+                short: RPM filter alpha (0..1)
+                long: |
+                    EMA filter alpha for RPM smoothing.
+                    Higher values = faster response, more noise.
+                    Lower values = smoother output, slower response.
+            type: float
+            default: 0.2
+            min: 0.0
+            max: 1.0
+
+        ENC_RPM_MAX:
+            description:
+                short: Maximum RPM clamp
+                long: |
+                    Maximum RPM value. Values above this are clamped.
+                    Prevents spikes from noise/glitches.
+                    Set to reasonable max for your motor (e.g., 6000 RPM).
+            type: float
+            default: 6000.0
+            min: 100.0
+            max: 100000.0
+

@@ -1,0 +1,108 @@
+module_name: Arduino Encoder I2C Reader
+
+parameters:
+    - group: Arduino Encoder I2C
+      definitions:
+          AENC_I2C_BUS:
+              description:
+                  short: I2C bus number
+                  long: |
+                      I2C bus that Arduino is connected to.
+                      Usually 1 for internal I2C bus.
+              type: int32
+              default: 1
+              min: 0
+              max: 3
+
+          AENC_I2C_ADDR:
+              description:
+                  short: Arduino I2C slave address
+                  long: |
+                      I2C address of Arduino slave device.
+                      Default is 0x2A (42 decimal) - MUST match Arduino code.
+              type: int32
+              default: 42
+              min: 1
+              max: 127
+
+          AENC_ENC_PPR:
+              description:
+                  short: Front encoder PPR (motor shaft)
+                  long: |
+                      Pulses per revolution of front encoder on motor shaft.
+                      Default 1024 PPR (quadrature x4 = 4096 counts/rev).
+              type: int32
+              default: 1024
+              min: 100
+              max: 10000
+
+          AENC_GEAR_RATIO:
+              description:
+                  short: Front motor gear ratio
+                  long: |
+                      Gear ratio between motor shaft and output shaft.
+                      Default 100:1 (motor turns 100x for 1 output turn).
+              type: int32
+              default: 100
+              min: 1
+              max: 1000
+
+          AENC_HALL_SPR:
+              description:
+                  short: Rear hall steps per wheel revolution
+                  long: |
+                      Number of hall sensor steps per complete rear wheel revolution.
+                      Calibrate using Arduino serial command (c30, done).
+                      Typical value: 260-265.
+              type: int32
+              default: 260
+              min: 10
+              max: 5000
+
+          AENC_REAR_RAD:
+              description:
+                  short: Rear wheel radius (m)
+                  long: |
+                      Radius of the rear wheel in meters.
+                      Used to convert hall steps to linear distance.
+                      Typical value: 0.26 m (26 cm diameter wheel).
+              type: float
+              default: 0.26
+              min: 0.01
+              max: 1.0
+              decimal: 3
+              unit: m
+
+          AENC_MAX_SPEED:
+              description:
+                  short: Max valid speed (m/s)
+                  long: |
+                      Maximum valid speed for data validation.
+                      Speed readings above this will be clamped.
+              type: float
+              default: 3.0
+              min: 0.5
+              max: 10.0
+              decimal: 1
+              unit: m/s
+
+          AENC_TIMEOUT_MS:
+              description:
+                  short: Data timeout (ms)
+                  long: |
+                      Time after which I2C data is considered stale.
+              type: int32
+              default: 500
+              min: 100
+              max: 5000
+              unit: ms
+
+          AENC_DEBUG:
+              description:
+                  short: Debug mode
+                  long: |
+                      Enable debug output (0=off, 1=on)
+              type: int32
+              default: 0
+              min: 0
+              max: 1

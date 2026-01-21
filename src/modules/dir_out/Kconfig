@@ -1,0 +1,17 @@
+menuconfig MODULES_DIR_OUT
+	bool "dir_out"
+	default n
+	---help---
+		Enable support for Direction Output module
+
+		Direction Output module converts RC input to PWM direction output
+		for ground rovers. It reads RC channels and outputs MAIN6 PWM
+		(motor speed) and AUX GPIO pins (direction, brake, steer).
+
+
+
+
+
+
+
+

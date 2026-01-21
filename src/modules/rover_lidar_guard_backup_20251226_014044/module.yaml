@@ -1,0 +1,172 @@
+module_name: Rover Lidar Guard
+
+parameters:
+    - group: Rover Lidar Guard
+      definitions:
+
+        RLG_ENABLE:
+            description:
+                short: Enable Rover Lidar Guard
+                long: |
+                    Enable/disable the Rover Lidar Guard module.
+                    0 = disabled, 1 = enabled
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_PWM_DRIVE_US:
+            description:
+                short: Motor PWM in DRIVE/AVOID mode
+                long: |
+                    Motor PWM value in microseconds when in DRIVE or AVOID state.
+                    Range: 800-2000 us
+            type: int32
+            default: 900
+            min: 800
+            max: 2000
+
+        RLG_PWM_STOP_US:
+            description:
+                short: Motor PWM in BRAKE/DISABLED mode
+                long: |
+                    Motor PWM value in microseconds when in BRAKE or DISABLED state.
+                    Range: 800-2000 us
+            type: int32
+            default: 800
+            min: 800
+            max: 2000
+
+        RLG_STOP_CM_CNT:
+            description:
+                short: Stop threshold for center sectors (cm)
+                long: |
+                    Distance threshold in centimeters for center sectors.
+                    If obstacle distance is below this value, state transitions to BRAKE.
+            type: int32
+            default: 120
+            min: 20
+            max: 1000
+
+        RLG_CLR_CM_CNT:
+            description:
+                short: Clear threshold for center sectors (cm)
+                long: |
+                    Distance threshold in centimeters for center sectors (hysteresis).
+                    If obstacle distance is above this value, state transitions from BRAKE to DRIVE.
+            type: int32
+            default: 250
+            min: 50
+            max: 2000
+
+        RLG_STOP_CM_SIDE:
+            description:
+                short: Side obstacle steer/avoid threshold (cm)
+                long: |
+                    Distance threshold in centimeters for side sectors.
+                    If obstacle distance is below this value, state transitions to AVOID (if mode enabled).
+            type: int32
+            default: 80
+            min: 20
+            max: 1000
+
+        RLG_TIMEOUT_MS:
+            description:
+                short: Obstacle data timeout (ms)
+                long: |
+                    Timeout in milliseconds for obstacle distance data.
+                    If exceeded, failsafe is triggered (if RLG_FAIL_NO_DATA=1).
+            type: int32
+            default: 200
+            min: 50
+            max: 5000
+
+        RLG_DEBOUNCE_MS:
+            description:
+                short: State transition debounce time (ms)
+                long: |
+                    Debounce time in milliseconds for state transitions.
+                    Prevents rapid state changes due to noise.
+            type: int32
+            default: 150
+            min: 0
+            max: 2000
+
+        RLG_FAIL_NO_DATA:
+            description:
+                short: Failsafe on no data timeout
+                long: |
+                    If set to 1, triggers BRAKE state when obstacle data timeout occurs.
+                    0 = ignore timeout, 1 = trigger failsafe
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+        RLG_DEBUG:
+            description:
+                short: Debug logs
+                long: |
+                    Enable debug logging.
+                    0 = off, 1 = on
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_MODE:
+            description:
+                short: Guard mode
+                long: |
+                    Guard mode selection.
+                    0 = straight+brake only (no avoid/steer), 1 = with avoid/steer
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_BRK_ACT_LVL:
+            description:
+                short: Brake active GPIO level
+                long: |
+                    Brake active GPIO level.
+                    0 = LOW active (LOW=brake active, HIGH=brake release),
+                    1 = HIGH active (HIGH=brake active, LOW=brake release)
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_PWM_RAMP_MS:
+            description:
+                short: PWM ramp time when entering DRIVE (ms)
+                long: |
+                    PWM ramp time in milliseconds when entering DRIVE state.
+                    Provides smooth acceleration. 0 = instant (no ramp).
+            type: int32
+            default: 300
+            min: 0
+            max: 2000
+
+        RLG_CNTR_HALF_AN:
+            description:
+                short: Center window half-angle (degrees)
+                long: |
+                    Center window half-angle in degrees.
+                    Window is ±this value around 0° (forward direction).
+            type: int32
+            default: 15
+            min: 5
+            max: 60
+
+        RLG_MIN_VAL_BIN:
+            description:
+                short: Minimum valid bins in center window
+                long: |
+                    Minimum number of valid bins required in center window
+                    to consider obstacle data valid.
+            type: int32
+            default: 2
+            min: 1
+            max: 30
+

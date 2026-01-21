@@ -1,0 +1,465 @@
+module_name: Rover Lidar Guard
+
+parameters:
+    - group: Rover Lidar Guard
+      definitions:
+
+        RLG_ENABLE:
+            description:
+                short: Enable Rover Lidar Guard
+                long: |
+                    Enable/disable the Rover Lidar Guard module.
+                    0 = disabled, 1 = enabled
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_PWM_DRIVE_US:
+            description:
+                short: Motor PWM in DRIVE/AVOID mode
+                long: |
+                    Motor PWM value in microseconds when in DRIVE or AVOID state.
+                    Will be clamped to RLG_PWM_MAX_US.
+                    Range: 800-2000 us
+            type: int32
+            default: 900
+            min: 800
+            max: 2000
+
+        RLG_PWM_STOP_US:
+            description:
+                short: Motor PWM in BRAKE/DISABLED mode
+                long: |
+                    Motor PWM value in microseconds when in BRAKE or DISABLED state.
+                    Range: 800-2000 us
+            type: int32
+            default: 800
+            min: 800
+            max: 2000
+
+        RLG_FOV_DEG:
+            description:
+                short: Forward field of view angle (degrees)
+                long: |
+                    Forward field of view angle in degrees (symmetric around 0°).
+                    Only bins within ±FOV_DEG/2 are evaluated for obstacle detection.
+                    MUST match ROS 2 scan_to_obstacle_distance FOV (180°).
+                    Example: 180 = ±90° forward cone (full 180° coverage).
+            type: int32
+            default: 180
+            min: 30
+            max: 180
+
+        RLG_STOP_CM_CNT:
+            description:
+                short: Stop threshold for center sectors (cm)
+                long: |
+                    Distance threshold in centimeters for center sectors.
+                    If obstacle distance is below this value, state transitions to BRAKE.
+                    Recommended: 150 cm for safe operation.
+            type: int32
+            default: 150
+            min: 20
+            max: 1000
+
+        RLG_CLR_CM_CNT:
+            description:
+                short: Clear threshold for center sectors (cm) - Hysteresis
+                long: |
+                    Distance threshold in centimeters for center sectors (hysteresis).
+                    If obstacle distance is above this value, state transitions from BRAKE to DRIVE.
+                    Must be greater than RLG_STOP_CM_CNT to prevent oscillation.
+                    Recommended: 180 cm (30 cm above STOP threshold).
+            type: int32
+            default: 180
+            min: 50
+            max: 2000
+
+        RLG_STOP_CM_SIDE:
+            description:
+                short: Side obstacle steer/avoid threshold (cm)
+                long: |
+                    Distance threshold in centimeters for side sectors.
+                    If obstacle distance is below this value, state transitions to AVOID (if mode enabled).
+                    Side obstacles are typically more tolerant than center.
+            type: int32
+            default: 60
+            min: 20
+            max: 1000
+
+        RLG_CLR_CM_SIDE:
+            description:
+                short: Side obstacle clear threshold (cm) - Hysteresis
+                long: |
+                    Distance threshold in centimeters for side sectors (hysteresis).
+                    If obstacle distance is above this value, state transitions from AVOID to DRIVE.
+                    Must be greater than RLG_STOP_CM_SIDE.
+            type: int32
+            default: 90
+            min: 30
+            max: 2000
+
+        RLG_TIMEOUT_MS:
+            description:
+                short: Obstacle data timeout (ms)
+                long: |
+                    Timeout in milliseconds for obstacle distance data.
+                    If exceeded, failsafe is triggered (if RLG_FAIL_NO_DATA=1).
+            type: int32
+            default: 200
+            min: 50
+            max: 5000
+
+        RLG_DEBOUNCE_MS:
+            description:
+                short: State transition debounce time (ms)
+                long: |
+                    Debounce time in milliseconds for state transitions.
+                    Prevents rapid state changes due to noise/spikes.
+                    Condition must be continuously satisfied for this duration before state change.
+                    Recommended: 250-500 ms for stable operation.
+            type: int32
+            default: 250
+            min: 0
+            max: 2000
+
+        RLG_BRK_HOLD_MS:
+            description:
+                short: Minimum brake hold time (ms)
+                long: |
+                    Minimum time in milliseconds to hold BRAKE state after entering.
+                    Prevents rapid oscillation between BRAKE and DRIVE states.
+                    Recommended: 400 ms for stable operation.
+            type: int32
+            default: 400
+            min: 0
+            max: 5000
+
+        RLG_PWM_MAX_US:
+            description:
+                short: Maximum PWM value (hard clamp) (us)
+                long: |
+                    Hard maximum PWM value in microseconds. PWM will never exceed this value.
+                    Recommended: 900 us for slow rovers.
+            type: int32
+            default: 900
+            min: 800
+            max: 2000
+
+        RLG_PWM_CRAWL_US:
+            description:
+                short: Crawl PWM for unreliable data (us)
+                long: |
+                    PWM value in microseconds when data is unreliable (UNRELIABLE state).
+                    If set to 0, crawl mode is disabled.
+                    Recommended: 820 us for slow crawl.
+            type: int32
+            default: 820
+            min: 0
+            max: 2000
+
+        RLG_RAMP_STEP_US:
+            description:
+                short: PWM ramp step size (us)
+                long: |
+                    PWM increment step size in microseconds when ramping up.
+                    Used together with RLG_RAMP_PRD_MS for smooth acceleration.
+            type: int32
+            default: 5
+            min: 1
+            max: 50
+
+        RLG_RAMP_PRD_MS:
+            description:
+                short: PWM ramp period (ms)
+                long: |
+                    Time period in milliseconds between PWM ramp steps.
+                    Used together with RLG_RAMP_STEP_US for smooth acceleration.
+            type: int32
+            default: 30
+            min: 10
+            max: 200
+
+        RLG_ROBUST_MODE:
+            description:
+                short: Robust distance calculation mode
+                long: |
+                    Robust distance calculation mode for center obstacle detection.
+                    0 = minimum (most sensitive), 1 = second-minimum (recommended), 2 = median (most robust).
+            type: int32
+            default: 1
+            min: 0
+            max: 2
+
+        RLG_FAIL_NO_DATA:
+            description:
+                short: Failsafe on no data timeout
+                long: |
+                    If set to 1, triggers BRAKE state when obstacle data timeout occurs.
+                    0 = ignore timeout, 1 = trigger failsafe
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+        RLG_DEBUG:
+            description:
+                short: Debug logs
+                long: |
+                    Enable debug logging.
+                    0 = off, 1 = on
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_MODE:
+            description:
+                short: Guard mode
+                long: |
+                    Guard mode selection.
+                    0 = straight+brake only (no avoid/steer), 1 = with avoid/steer
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_BRK_ACT_LVL:
+            description:
+                short: Brake active GPIO level
+                long: |
+                    Brake active GPIO level.
+                    0 = LOW active (LOW=brake active, HIGH=brake release),
+                    1 = HIGH active (HIGH=brake active, LOW=brake release)
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        RLG_PWM_RAMP_MS:
+            description:
+                short: PWM ramp time when entering DRIVE (ms)
+                long: |
+                    PWM ramp time in milliseconds when entering DRIVE state.
+                    Provides smooth acceleration. 0 = instant (no ramp).
+            type: int32
+            default: 300
+            min: 0
+            max: 2000
+
+        RLG_CNTR_HALF_AN:
+            description:
+                short: Center window half-angle (degrees)
+                long: |
+                    Center window half-angle in degrees for center obstacle detection.
+                    Window is ±this value around 0° (forward direction).
+                    Default 30° = ±30° center cone (60° total) for primary obstacle detection.
+            type: int32
+            default: 30
+            min: 5
+            max: 90
+
+        RLG_MIN_VAL_BIN:
+            description:
+                short: Minimum valid bins in forward cone
+                long: |
+                    Minimum number of valid bins required in forward cone (±FOV_DEG/2)
+                    to consider obstacle data valid. If fewer valid bins, treat as "no data".
+                    Prevents false positives from sparse/invalid data.
+            type: int32
+            default: 2
+            min: 1
+            max: 30
+
+        RLG_DEBUG:
+            description:
+                short: Debug logs
+                long: |
+                    Enable debug logging.
+                    0 = off, 1 = on
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+        # AUTONOMOUS CONTROL PARAMETERS
+
+        ARV_AUTO_MODE:
+            description:
+                short: Autonomous mode enable
+                long: |
+                    Enable autonomous navigation mode.
+                    0 = manual/legacy mode, 1 = autonomous mode
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        ARV_MAX_STEER:
+            description:
+                short: Max steering angle (degrees)
+                long: |
+                    Maximum steering angle in degrees (±value).
+                    Default ±45° based on relative encoder setup.
+            type: float
+            default: 45.0
+            min: 10.0
+            max: 90.0
+            decimal: 1
+            unit: deg
+
+        ARV_MNV_ANGLE:
+            description:
+                short: Maneuver angle (degrees)
+                long: |
+                    Steering angle for obstacle avoidance maneuvers.
+                    Typically 30° for gentle turns.
+            type: float
+            default: 30.0
+            min: 10.0
+            max: 45.0
+            decimal: 1
+            unit: deg
+
+        ARV_STEER_DEADBAND:
+            description:
+                short: Steering angle deadband (degrees)
+                long: |
+                    Tolerance band for steering angle.
+                    If within ±deadband of target, consider "at target".
+            type: float
+            default: 2.0
+            min: 0.5
+            max: 10.0
+            decimal: 1
+            unit: deg
+
+        ARV_STEER_MIN_DUTY:
+            description:
+                short: Minimum steering motor duty time (ms)
+                long: |
+                    Minimum time to keep steering motor GPIO active.
+                    Prevents jitter from very short pulses.
+            type: float
+            default: 50.0
+            min: 10.0
+            max: 500.0
+            decimal: 1
+            unit: ms
+
+        ARV_CRUISE_SPEED:
+            description:
+                short: Cruise speed (m/s)
+                long: |
+                    Normal cruise speed in autonomous mode (minimum safe speed).
+            type: float
+            default: 0.3
+            min: 0.1
+            max: 2.0
+            decimal: 2
+            unit: m/s
+
+        ARV_MNV_SPEED:
+            description:
+                short: Maneuver speed (m/s)
+                long: |
+                    Speed during obstacle avoidance maneuvers (slower for safety).
+            type: float
+            default: 0.2
+            min: 0.1
+            max: 1.0
+            decimal: 2
+            unit: m/s
+
+        ARV_BYPASS_SPEED:
+            description:
+                short: Bypass speed (m/s)
+                long: |
+                    Speed when passing obstacle after maneuver.
+            type: float
+            default: 0.25
+            min: 0.1
+            max: 1.5
+            decimal: 2
+            unit: m/s
+
+        ARV_SPEED_KP:
+            description:
+                short: Rear motor speed P gain
+                long: |
+                    Proportional gain for rear motor speed PID controller.
+            type: float
+            default: 200.0
+            min: 0.0
+            max: 1000.0
+            decimal: 1
+
+        ARV_SPEED_KI:
+            description:
+                short: Rear motor speed I gain
+                long: |
+                    Integral gain for rear motor speed PID controller.
+            type: float
+            default: 20.0
+            min: 0.0
+            max: 500.0
+            decimal: 1
+
+        ARV_SPEED_KD:
+            description:
+                short: Rear motor speed D gain
+                long: |
+                    Derivative gain for rear motor speed PID controller.
+            type: float
+            default: 10.0
+            min: 0.0
+            max: 500.0
+            decimal: 1
+
+        ARV_REAR_MIN_PWM:
+            description:
+                short: Rear motor minimum PWM
+                long: |
+                    Minimum PWM value that makes rear motor move.
+                    Calibrate by finding minimum movement PWM.
+            type: int32
+            default: 1100
+            min: 1000
+            max: 1500
+            unit: us
+
+        ARV_REAR_MAX_PWM:
+            description:
+                short: Rear motor maximum PWM
+                long: |
+                    Maximum PWM value for rear motor (safety limit).
+            type: int32
+            default: 1300
+            min: 1100
+            max: 2000
+            unit: us
+
+        ARV_SAFE_DIST:
+            description:
+                short: Safe distance (cm)
+                long: |
+                    Minimum safe distance from obstacles.
+                    If closer, initiate avoidance maneuver.
+            type: int32
+            default: 120
+            min: 30
+            max: 300
+            unit: cm
+
+        ARV_SIDE_DIST:
+            description:
+                short: Side clearance distance (cm)
+                long: |
+                    Minimum clearance needed on sides for safe passage.
+            type: int32
+            default: 80
+            min: 30
+            max: 200
+            unit: cm
+

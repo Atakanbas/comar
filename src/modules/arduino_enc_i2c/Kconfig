@@ -1,0 +1,7 @@
+menuconfig MODULES_ARDUINO_ENC_I2C
+	bool "arduino_enc_i2c"
+	default n
+	---help---
+		Enable support for Arduino encoder I2C reader module.
+		Reads 16-byte encoder data packets from Arduino UNO via I2C.
+

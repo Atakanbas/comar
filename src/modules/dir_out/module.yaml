@@ -1,0 +1,185 @@
+module_name: Direction Output
+
+parameters:
+    - group: Drive Direction (Throttle)
+      definitions:
+
+        DIR_RC_MAP_THR:
+            description:
+                short: RC channel for throttle
+                long: |
+                    RC channel mapping for throttle input.
+                    -1 = use RC_MAP_THROTTLE parameter
+            type: int32
+            default: -1
+            min: -1
+            max: 18
+
+        DIR_OUT_BUS:
+            description:
+                short: Output bus
+                long: |
+                    Output bus selection.
+                    0 = MAIN, 1 = AUX
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+        DIR_OUT_CH:
+            description:
+                short: Output channel
+                long: |
+                    Output channel number (1-8).
+                    For MAIN6, use channel 6.
+            type: int32
+            default: 1
+            min: 1
+            max: 8
+
+        DIR_DB_US:
+            description:
+                short: Deadband in microseconds
+                long: |
+                    Deadband in microseconds for throttle input.
+            type: int32
+            default: 100
+            min: 0
+            max: 500
+
+        DIR_HIGH_PWM:
+            description:
+                short: Forward PWM value
+                long: |
+                    PWM value in microseconds for forward direction.
+            type: int32
+            default: 2000
+            min: 800
+            max: 2000
+
+        DIR_LOW_PWM:
+            description:
+                short: Reverse PWM value
+                long: |
+                    PWM value in microseconds for reverse direction.
+            type: int32
+            default: 1000
+            min: 800
+            max: 2000
+
+        DIR_SW_DELAY:
+            description:
+                short: Direction change delay in ms
+                long: |
+                    Delay in milliseconds before changing direction.
+                    Prevents rapid direction changes.
+            type: int32
+            default: 150
+            min: 0
+            max: 2000
+
+        DIR_POLARITY:
+            description:
+                short: Polarity
+                long: |
+                    Polarity setting.
+                    1 = forward=HIGH, 0 = forward=LOW
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+    - group: Steer Direction (Roll)
+      definitions:
+
+        SDIR_RC_MAP:
+            description:
+                short: RC channel for steer
+                long: |
+                    RC channel mapping for steer input.
+                    -1 = use RC_MAP_ROLL parameter
+            type: int32
+            default: -1
+            min: -1
+            max: 18
+
+        SDIR_OUT_BUS:
+            description:
+                short: Output bus
+                long: |
+                    Output bus selection.
+                    0 = MAIN, 1 = AUX
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+        SDIR_OUT_CH:
+            description:
+                short: Output channel
+                long: |
+                    Output channel number (1-8).
+                    0 = disabled
+            type: int32
+            default: 0
+            min: 0
+            max: 8
+
+        SDIR_DB_US:
+            description:
+                short: Deadband in microseconds
+                long: |
+                    Deadband in microseconds for steer input.
+            type: int32
+            default: 100
+            min: 0
+            max: 500
+
+        SDIR_HIGH_PWM:
+            description:
+                short: Right PWM value
+                long: |
+                    PWM value in microseconds for right direction.
+            type: int32
+            default: 2000
+            min: 800
+            max: 2000
+
+        SDIR_LOW_PWM:
+            description:
+                short: Left PWM value
+                long: |
+                    PWM value in microseconds for left direction.
+            type: int32
+            default: 1000
+            min: 800
+            max: 2000
+
+        SDIR_SW_DELAY:
+            description:
+                short: Steer change delay in ms
+                long: |
+                    Delay in milliseconds before changing steer direction.
+            type: int32
+            default: 50
+            min: 0
+            max: 2000
+
+        SDIR_POLARITY:
+            description:
+                short: Polarity
+                long: |
+                    Polarity setting.
+                    1 = right=HIGH, 0 = right=LOW
+            type: int32
+            default: 1
+            min: 0
+            max: 1
+
+
+
+
+
+
+
+

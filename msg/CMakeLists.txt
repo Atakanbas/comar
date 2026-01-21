@@ -39,6 +39,7 @@ include(px4_list_make_absolute)
 set(msg_files
 	ActionRequest.msg
 	ActuatorArmed.msg
+	arduino_encoder.msg
 	ActuatorControlsStatus.msg
 	ActuatorMotors.msg
 	ActuatorOutputs.msg
@@ -220,7 +221,9 @@ set(msg_files
 	VehicleTrajectoryWaypoint.msg
 	VtolVehicleStatus.msg
 	Wind.msg
+	WheelEncoders.msg
 	YawEstimatorStatus.msg
+	encoder_status.msg
 )
 list(SORT msg_files)
 
